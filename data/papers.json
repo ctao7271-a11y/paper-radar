@@ -54222,10 +54222,11 @@
     "tsinghua": []
    },
    "sources": [
+    "openalex",
     "pdf"
    ],
-   "status": "pdf",
-   "tries": 4
+   "status": "pdf+openalex",
+   "tries": 5
   },
   "authors": [
    {
@@ -55727,7 +55728,7 @@
     "pdf"
    ],
    "status": "pdf",
-   "tries": 4
+   "tries": 5
   },
   "authors": [
    {
