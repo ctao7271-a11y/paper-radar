@@ -54,7 +54,7 @@ python3 run.py --sync https://raw.githubusercontent.com/ctao7271-a11y/paper-rada
    推送会自动触发 `daily-update`（`--rebuild` 模式），约 1 分钟后网站更新。
 
 ## 推荐度与重点推荐（`radar/interest.py`）
-- **方向**：除“智能座舱”“具身智能”外，新增第三个方向“端侧·智能体”（`edge`）：端侧/车载/机器人芯片上的模型部署、量化压缩与推理加速、智能体记忆、跨设备协同（分类规则在 `radar/arxiv.py` `classify` 与 `radar/config.py` 的 `EDGE_*`/`AGENT*`/`CROSS_DEVICE`）。
+- **方向**：除“智能座舱”“具身智能”外，新增第三个方向“端侧·智能体”（`edge`）与第四个方向“垂类模型训练”（`vertical`，见下文专节）：端侧/车载/机器人芯片上的模型部署、量化压缩与推理加速、智能体记忆、跨设备协同（分类规则在 `radar/arxiv.py` `classify` 与 `radar/config.py` 的 `EDGE_*`/`AGENT*`/`CROSS_DEVICE`）。
 - **推荐度 `interest.rec`**（每篇都有，网站卡片显示“推荐度 N”）= 兴趣权重（端侧部署 3、智能体记忆 3、跨设备协同 3、模型压缩/加速 2.5、座舱交互 2、智能体 1.5、VLA 1.5、世界模型/机器人操作 1、导航/人形 0.8；标题命中加成，单次顺带提及不计）
   ＋ 可落地信号（公开代码/项目页 +2、真实设备/真机/实车实验 +2、延迟/显存等数据 +1.5、面向部署 +1.5、免训练/即插即用 +1、基于开源模型 +0.5）
   ＋ 清北航 +1.5、顶会/期刊 +1；偏理论且缺少实验 ×0.6（降权但保留，卡片标“偏理论”）。
@@ -93,6 +93,16 @@ git add -A && git commit -m "update pipeline" && git push
 - 抓取：RSS 增加 eess.SP；API 查询 `cockpit_kw`（扩充的短语）、`cockpit_hci`、`cockpit_title`（标题含 driver/vehicle/car/cabin/cockpit/passenger/occupant，限定 cs.HC/CV/CL/RO/AI/LG、eess.SP/AS/IV、cs.SD/MM）。
 - 分类（`radar/arxiv.py` + `radar/config.py`）：强短语（舱内、车载助手/智能体、信息娱乐、AR-HUD、驾驶员状态/视线/情绪/负荷、接管、乘客 EEG/生理信号等）+ 句级共现；纯自动驾驶感知/规划、交通行为建模、车联网、保险遥测、楼宇“occupant”等排除。一篇论文可同时属于座舱与端侧/具身（多标签）。
 - 一次性回溯：`python3 run.py --backfill-cockpit 90 --no-digest`。回溯论文 `first_seen` = arXiv 日期、带 `backfill: true`，并写入本地 `digested_ids.json`——只在网站显示，不进邮件、不参与当天重点推荐。
+
+## 垂类模型训练（第四个方向 `vertical`，2026-11-30）
+- **含义**：面向具体行业/领域训练或适配模型的论文——领域继续预训练、领域 SFT/指令微调、LoRA/PEFT、RLHF/DPO/GRPO 后训练、蒸馏成领域小模型、领域数据配方/合成数据；领域如医疗、金融、法律、材料/化学、科学、工业/制造、汽车、电信、教育等。
+- **规则**（`radar/config.py` 的 `VERT_*` + `radar/arxiv.py` 的 `vertical()`）：必须**同时**满足 ① 模型信号（LLM/VLM/MLLM/基础模型/BERT 类）② 核心训练信号（标题里有训练词，或摘要里有“we/our … fine-tune/SFT/LoRA/蒸馏…”这类本文自己做训练的句子且训练词多次出现；或标题是“医疗大模型/材料基础模型”这类领域模型且摘要有训练词）③ 核心领域信号（标题含领域词，或“领域+模型”短语，或领域词反复出现）。
+  排除：免训练/提示词方法、标题是 prompt/RAG/解码/探针/可解释性/量化/遗忘等的论文（除非标题本身就是训练）、只顺带提微调的评测/综述类、主分类 cs.CR/cs.RO/cs.SE/cs.LO/cs.DB。
+- **抓取**：RSS 额外订阅 cs.IR、cond-mat.mtrl-sci、physics.chem-ph；API 补缺查询 `vertical_kw`。一篇论文可同时属于多个方向。
+- **网站**：方向筛选按钮“垂类模型训练”（URL `#t=vertical`），统计卡片显示数量；卡片标签优先显示领域与训练方法（继续预训练、领域微调/SFT、LoRA/PEFT、偏好对齐/RL 后训练、蒸馏、医疗、金融、法律、材料/化学、汽车、工业/制造）。
+- **邮件**：主题多一项“垂类训练 N”，正文多一节“其他值得关注 · 垂类模型训练”（最多 6 篇）。不参与推荐度兴趣权重（所以很少进“重点推荐”）。
+- **回溯**：`python3 run.py --backfill-vertical 90 --no-digest`（2026-11-30 已做一次：90 天约 140 篇，带 `backfill: true`，只上网站、不进邮件）。
+- 抽检（2026-11-30）：随机 30 篇约 27 篇确属“领域模型训练”，误收多为“领域模型评测”类；误收可加入 `data/rejected_ids.json`。
 
 ## 机构解析说明
 - 顺序：arXiv 元数据 → PDF 首页（普通文本 + `-layout` 文本，按作者上标与单位编号/列位置对应；“X is with … University” 脚注；所有单位同校则全员；邮箱前缀）→ OpenAlex（仅在 PDF 无法定位具体作者时补充；新论文常延迟，且有时把所有机构赋给所有作者，故优先级最低）。

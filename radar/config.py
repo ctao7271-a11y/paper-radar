@@ -51,6 +51,13 @@ QUERIES = {
                      + _any(["ti"], ["driver", "drivers", "vehicle", "car", "automotive", "cabin", "cockpit", "passenger", "occupant"]),
     "edge_kw": "(cat:cs.LG OR cat:cs.CL OR cat:cs.AI OR cat:cs.CV OR cat:cs.RO OR cat:cs.AR OR cat:cs.DC OR cat:cs.MA OR cat:cs.HC) AND "
                + _any(["ti", "abs"], ["on-device", "edge deployment", "edge devices", "Jetson", "NPU", "agent memory", "long-term memory", "cross-device"]),
+    # vertical / domain-specific model training: training cue AND domain cue AND model cue (precision from classify)
+    "vertical_kw": "(cat:cs.CL OR cat:cs.LG OR cat:cs.AI OR cat:cs.CV OR cat:cs.IR OR cat:cond-mat.mtrl-sci OR cat:physics.chem-ph OR cat:q-bio.QM) AND "
+                   + _any(["ti", "abs"], ["fine-tuning", "fine-tuned", "continued pre-training", "continual pre-training", "continued pretraining", "domain-adaptive",
+                                         "instruction tuning", "LoRA", "post-training", "distillation", "SFT", "parameter-efficient"]) + " AND "
+                   + _any(["ti", "abs"], ["domain-specific", "medical", "clinical", "biomedical", "financial", "legal", "materials", "chemistry", "scientific",
+                                         "industrial", "automotive", "vertical", "manufacturing"]) + " AND "
+                   + _any(["ti", "abs"], ["LLM", "LLMs", "language model", "language models", "foundation model", "foundation models", "VLM", "VLMs", "MLLM"]),
 }
 
 # ---------------------------------------------------------------- local classifier
@@ -175,6 +182,17 @@ TAGS = [
     (r"kv[- ]cache|speculative decoding|efficient inference|inference (?:acceleration|latency|speed)|latency", "推理加速", "edge"),
     (r"long-?term memory|agent memory|episodic memory|memory (?:mechanism|module|system|bank|management)|personali[sz]", "智能体记忆", "edge"),
     (r"cross-?device|multi-?device|device-?cloud|edge-?cloud|cloud-?edge", "跨设备协同", "edge"),
+    (r"continu(?:ed|al) pre-?train|domain-?adaptive pre-?train|further pre-?train", "继续预训练", "vertical"),
+    (r"fine-?tun|(?<![a-z])sft(?![a-z])|instruction[- ]tun", "领域微调/SFT", "vertical"),
+    (r"(?<![a-z])q?lora(?![a-z])|(?<![a-z])peft(?![a-z])|parameter-efficient|low-rank adaptation", "LoRA/PEFT", "vertical"),
+    (r"rlhf|(?<![a-z])(?:dpo|grpo|rlvr)(?![a-z])|preference optimi|reinforcement fine-?tun", "偏好对齐/RL 后训练", "vertical"),
+    (r"distill", "蒸馏", "vertical"),
+    (r"medical|clinical|biomedical|health|radiolog|patholog|patients?(?![a-z])", "医疗", "vertical"),
+    (r"financ|banking|trading|accounting(?! for)", "金融", "vertical"),
+    (r"legal|judicial", "法律", "vertical"),
+    (r"materials|chemi|molecul|polymer|crystal|catalys|batter(?:y|ies)|resins?(?![a-z])|electrolyte", "材料/化学", "vertical"),
+    (r"automotive|vehicles?(?![a-z])|autonomous driving", "汽车", "vertical"),
+    (r"manufactur|industrial|semiconductor|chip design", "工业/制造", "vertical"),
     (r"autonomous driving|self-driving|end-to-end driving", "自动驾驶", None),
     (r"safety|safe ", "安全", None),
 ]
@@ -236,3 +254,63 @@ CROSS_DEVICE = _rx([r"cross-?device", r"multi-?device", r"device-?cloud", r"edge
 EDGE_MODEL = _rx([r"llms?", r"slms?", r"vlms?", r"vlas?", r"mllms?", r"language models?", r"vision-language\w*", r"multimodal", r"transformers?",
                   r"foundation models?", r"moe", r"mixture-of-experts", r"agents?", r"agentic", r"assistants?", r"speech", r"asr", r"voice",
                   r"polic(?:y|ies)", r"diffusion", r"world models?", r"kv[- ]cache", r"decoding", r"vlns?", r"action (?:chunks?|flows?|experts?|models?)"])
+
+# ---------------------------------------------------------------- topic 4: vertical / domain-specific model training ("vertical")
+# A paper needs ALL of: a model signal (LLM / VLM / foundation model ...), a core training signal (continued pre-training,
+# SFT, LoRA/PEFT, RLHF/DPO/GRPO, distillation, data recipes ... in the title or mentioned repeatedly) and a core
+# vertical/domain signal (medical, finance, legal, materials/chemistry, science, industry, automotive ...).
+# Generic LLM-training papers without a domain, and domain papers that only evaluate / prompt a model, are left out.
+VERT_MODEL = _rx([r"llms?", r"large language models?", r"(?:small |domain |medical |pre-?trained )?language models?", r"slms?", r"vlms?", r"mllms?",
+                  r"lvlms?", r"vision-language models?", r"multimodal (?:large )?(?:language )?models?", r"foundation models?", r"large models?",
+                  r"\w*bert", r"gpt-?\w*", r"qwen\w*", r"llama\w*", r"deepseek\w*", r"(?:generative|pre-?trained) transformers?", r"chat\s?models?"])
+VERT_TRAIN = _rx([r"continu(?:ed|al) pre-?train\w*", r"domain-?adaptive pre-?train\w*", r"further pre-?train\w*", r"dapt",
+                  r"pre-?train\w* (?:from scratch|on (?:a |the )?(?:large[- ]scale |curated |domain[- ]specific |in-domain )?(?:corp(?:us|ora)|tokens))",
+                  r"\d+(?:\.\d+)?\s?[bmt] tokens",
+                  r"(?:supervised )?fine-?tun\w*", r"sft", r"instruction[- ]tun\w*", r"instruction-following data", r"post-?train\w*",
+                  r"lora", r"qlora", r"peft", r"parameter-efficient\w*", r"adapter[- ]tuning", r"low-rank adaptation",
+                  r"rlhf", r"rlaif", r"rlvr", r"dpo", r"grpo", r"preference (?:optimi[sz]ation|alignment|tuning|data)",
+                  r"reinforcement learning (?:from|with) (?:human|ai|verifiable|feedback)\w*", r"reinforcement fine-?tuning",
+                  r"knowledge distill\w*", r"distill\w*", r"model merging",
+                  r"(?:training|tuning|instruction|sft|pre-?training) (?:corp(?:us|ora)|recipes?|mixtures?)",
+                  r"data (?:recipes?|curation|mixtures?|synthesis)", r"synthetic (?:training |instruction )?(?:data|corp(?:us|ora)|instructions)",
+                  r"full-?parameter (?:training|fine-?tuning)", r"self-supervised pre-?train\w*",
+                  r"domain-?adapted", r"(?:incremental|continual|domain[- ]specific|domain[- ]adaptive) training",
+                  r"adapt(?:ing|ed)? (?:\w+[- ])?(?:llms?|vlms?|mllms?|language models?|foundation models?)"])
+# weak training cues: count only next to a strong one
+VERT_TRAIN_WEAK = _rx([r"trained (?:on|with)", r"(?:we|is|are|was|were) (?:further )?(?:trained|train)", r"training (?:data(?:sets?)?|recipe|strategy|framework|stages?|pipeline)",
+                       r"domain adaptation", r"curriculum learning", r"multi-stage training", r"two-stage training", r"ppo", r"reward models?",
+                       r"reinforcement learning", r"pre-?train\w*", r"adapt(?:ed|ing|ation) (?:the |a |an )?(?:pre-?trained |general[- ]purpose |base )?(?:models?|llms?|vlms?)"])
+VERT_TRAINFREE = _rx([r"training-free", r"without (?:any )?(?:additional |further )?(?:re-?)?training", r"without fine-?tuning", r"no fine-?tuning", r"zero-shot prompting", r"prompt engineering"])
+VERT_GENERIC = _rx([r"domain-specific", r"domain-speciali[sz]ed", r"domain[- ]adapted", r"speciali[sz]ed domains?", r"vertical (?:domains?|industr\w*|fields?|scenarios?|applications?|models?)",
+                    r"industry-specific", r"industr(?:y|ial) (?:domains?|applications?|scenarios?|settings?|models?|data)", r"knowledge-intensive domains?",
+                    r"professional domains?", r"expert domains?", r"high-stakes domains?", r"domain (?:experts?|knowledge|corp(?:us|ora)|data|llms?|models?)",
+                    r"in-domain", r"downstream domains?", r"target domains?"])
+VERT_DOMAIN = _rx([
+    # medicine / health / life science
+    r"medical", r"medicine", r"clinical", r"clinicians?", r"biomedical", r"healthcare", r"health", r"radiolog\w*", r"patholog\w*", r"surgical(?! (?:fine-?tun\w*|edit\w*|precision|interventions?|updates?|modifications?))", r"surgery",
+    r"patients?", r"veterinar\w*", r"ehrs?", r"electronic health records?", r"dental", r"ophthalm\w*", r"oncolog\w*", r"cardi(?:ac|ology)", r"psychiatr\w*",
+    r"pharma\w*", r"drug discovery", r"genom\w*", r"proteins?", r"molecul\w*", r"biolog(?:y|ical)", r"single-cell", r"ecgs?", r"eegs?", r"x-rays?", r"ct (?:scans?|volumes?|images?)", r"mri",
+    # finance / law / business
+    r"financ\w*", r"banking", r"accounting(?! for)", r"insurance", r"trading", r"stocks?", r"economic\w*", r"legal", r"judicial", r"court", r"statut\w*", r"tax",
+    r"e-?commerce", r"retail", r"customer service", r"advertis\w*",
+    # science / materials / chemistry
+    r"chemistry", r"chemical\w*", r"materials? (?:science|discovery|design|properties|informatics|data|generation)", r"polymers?", r"crystal\w*", r"catalys\w*",
+    r"materials", r"alloys?", r"batter(?:y|ies)", r"electrolytes?", r"ionic conduct\w*", r"atomistic", r"interatomic potentials?", r"density functional theory", r"dft",
+    r"resins?", r"composites?", r"dielectrics?", r"formulations?", r"coatings?", r"semiconductor materials", r"scientific", r"(?<!statistical )physics", r"astronom\w*", r"quantum chemistry", r"geoscience", r"earth (?:science|observation)",
+    r"climate", r"weather", r"remote sensing", r"satellite imagery", r"ocean\w*", r"agricultur\w*", r"crops?",
+    # industry / engineering
+    r"automotive", r"vehicles?", r"autonomous driving", r"manufacturing", r"industrial", r"semiconductors?", r"chip design", r"eda", r"circuit design", r"(?:analog|digital|integrated) circuits?", r"verilog",
+    r"telecom\w*", r"power (?:grids?|systems?)", r"energy (?:sector|industry|systems?)", r"aerospace", r"aviation", r"maritime", r"mining", r"petroleum", r"oil and gas",
+    r"construction", r"cybersecurity", r"education\w*", r"tutoring",
+])
+# "<domain> LLM / foundation model" style phrases: a strong vertical signal on their own
+VERT_DOMAIN_MODEL = re.compile(r"(?<![a-z0-9])(?:domain-specific|domain-speciali[sz]ed|domain-adapted|vertical|industr(?:y|ial)|medical|clinical|biomedical|"
+                               r"health(?:care)?|radiology|patholog\w*|surgical|financial|finance|legal|law|chemistry|chemical|materials?|molecular|protein|scientific|"
+                               r"automotive|driving|manufacturing|telecom\w*|agricultur\w*|geoscience|climate|weather|earth|ocean|education\w*|e-?commerce|chip|eda|"
+                               r"cyber-?security)[- ](?:(?:large|small|multimodal|vision-language|language|foundation|reasoning|domain|expert)[- ])*"
+                               r"(?:llms?|slms?|vlms?|mllms?|lvlms?|gpts?|(?:large|small|multimodal|vision-language|language|foundation|reasoning) models?)(?![a-z0-9])", re.I)
+VERT_OWN = _rx([r"we", r"our", r"ours", r"propose[sd]?", r"introduce[sd]?", r"present(?:s|ed)?", r"develop(?:s|ed)?", r"releases?d?", r"build(?:s)?"])
+VERT_NOTRAIN_TITLE = _rx([r"prompt(?:ing| optimi[sz]ation| engineering)", r"retrieval-augmented", r"rag", r"decoding", r"probes?", r"probing", r"circuits?", r"interpretab\w*", r"mechanistic",
+                          r"misalignment", r"hallucination detection", r"routers?", r"routing", r"cascades?", r"triage", r"quantization", r"unlearning",
+                          r"watermark\w*", r"jailbreak\w*", r"membership inference", r"fingerprint\w*"])
+VERT_BENCH_TITLE = _rx([r"benchmark\w*", r"survey", r"review", r"position", r"evaluat\w*", r"audit\w*", r"case study", r"comparative", r"validat\w*", r"lessons"])

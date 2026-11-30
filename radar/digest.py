@@ -5,9 +5,9 @@ from . import config as C
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SCH = {k: v["zh"] for k, v in C.SCHOOLS.items()}
 SCH_COLOR = {"tsinghua": ("#6b21a8", "#f3e8ff"), "pku": ("#9f1239", "#ffe4e6"), "buaa": ("#1d4ed8", "#dbeafe")}
-TOPIC = {"cockpit": "智能座舱", "embodied": "具身智能", "edge": "端侧·智能体"}
+TOPIC = {"cockpit": "智能座舱", "embodied": "具身智能", "edge": "端侧·智能体", "vertical": "垂类模型训练"}
 CN = dt.timezone(dt.timedelta(hours=8))
-MAX_OTHER = {"cockpit": 8, "embodied": 10, "edge": 8}   # non-flagged papers in the mail; the rest are on the site
+MAX_OTHER = {"cockpit": 8, "embodied": 10, "edge": 8, "vertical": 6}   # non-flagged papers in the mail; the rest are on the site
 MAX_PICKS = 5
 NEW_WINDOW_DAYS = 4  # never e-mail papers first seen more than this many days ago
 
@@ -58,7 +58,7 @@ def build(store, digested, out):
     flagged_all = [p for p in new if p.get("flag")]
     flagged = sorted([p for p in flagged_all if p["id"] not in pick_ids], key=lambda p: (-len(p["flag"]), -notable(p)))
     others, placed = {}, set(pick_ids)
-    for t in ("cockpit", "edge", "embodied"):
+    for t in ("cockpit", "edge", "embodied", "vertical"):
         pool = [p for p in new if t in p["topics"] and not p.get("flag") and p["id"] not in placed]
         others[t] = sorted(pool, key=notable, reverse=True)[: MAX_OTHER[t]]
         placed |= {p["id"] for p in others[t]}
@@ -67,7 +67,7 @@ def build(store, digested, out):
     today = now.astimezone(CN)
     date_s = f"{today:%Y-%m-%d}"
     subject = (f"论文雷达 {today.month}月{today.day}日：" + (f"重点推荐 {len(picks)} 篇 · " if picks else "")
-               + f"座舱 {cnt['cockpit']} · 具身 {cnt['embodied']} · 端侧/智能体 {cnt['edge']} · 清北航 {len(flagged_all)} 篇")
+               + f"座舱 {cnt['cockpit']} · 具身 {cnt['embodied']} · 端侧/智能体 {cnt['edge']} · 垂类训练 {cnt['vertical']} · 清北航 {len(flagged_all)} 篇")
 
     # ---------- HTML (inline styles for mail clients)
     E = html.escape
@@ -77,8 +77,8 @@ def build(store, digested, out):
         return (f'<span style="display:inline-block;background:{bg};color:{fg};font-weight:600;font-size:12px;'
                 f'padding:2px 7px;border-radius:5px;margin:0 6px 4px 0">{SCH[k]} · {E(names)}</span>')
     def topic_pill(t):
-        fg, bg = {"cockpit": ("#0f766e", "#ccfbf1"), "embodied": ("#b45309", "#fef3c7"), "edge": ("#4338ca", "#e0e7ff")}[t]
-        return f'<span style="display:inline-block;background:{bg};color:{fg};font-size:12px;padding:2px 7px;border-radius:5px;margin:0 6px 4px 0">{TOPIC[t]}</span>'
+        fg, bg = {"cockpit": ("#0f766e", "#ccfbf1"), "embodied": ("#b45309", "#fef3c7"), "edge": ("#4338ca", "#e0e7ff"), "vertical": ("#0e7490", "#cffafe")}.get(t, ("#334155", "#f1f5f9"))
+        return f'<span style="display:inline-block;background:{bg};color:{fg};font-size:12px;padding:2px 7px;border-radius:5px;margin:0 6px 4px 0">{TOPIC.get(t, t)}</span>'
     def item(p, show_badges):
         hl = set(n for v in p.get("affil", {}).get("schools", {}).values() for n in v)
         au = E(authors_str(p, hl))
@@ -128,10 +128,10 @@ def build(store, digested, out):
         f'<div style="font-size:12px;color:#64748b">Paper Radar · {date_s}</div>',
         f'<h1 style="font-size:20px;margin:4px 0 10px">座舱、具身与端侧智能 · 今日新论文</h1>',
         '<table role="presentation" cellspacing="0" cellpadding="0" style="width:100%;margin:6px 0 4px"><tr>'
-        + "".join(f'<td style="background:#f1f5f9;border-radius:8px;padding:8px 6px;text-align:center;width:25%">'
+        + "".join(f'<td style="background:#f1f5f9;border-radius:8px;padding:8px 6px;text-align:center;width:20%">'
                   f'<div style="font-size:20px;font-weight:700">{n}</div><div style="font-size:12px;color:#64748b">{lab}</div></td>'
                   f'<td style="width:6px"></td>'
-                  for n, lab in [(cnt["cockpit"], "智能座舱"), (cnt["embodied"], "具身智能"), (cnt["edge"], "端侧·智能体"), (len(flagged_all), "清华/北大/北航")])
+                  for n, lab in [(cnt["cockpit"], "智能座舱"), (cnt["embodied"], "具身智能"), (cnt["edge"], "端侧·智能体"), (cnt["vertical"], "垂类模型训练"), (len(flagged_all), "清华/北大/北航")])
         + "</tr></table>",
         (f'<p style="font-size:13px;color:#334155;margin:8px 0 0">网站（全部论文、筛选）：{link}</p>' if url else ""),
     ]
@@ -155,13 +155,14 @@ def build(store, digested, out):
     body.append(section("其他值得关注 · 智能座舱", others["cockpit"], note=more_note("cockpit")))
     body.append(section("其他值得关注 · 端侧部署与智能体", others["edge"], note=more_note("edge")))
     body.append(section("其他值得关注 · 具身智能", others["embodied"], note=more_note("embodied")))
-    body.append(f'<p style="font-size:13px;color:#334155;margin-top:22px">完整列表、往期重点推荐与筛选（座舱/具身/端侧、仅看清北航）：{link}</p>')
+    body.append(section("其他值得关注 · 垂类模型训练", others["vertical"], note=more_note("vertical")))
+    body.append(f'<p style="font-size:13px;color:#334155;margin-top:22px">完整列表、往期重点推荐与筛选（座舱/具身/端侧/垂类模型训练、仅看清北航）：{link}</p>')
     body.append('<p style="font-size:11.5px;color:#94a3b8">本邮件由论文追踪脚本自动生成，数据来自 arXiv。“[标签] + 英文句子”为摘要原文中的关键句；推荐理由由规则与中文简介自动生成，仅供快速筛选。</p>')
     body.append("</div></body></html>")
     h = "\n".join(x for x in body if x)
 
     # ---------- plain text
-    T = [subject, "", f"智能座舱 {cnt['cockpit']} 篇｜具身智能 {cnt['embodied']} 篇｜端侧·智能体 {cnt['edge']} 篇｜清华/北大/北航 {len(flagged_all)} 篇", f"网站：{url}" if url else "", ""]
+    T = [subject, "", f"智能座舱 {cnt['cockpit']} 篇｜具身智能 {cnt['embodied']} 篇｜端侧·智能体 {cnt['edge']} 篇｜垂类模型训练 {cnt['vertical']} 篇｜清华/北大/北航 {len(flagged_all)} 篇", f"网站：{url}" if url else "", ""]
     if picks:
         T.append(f"【★ 重点推荐】({len(picks)})")
         for p in picks:
@@ -181,7 +182,7 @@ def build(store, digested, out):
         return "\n".join(line)
     if flagged:
         T += [f"【清华/北大/北航作者论文】({len(flagged_all)}" + (f"，另有 {len(flagged_all) - len(flagged)} 篇见重点推荐" if len(flagged_all) > len(flagged) else "") + ")"] + [titem(p, True) for p in flagged] + [""]
-    for t in ("cockpit", "edge", "embodied"):
+    for t in ("cockpit", "edge", "embodied", "vertical"):
         if others[t]:
             n_rest = sum(t in p["topics"] and not p.get("flag") and p["id"] not in pick_ids for p in new)
             hdr = f"【其他值得关注 · {TOPIC[t]}】" + (f"（共 {n_rest} 篇，列出 {len(others[t])} 篇，其余见网站）" if n_rest > len(others[t]) else "")

@@ -1,5 +1,6 @@
 """arXiv API fetching + local topic classification."""
 import time, re, datetime as dt, urllib.parse
+from collections import Counter
 import xml.etree.ElementTree as ET
 import requests
 from . import config as C
@@ -77,7 +78,7 @@ def search(query, start_dt, end_dt, page=200, cap=3000, log=print):
 
 # ---------------------------------------------------------------- classification
 def classify(p):
-    """Return (topics:list, score:dict). topics ⊆ {'cockpit','embodied','edge'}"""
+    """Return (topics:list, score:dict). topics ⊆ {'cockpit','embodied','edge','vertical'}"""
     text = f"{p['title']}. {p['abstract']}"
     title = p["title"]
     topics, score = [], {}
@@ -163,12 +164,53 @@ def classify(p):
     score["edge"] = len(tgt) * 2 + (2 if tgt_title else 0) + min(eff, 5) * 0.5 + min(mem_sents, 3) * 1.5 + (2 if mem_title else 0) + min(xdev, 2) * 2
     if d_ok:
         topics.append("edge")
+
+    # --- vertical: domain-specific / vertical model training (continued pre-training, SFT, LoRA/PEFT, RLHF/DPO, distillation, data recipes)
+    v_ok, vs = vertical(p, text, title)
+    score["vertical"] = vs
+    if v_ok:
+        topics.append("vertical")
     return topics, score
+
+def vertical(p, text=None, title=None):
+    """(ok, score) for the 'vertical' topic: needs a model signal + a core training signal + a core domain signal."""
+    text = text or f"{p['title']}. {p['abstract']}"
+    title = title or p["title"]
+    model = len(C.VERT_MODEL.findall(text))
+    stem = lambda w: re.sub(r"(?:ing|ed|es|s|e)$", "", w.lower().replace("-", "").replace(" ", ""))
+    tr = [stem(m.group(0)) for m in C.VERT_TRAIN.finditer(text)]
+    weak = len(C.VERT_TRAIN_WEAK.findall(text))
+    tr_title = bool(C.VERT_TRAIN.search(title))
+    dom = [m.group(0).lower() for m in C.VERT_DOMAIN.finditer(text)]
+    gen = [m.group(0).lower() for m in C.VERT_GENERIC.finditer(text)]
+    dm = [m.group(0).lower() for m in C.VERT_DOMAIN_MODEL.finditer(text)]
+    dom_title = bool(C.VERT_DOMAIN.search(title) or C.VERT_GENERIC.search(title) or C.VERT_DOMAIN_MODEL.search(title))
+    weak_title = bool(C.VERT_TRAIN_WEAK.search(title))
+    # the training must be the paper's own contribution: a "we/our ... fine-tune/SFT/LoRA/..." sentence (not a baseline mention)
+    own = sum(1 for sent in re.split(r"(?<=[.!?])\s+", text) if C.VERT_OWN.search(sent) and C.VERT_TRAIN.search(sent))
+    title_dm = bool(C.VERT_DOMAIN_MODEL.search(title))                     # "Medical LLM", "materials foundation model" ...
+    title_md = bool(C.VERT_MODEL.search(title)) and dom_title                # a domain + a model in the title
+    train_core = (tr_title or (weak_title and dom_title) or (title_dm and len(tr) >= 1) or (title_md and (len(tr) >= 2 or (own >= 1 and len(tr) >= 1)))
+                  or (own >= 1 and (len(set(tr)) >= 2 or len(tr) >= 3 or (len(tr) >= 2 and weak >= 1))))
+    dom_core = dom_title or bool(dm) or (len(dom) + len(gen) >= 4 and len(set(dom + gen)) >= 2 and max(Counter(dom + gen).values()) >= 2)
+    ok = model >= 1 and train_core and dom_core and (len(dom) + len(gen) + len(dm)) >= 1
+    if ok and C.VERT_TRAINFREE.search(text) and not tr_title:
+        ok = False                                   # training-free / prompting methods
+    if ok and C.VERT_NOTRAIN_TITLE.search(title) and not tr_title:
+        ok = False                                   # prompting / RAG / decoding / probing / interpretability papers
+    if ok and C.VERT_BENCH_TITLE.search(title) and not tr_title and len(set(tr)) < 3:
+        ok = False                                   # benchmarks / surveys that only mention fine-tuning in passing
+    if p.get("primary") in ("cs.CR", "cs.LO", "cs.RO", "cs.SE", "cs.DB") and not (tr_title and dom_title):
+        ok = False
+    vs = len(set(tr)) * 1.0 + (2 if tr_title else 0) + min(len(dom) + len(gen), 6) * 0.5 + (2 if dom_title else 0) + min(len(dm), 2) * 1.5
+    return ok, round(vs, 2)
 
 def tags_zh(p, topics):
     text = f"{p['title']}. {p['abstract']}"
     out = []
-    for rx, tag, topic in C.TAGS:
+    # vertical papers: their domain / training-method tags first (otherwise generic tags like 大语言模型 fill the 6 slots)
+    order = [x for x in C.TAGS if x[2] == "vertical"] + [x for x in C.TAGS if x[2] != "vertical"] if "vertical" in topics else C.TAGS
+    for rx, tag, topic in order:
         if topic and topic not in topics:
             continue
         if rx.search(text) and tag not in out:
@@ -180,7 +222,8 @@ def venue(p):
     return m.group(1) if m else ""
 
 # ---------------------------------------------------------------- RSS (daily announcements; light on rate limits)
-RSS_CATS = ["cs.RO", "cs.AI", "cs.CV", "cs.CL", "cs.HC", "cs.LG", "cs.MA", "eess.SY", "cs.SD", "eess.AS", "cs.MM", "eess.IV", "cs.AR", "cs.DC", "cs.PF", "eess.SP"]
+RSS_CATS = ["cs.RO", "cs.AI", "cs.CV", "cs.CL", "cs.HC", "cs.LG", "cs.MA", "eess.SY", "cs.SD", "eess.AS", "cs.MM", "eess.IV", "cs.AR", "cs.DC", "cs.PF", "eess.SP",
+            "cs.IR", "cond-mat.mtrl-sci", "physics.chem-ph"]   # last three: vertical-model-training recall (materials / chemistry / domain IR)
 
 def rss(cats=RSS_CATS, log=print):
     from email.utils import parsedate_to_datetime

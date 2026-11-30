@@ -51,6 +51,7 @@ def build(store, state, out):
                 "counts": {"cockpit": sum("cockpit" in p.get("topics", []) for p in store.values()),
                            "embodied": sum("embodied" in p.get("topics", []) for p in store.values()),
                            "edge": sum("edge" in p.get("topics", []) for p in store.values()),
+                           "vertical": sum("vertical" in p.get("topics", []) for p in store.values()),
                            "picks": sum(bool(p.get("pick")) for p in store.values()),
                            "flagged": sum(bool(p.get("flag")) for p in store.values())},
                 "last_run": state.get("last_run", "")}
