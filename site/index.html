@@ -9,7 +9,7 @@
 <meta name="theme-color" content="#F7F6FC">
 <meta name="color-scheme" content="light">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css?v=bbb201d0">
+<link rel="stylesheet" href="style.css?v=d4b5a378">
 </head>
 <body>
 <header class="top">
@@ -59,6 +59,7 @@
       <div class="stat t-cockpit"><span>智能座舱</span><b id="s-cockpit">–</b><i class="meter" aria-hidden="true"></i></div>
       <div class="stat t-embodied"><span>具身智能</span><b id="s-embodied">–</b><i class="meter" aria-hidden="true"></i></div>
       <div class="stat t-edge"><span>端侧·智能体</span><b id="s-edge">–</b><i class="meter" aria-hidden="true"></i></div>
+      <div class="stat t-vertical"><span>垂类模型训练</span><b id="s-vertical">–</b><i class="meter" aria-hidden="true"></i></div>
       <div class="stat acc"><span>重点推荐</span><b id="s-picks">–</b><i class="meter" aria-hidden="true"></i></div>
       <div class="stat"><span>清华/北大/北航</span><b id="s-flag">–</b><i class="meter" aria-hidden="true"></i></div>
     </div>
@@ -72,6 +73,7 @@
       <button role="tab" data-topic="cockpit" aria-selected="false">座舱</button>
       <button role="tab" data-topic="embodied" aria-selected="false">具身</button>
       <button role="tab" data-topic="edge" aria-selected="false">端侧·智能体</button>
+      <button role="tab" data-topic="vertical" aria-selected="false">垂类模型训练</button>
     </div>
     <label class="switch"><input type="checkbox" id="only-flag"><span class="track"><span class="thumb"></span></span><span class="lbl">仅看清北航</span></label>
     <div class="schools" id="schools" hidden>
@@ -115,7 +117,7 @@
 <footer class="wrap foot">
   <h2>关于本站</h2>
   <ul>
-    <li><b>来源：</b>每天检索 arXiv（cs.RO、cs.AI、cs.CV、cs.CL、cs.HC、cs.LG、cs.AR、cs.DC、eess.SY 等分类）的新论文，用关键词规则筛选三个方向：“智能座舱”（舱内感知、驾驶员状态、车载语音/多模态助手、人机交互）、“具身智能”（VLA、机器人操作与学习、人形、世界模型、仿真到真实等）、“端侧·智能体”（端侧/车载/机器人芯片上的模型部署、量化压缩与推理加速、智能体记忆、跨设备协同）。</li>
+    <li><b>来源：</b>每天检索 arXiv（cs.RO、cs.AI、cs.CV、cs.CL、cs.HC、cs.LG、cs.AR、cs.DC、eess.SY 等分类）的新论文，用关键词规则筛选三个方向：“智能座舱”（舱内感知、驾驶员状态、车载语音/多模态助手、人机交互）、“具身智能”（VLA、机器人操作与学习、人形、世界模型、仿真到真实等）、“端侧·智能体”（端侧/车载/机器人芯片上的模型部署、量化压缩与推理加速、智能体记忆、跨设备协同）；另有“垂类模型训练”筛选（2026-11-30 起）：面向医疗、金融、法律、材料/化学、科学、工业、汽车等具体行业或领域训练/适配大模型的论文——继续预训练、领域 SFT/指令微调、LoRA 等参数高效微调、RLHF/DPO/GRPO 对齐、蒸馏、领域数据配方；要求同时出现“训练方法”和“领域”两类信号，只是评测或提示词调用现成模型的不算。</li>
     <li><b>推荐度与重点推荐：</b>每篇论文按规则打一个推荐度分：研究兴趣权重（端侧部署、模型压缩/加速、智能体记忆、跨设备协同、座舱交互、具身智能）＋可落地信号（公开代码/项目页、真机或实车实验、给出延迟/显存等数据、面向部署、免训练即插即用）。偏理论、缺少实验的工作会降权但仍保留。每天从新论文中挑出 3–5 篇“重点推荐”，附通俗说明：解决什么、为什么可落地、可以用来做什么。说明由规则与中文简介自动生成，仅供快速筛选。</li>
     <li><b>机构标注：</b>作者单位来自论文 PDF 首页解析，并用 OpenAlex 补充核对。新论文的单位数据可能缺失或略有延迟，系统会在之后几天自动复查。标注仅供参考，以论文原文为准。</li>
     <li><b>阅读清单：</b>勾选卡片上的“阅读清单”即可收藏；未登录时保存在当前浏览器，登录后在多台设备间同步；可在阅读清单页导出/导入备份。</li>
@@ -139,7 +141,7 @@
   </form>
 </aside>
 <script src="supabase-2.119.2.js" defer></script>
-<script src="app.js?v=bbb201d0" defer></script>
-<script src="chat.js?v=bbb201d0" defer></script>
+<script src="app.js?v=d4b5a378" defer></script>
+<script src="chat.js?v=d4b5a378" defer></script>
 </body>
 </html>

@@ -5,7 +5,7 @@
   const SB_URL = "https://gabsjglbryeftyolopev.supabase.co";
   const SB_KEY = "sb_publishable_ExR78YJCTpzaDXYbncU3PA_XKAmAK7B";
   const SCHOOL = { tsinghua: "清华", pku: "北大", buaa: "北航" };
-  const TOPIC = { cockpit: "智能座舱", embodied: "具身智能", edge: "端侧·智能体" };
+  const TOPIC = { cockpit: "智能座舱", embodied: "具身智能", edge: "端侧·智能体", vertical: "垂类模型训练" };
   const INTEREST = { edge: "端侧部署", compress: "模型压缩/加速", memory: "智能体记忆", xdevice: "跨设备协同", agent: "智能体",
     cockpit: "座舱交互", vla: "VLA/具身大模型", world: "世界模型", dex: "机器人操作", nav: "导航", humanoid: "人形/足式" };
   const SIG = { code: "开源/项目页", real: "真实设备/真机实验", numbers: "延迟/显存等数据", deploy: "面向部署", plug: "免训练/即插即用", open_model: "基于开源模型" };
@@ -187,7 +187,7 @@
   function readHash() {
     const h = new URLSearchParams(location.hash.slice(1));
     if (h.get("access_token")) return;    // auth redirect: handled by the client
-    if (["all", "cockpit", "embodied", "edge"].includes(h.get("t"))) st.topic = h.get("t");
+    if (["all", "cockpit", "embodied", "edge", "vertical"].includes(h.get("t"))) st.topic = h.get("t");
     st.view = ["picks", "mine"].includes(h.get("v")) ? h.get("v") : "list";
     st.it = INTEREST[h.get("i")] ? h.get("i") : "";
     st.onlyFlag = h.get("f") === "1";
@@ -472,6 +472,7 @@
     $("#s-cockpit").textContent = manifest.counts.cockpit;
     $("#s-embodied").textContent = manifest.counts.embodied;
     $("#s-edge").textContent = manifest.counts.edge ?? 0;
+    $("#s-vertical").textContent = manifest.counts.vertical ?? 0;
     $("#s-picks").textContent = manifest.counts.picks ?? 0;
     $("#s-flag").textContent = manifest.counts.flagged;
     $("#updated").textContent = "更新于 " + fmtTime(manifest.updated) + "（北京时间）";
