@@ -109012,7 +109012,7 @@
    "date": "2026-12-03",
    "line": "让多个设备之间协同、接力完成任务；有真实设备验证、面向部署，适合做端侧 Demo 的起点。",
    "rank": 1,
-   "solve": "目标：让多个设备之间协同、接力完成任务；把模型压缩得更小、更省算力。（原文要点：To address these challenges, we propose a precision-aware framework, termed TIERFLOW (Twin-Informed Execution-aware Reinforcement learning with Frozen-grid Low-bit Online Weight delivery), to keep the policy that every tier executes close to the learner.）",
+   "solve": "提出 TIERFLOW 框架，让运行在不同精度端云硬件上的智能体在线自我改进：为每一层保留低比特权重的孪生副本并冻结量化网格，训练针对各层实际执行的策略，且只下发发生变化的权重。在端云测试中，各层任务成功率均高于重新量化下发和适配器方案，更新流量也最少。",
    "use": "可作为在车机或机器人芯片上跑模型的端侧 Demo 起点；可作为手机与车机等多设备之间接力任务的原型参考。",
    "why": "在真实设备、机器人或车辆上做了实验（或有用户测试），不只停留在仿真；从设计上就面向实际部署。"
   },
@@ -109038,7 +109038,8 @@
   ],
   "updated": "2026-11-30T23:01:24Z",
   "venue": "",
-  "version": "v1"
+  "version": "v1",
+  "zh_summary": "提出 TIERFLOW 框架，让运行在不同精度端云硬件上的智能体在线自我改进：为每一层保留低比特权重的孪生副本并冻结量化网格，训练针对各层实际执行的策略，且只下发发生变化的权重。在端云测试中，各层任务成功率均高于重新量化下发和适配器方案，更新流量也最少。"
  },
  "2612.00517": {
   "abstract": "Musculoskeletal humanoids have many muscles actuating far fewer joints, resulting in a high-dimensional, underdetermined control problem that makes efficient and generalizable policy learning challenging. Learned world models enable efficient first-order optimization through differentiable dynamics predictions. However, forward-prediction training does not directly constrain their derivatives, and inaccurate gradients can limit generalization to unseen motions. Alternatively, differentiable simulators provide high-fidelity physics-based gradients and improve generalization, but their backward computation is expensive. To address both challenges, we propose AdjointMimic, a hybrid physics-neural adjoint method. We decompose the position Jacobian into an efficiently computable physical term and a configuration-dependent residual that dominates backward computation, approximating only the latter with a neural network. We retain simulator rollouts and combine the learned residual with physical derivatives for policy training. Since the residual contributes to the backward signal through its product with the incoming adjoint, we train it with an adjoint-weighted objective that directly penalizes errors in this contribution. Across two redundantly actuated musculoskeletal humanoid benchmarks, AdjointMimic improves motion generalization success rate by 159% over all baselines on average, while reducing training cost by 2.33 times and 1.56 times compared with differentiable simulation.",
@@ -109439,7 +109440,8 @@
   ],
   "updated": "2026-12-01T00:11:30Z",
   "venue": "",
-  "version": "v1"
+  "version": "v1",
+  "zh_summary": "提出将视线作为输入的漂移扩散模型，用注视门控按当前注视来源加权两侧证据，以刻画高速汇入时驾驶员在后视镜与前方之间切换注意的决策。在含 8600 余次汇入决策的眼动数据集上优于更简模型，并解释了时间压力下少看后视镜与更果断汇入相关的现象。"
  },
  "2612.00607": {
   "abstract": "Legged manipulators have the promise to excel in unstructured environments, yet existing systems remain confined to flat ground, stationary tasks, or suffer from low precision. We present a perceptive whole-body policy that unifies the capabilities of the best existing rough-terrain locomotion policies with precise task-space end-effector twist tracking. Precision is achieved through a combination of the following techniques: expressing manipulation references in a terrain-adaptive control frame, training with constant-twist trajectories via screw linear interpolation, and compensating for base motion in end-effector twist commands. By abstracting terrain traversal and dynamic coordination into a unified control interface, we expand the horizon of future task-level planners and foundation models to execute manipulation tasks anywhere in the wild. Our approach is validated through the execution of multiple high-level skills on rough terrain, from writing cursive text while climbing outdoor stairs with a mean error of 4.9 cm, throwing objects from rough ground at end-effector speeds of up to 7.7 ms$^{-1}$, and to reaching timed targets on wet stairs with a median error of 3.4 cm. Under teleoperation, the same controller opened a high-torque industrial valve and pushed a 30 kg package, demonstrating high-force capability and an understanding of environmental interactions. All the while, we maintain an average end-effector precision of 1.58 cm and 0.91$^\\circ$ on hardware. We show that our method applies equally well to quadruped robots with an arm and humanoid robots, and thus serves as a basis for moving these platforms to rough-terrain manipulation tasks.",
@@ -111892,7 +111894,8 @@
   ],
   "updated": "2026-12-01T06:08:48Z",
   "venue": "",
-  "version": "v1"
+  "version": "v1",
+  "zh_summary": "提出用可编辑三维操作草图合成机器人演示的框架 Sketch：粗略物体代理加运动球体引导视频生成，并保留几何与轨迹以便恢复可执行动作。384 次请求上运动控制准确率达 70.31%（纯文本条件仅 9.11%），72 例仿真回放成功率为 40.3%；真机上将合成演示从 216 增至 648 条后，π₀.₅ 策略成功率从 23% 提到 41%。"
  },
  "2612.01063": {
   "abstract": "Human instructions are often multimodal: people pair words such as \"put that there\" with gestures specifying objects, step orders, sets, or motion constraints. Because the gesture ends before the robot moves, a policy must interpret words and gesture together and retain the constraint until execution. Standard benchmarks state the full task in words, hiding that most vision-language-action policies condition on their latest observation alone. We introduce GESTO, 27 simulated dual-arm tasks in which a rendered hand gesture supplies the object, order, set, or motion constraint left open by the words. In each task, the words stay identical across answers, a scene is kept only when a scripted expert completes every checked answer from the same start, and trajectory-level detectors on nine diagnostic tasks score answer selection apart from execution. Across eight policies, category success is at most 18.5%, and standard-input $π_{0.5}$ chooses at chance on the diagnostic tasks. Given three cached gesture keyframes, per-task fine-tuned $π_{0.5}$ chooses the gestured answer in 86.5% of episodes, matches verbal specification, and follows swapped gestures; under delayed hand entry, it retains this gain with hand-aligned frames or varied-onset training. When gesture frames are retained, fine-tuned $π_{0.5}$ reads them; standard policies fail because their inputs discard instructions that end before execution. Code and benchmark will be made publicly available.",
@@ -112211,7 +112214,7 @@
    "date": "2026-12-03",
    "line": "让智能体记住过去的经验并持续改进；有真实设备验证，可做带记忆助手的原型参考。",
    "rank": 3,
-   "solve": "目标：让智能体记住过去的经验并持续改进；让机器人借助“手感”完成精细操作。（原文要点：We introduce TouchMem, a robotic manipulation framework built on CaP-X that enables VLM-based coding agents to acquire, remember, and reuse tactile manipulation skills.）",
+   "solve": "提出 TouchMem，让基于视觉-语言模型的编码智能体获取、记忆并复用触觉操作技能，包含触觉表示、记忆压缩与在线反馈校验的检索。在 8 任务仿真基准 TouchMem-Bench 上，表示与记忆评估的平均成功率分别为 86.3% 和 77.5%，并在两项真机任务上优于基线。",
    "use": "可作为“带记忆的智能体”原型参考，例如让助手跨会话记住用户偏好；可作为机器人抓取/操作类 PoC 的起点。",
    "why": "在真实设备、机器人或车辆上做了实验（或有用户测试），不只停留在仿真。"
   },
@@ -112237,7 +112240,8 @@
   ],
   "updated": "2026-12-01T06:49:59Z",
   "venue": "",
-  "version": "v1"
+  "version": "v1",
+  "zh_summary": "提出 TouchMem，让基于视觉-语言模型的编码智能体获取、记忆并复用触觉操作技能，包含触觉表示、记忆压缩与在线反馈校验的检索。在 8 任务仿真基准 TouchMem-Bench 上，表示与记忆评估的平均成功率分别为 86.3% 和 77.5%，并在两项真机任务上优于基线。"
  },
  "2612.01123": {
   "abstract": "Humanoid object interaction demands tightly coupled control of whole-body balance, articulated fingers, and object dynamics alongside consistent inter-skill transitions. We present DexIC, a unified framework combining differentiable robot-finger-object world-model control with statically checked, LLM-authored skill composition. Our transition model jointly predicts coupled robot, finger, and object states, optimizing policies via shared forward kinematics and contact-aware proximity and thumb-finger opposition objectives. For reset-free long-horizon execution, we introduce a verified skill registry, a 50 Hz state-preserving executor with stage-boundary feedback, and automatic SE(2) cyclic locomotion retrieval with seam blending. Trained on 4,881 curated interaction trajectories across eight categories, DexIC outperforms model-free PPO under matched budgets, boosts held-out multi-finger lift completion from 21.9% to 87.5% via contact objectives, and solves 3-10 m multi-object rearrangement where finite-horizon controllers fail. Finally, physical humanoid deployment achieves successful multi-stage lift-and-place trials on a box.",
@@ -112334,7 +112338,8 @@
   ],
   "updated": "2026-12-01T06:54:30Z",
   "venue": "",
-  "version": "v1"
+  "version": "v1",
+  "zh_summary": "提出 DexIC：用可微的机器人–手指–物体世界模型做控制，并结合经静态检查的大模型技能组合，实现人形机器人灵巧交互与技能衔接。接触目标把留出集多指举起完成率从 21.9% 提到 87.5%，并能完成 3–10 米多物体重整；真机上完成了多阶段搬放。"
  },
  "2612.01134": {
   "abstract": "Modern recommender systems leverage heterogeneous recommendation pathways to capture different aspects of user preferences, while large language models (LLMs) offer new opportunities for contextual understanding and personalized decision-making. However, richer recommendation evidence does not necessarily translate into better recommendations: relevant items may be overlooked during candidate selection, while retrieved items may remain under-ranked due to insufficient contextual preference modeling. This raises a central challenge for agentic multi-path recommendation: how to effectively coordinate heterogeneous recommendation evidence and translate it into personalized decisions. To address this challenge, we propose Agent-R, a multi-agent recommendation framework that connects two complementary processes: candidate consideration and contextual preference refinement. Specifically, a Planning Agent coordinates heterogeneous recommendation pathways to adapt candidate selection under a fixed budget, while a Ranking Agent leverages user memory, contextual information, and existing recommendation signals to refine personalized rankings. Extensive experiments across diverse recommendation domains demonstrate that Agent-R improves candidate coverage and ranking quality, achieving an average relative improvement of 17.8% in Recall@10 over the strongest multi-route fusion baselines. Further analyses reveal how candidate adaptation and contextual ranking contribute to final recommendations by discovering relevant items and refining personalized preferences.",
@@ -113267,7 +113272,7 @@
    "date": "2026-12-03",
    "line": "让模型能在本地设备（车机、手机、机器人芯片）上直接运行；有实测数据、面向部署，适合做端侧 Demo 的起点。",
    "rank": 2,
-   "solve": "目标：让模型能在本地设备（车机、手机、机器人芯片）上直接运行；让智能体记住过去的经验并持续改进。（原文要点：To address this challenge, this paper proposes Muse, a memory-based device-cloud collaborative system for efficient online video understanding.）",
+   "solve": "提出端云协同的在线视频理解系统 Muse：云端持续维护一份紧凑的视觉记忆，优先据此回答查询，必要时才从手机上传额外帧。相对现有端云基线，端到端延迟加快 1.42–1.86 倍，准确率提升 2.01–6.20 个百分点。",
    "use": "可作为在车机或机器人芯片上跑模型的端侧 Demo 起点；可作为手机与车机等多设备之间接力任务的原型参考。",
    "why": "给出了可量化的效果数据（如 提速 1.86 倍）；从设计上就面向实际部署。"
   },
@@ -113292,7 +113297,8 @@
   ],
   "updated": "2026-12-01T08:54:41Z",
   "venue": "",
-  "version": "v1"
+  "version": "v1",
+  "zh_summary": "提出端云协同的在线视频理解系统 Muse：云端持续维护一份紧凑的视觉记忆，优先据此回答查询，必要时才从手机上传额外帧。相对现有端云基线，端到端延迟加快 1.42–1.86 倍，准确率提升 2.01–6.20 个百分点。"
  },
  "2612.01298": {
   "abstract": "Vision-language-action (VLA) models widely adopt action chunking to capture temporal dependencies in action sequences. However, continuity within individual action chunks does not guarantee continuity between successive chunks. Conditioned on the same multimodal context, the action expert can generate different action chunks. At successive replanning steps, resampling may produce action chunks that are incompatible with the ongoing motion, introducing abrupt transitions at chunk boundaries and potentially leading to task failure. To address this issue, we introduce an Attention-based Dispersion Predictor (ADP) and a History-conditioned Reference Predictor (HRP) for selective history guidance. We find that attention patterns in selected heads of the action expert can predict the dispersion of action chunks sampled under the same multimodal context. ADP estimates this dispersion from a single ordinary inference. When predicted dispersion is high, HRP predicts a reference chunk conditioned on the current context and execution history. We select the closest match from multiple VLA-generated action chunks to improve cross-chunk continuity. Our method improves the average success rate of the $π_{0.5}$ baseline from 97.2% to 98.4% across the four LIBERO suites. On two real-world manipulation tasks, it increases the average success rate from 60% to 78%.",
@@ -113604,7 +113610,8 @@
   ],
   "updated": "2026-12-01T09:12:28Z",
   "venue": "CoRL",
-  "version": "v1"
+  "version": "v1",
+  "zh_summary": "提出基于三维高斯溅射的世界动作模型 GSWAM，在统一三维空间中联合建模场景动态与机器人动作，并用解耦的流匹配时间步同时学习动作生成与动作条件的未来场景预测。在仿真和真机操作任务上，两方面均优于代表性方法。"
  },
  "2612.01347": {
   "abstract": "Accurate ultrasound biometry underpins fetal growth assessment and cardiac measurement. It requires landmarks that are localized precisely. These landmarks must also form consistent measurement geometry across images. Vision foundation models provide strong general-purpose features, but turning them into reliable measurement tools requires adapting them to the structured outputs of each clinical task. In this paper, we present CoG-Bio, which adapts a frozen DINOv3 foundation encoder into a single multi-task system for nine ultrasound biometry tasks spanning fetal, cardiac and vascular anatomy. Two low-rank adaptations of this encoder, a merge-refined predictor (MRP) and an independently adapted predictor (IAP), are trained with distinct histories and supervision weights, so that they produce complementary landmark configurations. For each image, the view disagreement of each predictor under fixed flip and crop policies sets a bounded fusion weight shared by all landmarks. Conditional shape repair corrects outlying endpoints, and caliper projection enforces the geometry defined by the annotation schema. On 2,384 development images, consistency weighting reduces task-macro mean radial error (MRE) from 26.40 to 26.16 pixels relative to equal averaging, and geometric correction further reduces it to 25.69 pixels. On the 1,281-image released nine-task benchmark, which played no role in selecting candidate configurations, the final system achieves 23.67 pixels, compared with 24.20 for MRP and 24.07 for equal averaging. Ablations and qualitative analyses isolate the contribution of each stage and identify where stable, geometrically valid predictions still fail, marking where human review remains necessary. Code is available at https://anonymous.4open.science/r/CoG-Bio-FF88/",
@@ -114427,7 +114434,8 @@
   ],
   "updated": "2026-12-01T09:51:31Z",
   "venue": "",
-  "version": "v1"
+  "version": "v1",
+  "zh_summary": "提出 DQ-Flow：训练时用深度监督查询特征学习几何信息，部署时只需头戴 RGB 与本体感觉，为人形全身运动操作生成参考轨迹。在 27 自由度真机的四项任务上严格成功 61/80（76.25%），高于相同设置下基础流匹配 U-Net 的 36/80（45.00%）。"
  },
  "2612.01430": {
   "abstract": "Visuomotor policies remain bound to the robot that collected their demonstrations, arm and gripper alike. Cross-embodiment methods remove the robot from the observation but leave a rendered substitute or the real gripper in it to convey the robot-scene relation. However, the policy then still relies on a robot in its view. To address this, we propose the Action Field Policy (AFP), which expresses this relation through where its output is read rather than through the observation or the gripper's position on the table as an input. For every cell of a top-down grid over the table, AFP predicts the action chunk the gripper would execute there and executes only the one at the gripper's cell. Its observation is a heightmap built from RGB-D images with the arm and the gripper deleted. Experiments show that policies trained on a single robot transfer zero-shot to nine simulated robots while retaining 86-100% of their source success rates and from a real xArm7 to a Dobot CR5A while retaining 84-100%, exceeding the best baseline on every task.",
@@ -114674,7 +114682,8 @@
   ],
   "updated": "2026-12-01T09:58:07Z",
   "venue": "",
-  "version": "v1"
+  "version": "v1",
+  "zh_summary": "提出 DreamPulse：训练时用 RGB 关键帧与事件相机监督学习多速率动态，部署时只需 RGB。相对 DreamZero，早期训练更新耗时降低 81%、每 24 步动作块延迟降低 64%；在 LIBERO-Plus 光照变化下成功率 84.6%、总体 79.6%，正常光照真机抓放 20 次全部成功。"
  },
  "2612.01459": {
   "abstract": "Reliable visual manipulation requires observations that remain consistent as the robot and scene change. Under tight computation budgets, independent refreshes can mix fresh and stale geometry, while refreshing all observations is costly. We present CoRe, which learns the control value of executable joint refresh interventions over a persistent cache, including their immediate effects and future reuse. Matched four-branch supervision identifies packet interactions; a cache-aware reference critic completes short rollouts from the resulting cache. A lightweight router selects packets before expensive encoding, and selected features commit together with capture times preserved. Under uniform advantage-error bounds, reference-relative selection guarantees expected discounted cost no greater than that of the reference. Across three visual-reaching settings and three contact-manipulation tasks, CoRe achieves 93.333% and 90.833% success, respectively, and leads all six success, return, and cost metrics across both groups. Its continuation configuration reduces gain-prediction MAE by 14.13% relative to direct long continuation. Matched-input measurements show 30.51% lower median latency, 29.77% lower p95 latency, and 40.13% less serialized payload than encoding all packets before selection. Temporal ablations show lower control costs when preserving capture times, joint commits, and deadline gating.",
@@ -115897,7 +115906,8 @@
   ],
   "updated": "2026-12-01T12:43:30Z",
   "venue": "",
-  "version": "v1"
+  "version": "v1",
+  "zh_summary": "提出 PoolBot，将执行可行的击球规划与行走、击打强化学习策略结合，让人形机器人在球桌间走位并打完整场台球。仿真 Unitree G1 上，击打策略方向与速度的中位误差分别为 0.10 度和 5 毫米/秒，512 个随机布局中有 79.1% 能打完 8 个目标球。"
  },
  "2612.01719": {
   "abstract": "World Action Models (WAMs) have demonstrated strong generalization in robotic manipulation by imagining how scenes will evolve and using these imagined futures to guide their actions. However, their limited inference efficiency has been a barrier to real-world applications. To address this limitation, we systematically analyze WAM inference at three levels, the denoising steps, the world and action branches, and the world tokens, and find that they contribute unevenly to accurate action generation. This reveals substantial imagination redundancy, computation that the action does not need, in the static inference paradigm used by standard WAMs. Existing accelerators each reduce the redundancy at only one of these levels, with a hand-crafted rule. However, redundancy spans all three levels and varies with the scene. We therefore propose the Dynamic World Action Model (DyWAM), which replaces static inference with dynamic computation at all three levels, decided hierarchically from the whole step down to single tokens. These decisions are learned by lightweight routers trained jointly with the model under a shared objective that balances action error and computation cost. Experiments across diverse WAMs and benchmarks demonstrate that DyWAM reduces per-episode FLOPs by 3.2x to 11.1x and is cheaper than all five compared accelerators at comparable success. Notably, with OpenWAM on LIBERO, DyWAM uses 11.1x fewer FLOPs per episode and has 4.9x lower latency per action chunk than its base model, while maintaining a competitive success rate of 98.85%.",
@@ -116337,7 +116347,8 @@
   ],
   "updated": "2026-12-01T13:02:49Z",
   "venue": "",
-  "version": "v1"
+  "version": "v1",
+  "zh_summary": "提出 CAST：用少量目标域回放标签，估计仿真演示在目标环境中“按记录动作重放能否完成任务”的有效性，再结合行为覆盖筛选固定规模的训练子集。在四项操作任务的仿真到仿真及仿真到真机迁移中，均提高了策略成功率。"
  },
  "2612.01741": {
   "abstract": "Robotic demonstrations provide a rich source of task knowledge, which could be leveraged for robotic task planning. Explicit symbolic representations offer a structured interface between robotic observations and symbolic planning, enabling task knowledge to be reused across different tasks. However, constructing planning-ready symbolic representations from robotic demonstrations remains challenging, particularly in achieving temporally consistent abstraction and accurately grounded symbolic states. We propose a framework that converts robotic demonstrations into planning-ready symbolic representations by first segmenting demonstrations into symbolically consistent segments and then generating a symbolic scene graph for each segment through robot-prior-informed reasoning. The resulting scene graphs are further lifted into reusable Planning Domain Definition Language (PDDL) operators for downstream symbolic planning. Experiments on a multi-task manipulation dataset show that our method produces more accurate and planning-ready scene graphs than existing zero-shot baselines while avoiding excessive VLM inference. We further demonstrate a pipeline that reuses the automatically lifted symbolic operators for planning on previously unseen real-world tasks.",
@@ -116745,7 +116756,8 @@
   ],
   "updated": "2026-12-01T13:33:52Z",
   "venue": "",
-  "version": "v1"
+  "version": "v1",
+  "zh_summary": "提出 Poetics 统一训练框架，让单一生成式患者模型补全缺失观测、预测后续结局，并随新证据更新预测。在 UK Biobank 留出集上，365 天诊断与用药记录的宏观 AUROC 为 0.8315，高于直方图梯度提升的 0.8156；在外部 MIMIC-IV 队列上，同诊次化验补全的 CRPS 也有下降。"
  },
  "2612.01806": {
   "abstract": "Autoregressive vision-language-action (VLA) models enable expressive trajectory planning for autonomous driving. However, sequential action-token generation introduces substantial inference latency. Our observations reveal opportunities for acceleration: near-term waypoints admit inexpensive motion-based approximation, while lightweight contextual prediction and conversion from action tokens to physical coordinates incur little overhead. Motivated by these findings, this paper proposes Trailblazer, a speculative decoding framework in which a lightweight draft acts as a trailblazer, charting a candidate trajectory for the frozen autoregressive driving VLA to verify and complete. A compact draft head reuses multimodal prefill features and ego-motion inputs, combining a kinematic prior with learned coordinate residuals to predict all waypoints jointly. The head is supervised by trajectories generated through the frozen target's per-step Top-1 token selection, encouraging agreement with its planning behavior. The target evaluates the proposal in a single parallel verification pass, and geometric comparison in metric waypoint space determines the longest acceptable prefix. The target then completes the remaining trajectory without further drafting. Experiments on nuScenes achieve 2.17x and 2.89x decoding speedups on OpenDriveVLA-0.5B and the Qwen3-VL-4B driving policy trained with R&B-EnCoRe (trajectory-only), respectively. End-to-end speedups are 1.65x and 2.73x, with small changes in waypoint L2 error and collision rate.",
@@ -117550,7 +117562,8 @@
   ],
   "updated": "2026-12-01T14:21:32Z",
   "venue": "",
-  "version": "v1"
+  "version": "v1",
+  "zh_summary": "提出 ReViSE：用前沿视觉语言模型离线诊断失败回合并标注纠正性视觉语言样本，再与成功及改写指令的数据一起共训 VLA 策略。在 LIBERO-PRO 任务扰动下比最强基线高 8.40%；真机零售任务三轮迭代后，成功率比拒绝采样微调高 11.73 个百分点。"
  },
  "2612.01891": {
   "abstract": "In this technical report, we introduce TranscribePsy-250M, a family of compact multilingual speech recognition models for on-device use. TranscribePsy-250M-EU covers 25 European languages and uses CAFE, a feature distillation method with language-routed adapters. TranscribePsy-250M-EU-sub covers the eight languages of Multilingual LibriSpeech (MLS). We also release two on-device builds of each model: an 8-bit (Q8_0) GGUF model and a 6-bit palettized Core ML model for the Apple Neural Engine (ANE). All models are initialized by structured pruning of Parakeet-TDT-0.6B-v3 and trained by knowledge distillation on 564k hours of speech. TranscribePsy-250M-EU reaches a word error rate (WER) of 8.02 on the 16 English and multilingual test sets of the Open ASR Leaderboard, 6.58 on the MLS test sets of eight languages and 21.56 on the Common Voice v25 test sets of 24 languages, ahead of every model of similar size that we evaluate. TranscribePsy-250M-EU-sub lowers the first two to 7.50 and 5.87, and sets the new Pareto frontier of multilingual WER and model size on the official Open ASR Leaderboard. On six phones, the GGUF builds of both models run at a real-time factor of 0.026 to 0.075 and have lower latency and memory than all six other systems we compare. On the ANE, the Core ML build of TranscribePsy-250M-EU runs up to 403 times faster than real time. Compared with a state-of-the-art Core ML model, TranscribePsy-250M-EU-sub-coreml is better on every inference metric we measure. All models are released under the Apache 2.0 license.",
@@ -118225,7 +118238,8 @@
   ],
   "updated": "2026-12-01T15:42:00Z",
   "venue": "",
-  "version": "v1"
+  "version": "v1",
+  "zh_summary": "提出无需训练的停止规则 CliffStop，为已发布的世界动作模型自动决定每个控制块需要几次去噪调用、调用哪些步。在 RoboTwin 2.0 上，三种已发布模型的去噪加速 3.6–18.3 倍，成功率变化仅在 -0.7 到 +0.1 个百分点之间。"
  },
  "2612.02077": {
   "abstract": "World action models (WAMs) typically leverage pretrained video generation backbones to couple robot action prediction with future visual dynamics modeling, enabling policies to anticipate how the environment may evolve. Although WAMs differ in how predicted futures are used at inference, future visual prediction remains a common training objective that encourages the model to learn how the scene may evolve from the current observation. We argue that, since scene evolution is inferred from the current observation and the observation stream is already updated throughout the video backbone to support action prediction, future tokens can leverage its progressively refined representations through attention to predict future frames without being updated at every layer. However, existing WAMs largely inherit full-depth future-token processing from pretrained video generators, incurring substantial training cost. Building on this insight, we introduce LeanWAM, an efficient imagination framework that employs boundary-anchored sparse depth routing to enable asymmetric computation within a shared backbone. LeanWAM preserves the original video prediction objective and supervision while substantially reducing training cost. Experiments across three action-future coupling schemes, including joint prediction, inverse-dynamics modeling, and representation-only designs, on LIBERO, RoboTwin 2.0, and real-world robotic manipulation tasks show that LeanWAM can reduce the computational cost of training by up to 2.04$\\times$ while improving task success.",
@@ -118322,7 +118336,8 @@
   ],
   "updated": "2026-12-01T15:45:13Z",
   "venue": "",
-  "version": "v1"
+  "version": "v1",
+  "zh_summary": "提出 LeanWAM：用边界锚定的稀疏深度路由，让未来视觉 token 不必在共享骨干的每一层都更新，从而在保持原有视频预测目标的同时降低训练成本。在多种动作–未来耦合方案及仿真、真机任务上，训练计算量最高可降约 2.04 倍，并提升任务成功率。"
  },
  "2612.02078": {
   "abstract": "World-action models (WAMs) jointly learn robot actions and visual dynamics for manipulation. When trained through imitation, these models can learn to complete tasks successfully but still inherit the slow pace of demonstrations, prolonging task-completion time. Humans adapt their pace to the current task state, combining rapid movements with slower, precise adjustments to complete tasks quickly and successfully. Inspired by this ability, we aim to enable robots to adjust their execution speed during a task. We present SpeedWAM, a framework for reducing task-completion time while maintaining high success rates through motion-aware adaptive speed control. We jointly train a speed-conditioned world-action model on action and video targets sampled from the same demonstrations at different time intervals. During execution, we first generate action chunks under different speed conditions, then compare their proposed motions using task context, including current robot state and execution history, to select one for execution. On RoboTwin, SpeedWAM achieves an average $1.77\\times$ speedup in total task-completion time compared with unaccelerated execution of the same model. Compared with using the highest speed condition throughout the task, adaptive control improves success rate by 6.38 percentage points. On real robots, adaptive control achieves an average $1.67\\times$ speedup over unaccelerated execution and improves average success rate by 21.67 percentage points compared with using the highest speed condition throughout the task.",
@@ -118433,7 +118448,8 @@
   ],
   "updated": "2026-12-01T15:45:22Z",
   "venue": "",
-  "version": "v1"
+  "version": "v1",
+  "zh_summary": "提出 SpeedWAM：按不同时间间隔联合训练速度条件世界动作模型，执行时根据当前状态与历史在多种速度方案中选择动作。在 RoboTwin 上任务完成时间平均加快 1.77 倍，自适应控速比全程最高速成功率高 6.38 个百分点；真机上分别为 1.67 倍加速和 21.67 个百分点。"
  },
  "2612.02100": {
   "abstract": "Robotic truck unloading and depalletizing lack a common benchmark: perception is scored on photo datasets, and manufacturers report pick rates on private sites. We introduce UnloadBench, to our knowledge the first benchmark in which complete systems for these tasks, from perception to motion, unload mixed loads in closed loop. A system drives a replaceable robot through frozen physics scenes using sensor streams, proprioception and the shipment manifest, without ground truth. Only simulator-verified outcomes enter the score. A benchmark-side ledger counts delivered, disturbed and damaged items and checks the system's own claims. An episode is void if the robot or its load penetrates the carrier, the conveyor or the robot itself by more than 5 mm or if the robot would tip over; a carton it presses in by more than 5 mm or beyond 2.5 kN counts as damaged. The 1,000 test scenes cover containers, trailers, box trucks and pallets in four difficulty tiers. Their loads are generated from site photos and delivery records of a commercial unloader's deployments, rendered photorealistically, and compared with 1,125 of its reviewed picks and 704 picks by human workers. We evaluate a privileged oracle, a perception-only reference stack, a vision-language-model (VLM) picker, two end-to-end policies ($π_{0.5}$ and ACT) and our dual world model, which ranks candidate picks by their predicted outcomes and effects on the rest of the load. Under the same pick executor the oracle reaches an UnloadBench Score (UBS) of 68 on trucks and 89 on pallets; the perception-based systems fall far behind on trucks, where the wall hides the load (ours 39, the reference stack 3), and less on pallets seen from above (74 and 50), and the end-to-end policies deliver almost nothing. Scores of single picks compress these gaps, which the whole job reveals.",
@@ -118545,7 +118561,8 @@
   ],
   "updated": "2026-12-01T15:53:55Z",
   "venue": "",
-  "version": "v1"
+  "version": "v1",
+  "zh_summary": "提出 UnloadBench，据作者所知是首个让卸车与拆托系统从感知到运动闭环卸下混合货物、且不依赖真值标签打分的基准，含 1000 个测试场景。特权神谕在卡车/托盘上的 UBS 为 68/89，基于感知的系统在墙壁遮挡的卡车场景上明显落后（作者方法 39，参考栈仅 3），端到端策略几乎没有分数。"
  },
  "2612.02116": {
   "abstract": "Existing mobile manipulation benchmarks primarily evaluate terminal-state success, largely overlooking how robots execute tasks to meet user preferences. In household settings, user preferences govern intermediate decisions such as object selection, action ordering, efficiency, and safety. We introduce Preference-Aligned Mobile Manipulation (PAMM), a task formulation that integrates explicit human preferences into complex tasks with causally connected navigation and manipulation. Under a shared terminal objective, PAMM formalizes process-level preferences across four behavioral semantics: functional, categorical, greedy, and safety, providing structured intermediate state definitions and supervision for long-horizon execution. These preferences are instantiated in tasks requiring agents to coordinate navigation and manipulation across spatially separated workspaces, resolve subtask dependencies, and optimize a global objective under configurable priorities. To build PAMM, we develop an end-to-end pipeline for preference-aware task generation, trajectory collection, and behavior evaluation, yielding over 2,600 complex trajectories via agent-driven collection and human teleoperation. We systematically evaluate representative embodied models and agents by jointly measuring preference compliance, final task accuracy, and action efficiency. Furthermore, we analyze discrepancies between semantic preference-driven agents and end-to-end policies to verify the interpretability of these preferences. PAMM extends mobile manipulation evaluation beyond terminal-state success by explicitly accounting for human preferences over both task outcomes and execution behaviors.",
@@ -118808,7 +118825,8 @@
   ],
   "updated": "2026-12-01T16:35:45Z",
   "venue": "",
-  "version": "v1"
+  "version": "v1",
+  "zh_summary": "提出 LiRA-Bench，从 7 项任务、31 个单因素外观维度、9 种复合光照和 3 个严重等级，细粒度评估机器人操作对光照的鲁棒性以及训练时光照增强的收益。实验表明，阴影、高光和光照方向等空间结构变化通常比整体明暗变化更能导致性能下降，且增强收益也因因素和任务而异。"
  },
  "2612.02194": {
   "abstract": "Dexterous retargeting requires robot hands to reproduce human manipulation despite differences in hand morphology and contact geometry. Kinematic mappings provide robot commands, but preserving the demonstrated object motion often requires further optimization for each trajectory. We present ReDexT, a shared residual policy that adjusts these commands using the execution state and reference motion. Our training combines control augmentation with broader motion coverage to improve generalization to new trajectories. We first perturb successful optimized control sequences while retaining their motion targets, then expand training to additional trajectories using inverse-kinematics commands. On 256 benchmark cases in single-hand simulation, ReDexT achieves 56.12% zero-shot success, compared with 51.72% for ManipTrans and 49.87% for SPIDER. Adapting one policy on the evaluated targets raises success to 81.38% after 10k updates. Single-trajectory adaptation raises unseen-object success from 28.25% to 60.45% in 7.3 minutes per trajectory on average. Ablations identify control augmentation and motion coverage as the main contributors to zero-shot performance. Separately trained policies extend the procedure to four additional robot hands. Project page: https://aim-uofa.github.io/ReDexT/.",
@@ -119964,6 +119982,7 @@
   ],
   "updated": "2026-12-01T18:59:41Z",
   "venue": "",
-  "version": "v1"
+  "version": "v1",
+  "zh_summary": "提出 CohereWorld，用跨动作分支一致性与长时程闭环一致性两项奖励，对交互式视频世界模型做强化学习后训练，并发布配套基准 CohereBench 与数据 CohereData。在跨动作与闭环一致性上取得领先，并提升了 VBench 的主体与背景一致性。"
  }
 }
