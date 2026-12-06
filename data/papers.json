@@ -119992,7 +119992,7 @@
    "schools": {},
    "sources": [],
    "status": "pending",
-   "tries": 3
+   "tries": 4
   },
   "authors": [
    {
@@ -137630,14 +137630,27 @@
     "北京大学: Peking University, 4"
    ],
    "schools": {
-    "pku": [],
-    "tsinghua": []
+    "pku": [
+     "Qize Yu",
+     "Zetian Song",
+     "Yue Chen",
+     "Bowen Ping",
+     "Jiaqi Zhang",
+     "Chang Liu"
+    ],
+    "tsinghua": [
+     "Yifan Xie",
+     "Jinkun Liu",
+     "Mengdi Xu",
+     "Wenbo Ding"
+    ]
    },
    "sources": [
+    "openalex",
     "pdf"
    ],
-   "status": "pdf",
-   "tries": 2
+   "status": "pdf+openalex",
+   "tries": 3
   },
   "authors": [
    {
