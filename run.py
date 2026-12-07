@@ -6,11 +6,12 @@
   python3 run.py --sync URL      # first merge a published store (raw papers.json URL) into the local store
   python3 run.py --mark-sent     # record the current digest as sent (so tomorrow's digest only has newer papers)
   python3 run.py --no-pdf        # skip PDF affiliation parsing (faster, lower coverage)
+  python3 run.py --rebuild --citations   # (re)fetch citation counts for every stored paper, then rebuild
 """
 import os, sys, json, argparse, datetime as dt, time, traceback
 ROOT = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, ROOT)
-from radar import config as C, arxiv, affil, summarize, site, digest, interest, publish
+from radar import config as C, arxiv, affil, summarize, site, digest, interest, publish, citations
 
 DATA = os.path.join(ROOT, "data")
 STORE = os.path.join(DATA, "papers.json")
@@ -178,6 +179,8 @@ def sync(store, url):
                 loc["pick"] = p["pick"]
             if p.get("zh_summary") and not loc.get("zh_summary"):
                 loc["zh_summary"] = p["zh_summary"]
+            if p.get("cite") and (p["cite"].get("at") or "") >= (loc.get("cite") or {}).get("at", ""):
+                loc["cite"] = p["cite"]
             if len(p.get("affil", {}).get("sources", [])) > len(loc.get("affil", {}).get("sources", [])):
                 loc["affil"], loc["flag"] = p["affil"], p.get("flag", [])
     # the published site is authoritative for picks of any day it already has picks for
@@ -243,6 +246,8 @@ def main():
     ap.add_argument("--no-push", action="store_true", help="with --publish-digest: write files only (no git, no mark-sent)")
     ap.add_argument("--no-pdf", action="store_true")
     ap.add_argument("--no-digest", action="store_true")
+    ap.add_argument("--citations", action="store_true", help="re-fetch citation counts for ALL papers (also with --rebuild)")
+    ap.add_argument("--no-citations", action="store_true", help="skip the daily citation refresh")
     ap.add_argument("--reseed-picks", action="store_true", help="recompute the whole picks archive (per submission day)")
     ap.add_argument("--candidates", default="", help="(debug) extra candidate JSON {id: paper} to merge")
     ap.add_argument("--backfill-cockpit", type=int, default=0, metavar="DAYS", help="one-off cockpit backfill (site only, never mailed)")
@@ -288,6 +293,14 @@ def main():
                                             "flagged": sum(bool(p.get("flag")) for p in new)})
         state["runs"] = state["runs"][-60:]
 
+    # citation counts (Semantic Scholar + OpenAlex): daily runs refresh papers not yet refreshed today;
+    # --citations forces a full refresh. Best effort: failures keep the previous values.
+    if (not a.rebuild and not a.no_citations) or a.citations:
+        try:
+            citations.refresh(store, log=log, ua=C.USER_AGENT, force=a.citations)
+        except Exception as e:
+            log(f"Citations refresh failed: {e} (continuing with previous values)")
+
     if a.rebuild:  # re-apply the (possibly updated) classifier to the stored papers
         for aid in list(store):
             topics, score = arxiv.classify(store[aid])
@@ -322,6 +335,7 @@ def main():
     for p in store.values():  # refresh reason text (e.g. after a Chinese summary was added)
         if p.get("pick"):
             p["pick"].update(interest.reasons(p, p["interest"]))
+    citations.recompute_per_day(store)
     save(STORE, store)
     save(STATE, state)
 

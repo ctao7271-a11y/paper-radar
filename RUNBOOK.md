@@ -85,6 +85,8 @@ git add -A && git commit -m "update pipeline" && git push
 | `python3 run.py --publish-digest --no-push` | 只写文件（本地检查用，不推送、不标记） |
 | `python3 run.py --mark-sent` | 记录当前邮件已发送（仅手动另行发出时用） |
 | `python3 run.py --rebuild --reseed-picks` | 按当前规则重新挑选全部往期重点推荐（慎用） |
+| `python3 run.py --rebuild --citations --no-digest` | 强制刷新全库引用数（Semantic Scholar + OpenAlex）并重建网站 |
+| `python3 run.py --no-citations` | 本次运行跳过引用数刷新 |
 | `gh workflow run daily-update -R ctao7271-a11y/paper-radar` | 手动触发网站更新 |
 | `gh run list -R ctao7271-a11y/paper-radar` | 查看网站更新运行记录 |
 
@@ -103,6 +105,22 @@ git add -A && git commit -m "update pipeline" && git push
 - **邮件**：主题多一项“垂类训练 N”，正文多一节“其他值得关注 · 垂类模型训练”（最多 6 篇）。不参与推荐度兴趣权重（所以很少进“重点推荐”）。
 - **回溯**：`python3 run.py --backfill-vertical 90 --no-digest`（2026-11-30 已做一次：90 天约 140 篇，带 `backfill: true`，只上网站、不进邮件）。
 - 抽检（2026-11-30）：随机 30 篇约 27 篇确属“领域模型训练”，误收多为“领域模型评测”类；误收可加入 `data/rejected_ids.json`。
+
+## 引用量（`radar/citations.py`，2026-12-07）
+- **口径**：引用数 `n` = max(Semantic Scholar `citationCount`, OpenAlex `cited_by_count`)；只有一边有数就用那边，两边都没有记 `null`（网站/邮件显示“暂无”）。日均 `pd` = `n` ÷ max(1, 距 arXiv 首版天数)（首版日期 = 论文的 `published` 字段，北京时间日期），保留 2 位小数；每次重建都按当天日期重算。
+- **存储**（`data/papers.json` 每篇的 `cite`）：`ss`（S2 原始值）、`oa`（OpenAlex 原始值）、`n`、`pd`、`at`（数据更新日期，北京时间 YYYY-MM-DD）、`h`（最近 10 次 `[日期, n]` 快照，算“近 7 天新增”）。网站月份 JSON 里是 `ci`（=n）、`cd`（=pd）、`ca`（=at）、`hot`（1=高引）；`manifest.json` 的 `cite` = 当前阈值 `{pd, n, n_any, q, at, hot}`。旧字段不变。
+- **抓取**：
+  - Semantic Scholar：`POST https://api.semanticscholar.org/graph/v1/paper/batch?fields=citationCount`，body `{"ids": ["ARXIV:2611.12345", …]}`，每批 ≤500，批间隔 1.1 秒。
+  - OpenAlex：`GET https://api.openalex.org/works?filter=doi:10.48550/arxiv.<id>|…&select=doi,ids,cited_by_count`，每批 50。OpenAlex 常把 arXiv 预印本合并到正式发表版本（返回的 `doi` 是期刊/会议 DOI），所以按结果里的 `ids.arxiv` 对回论文。
+  - 429 / 5xx / 网络错误：指数退避重试（2→4→8→16 秒，共 5 次，尊重 `Retry-After`）。某一批最终失败只影响这一批：该来源保留旧值；两边都失败的论文整条不动（`at` 不变）；不会让整次运行失败（外层还有 try/except）。
+  - 无密钥匿名调用。OpenAlex 匿名额度是“同一出口 IP 每天共享 $0.10”（一次列表请求 $0.0001，全库约 35 次/天，远低于额度）。可选：设置环境变量 `OPENALEX_API_KEY`（OpenAlex 免费 key，$1/天）或 `S2_API_KEY`（Semantic Scholar key，走 `x-api-key`），代码会自动使用；不设也能跑。
+- **什么时候刷新**：每次非 `--rebuild` 的运行（GitHub Action 09:10 的 `daily-update`、box routine 的 `--sync`）在抓取新论文之后刷新**全库**里“今天还没刷新过”的论文（新论文当天就有数；Action 已刷新过的，box 同步过来后不再重复请求）。`--sync` 合并时取 `at` 更新的那份 `cite`。push 触发的 `--rebuild` 不联网，只重算日均。
+- **手动全量回填 / 强制刷新**：`python3 run.py --rebuild --citations --no-digest`（约 40 秒，1,700 篇）。在 `repo-bundle/` 里跑完后提交 `data/papers.json site/` 并 push 即可上线；跳过刷新：`--no-citations`。
+- **高引标记**（网站卡片 “▲ 高引” 胶囊 + 引用数变粉色；邮件里“高引”小标签）：总引用 ≥ 10，**或** 总引用 ≥ 5 且日均 ≥ 阈值。阈值 = 有引用（≥1）论文的日均 90 分位，下限 0.1，每次构建按当时数据重算（写在 `manifest.json` 的 `cite.pd`）。为什么不用全库分位：库里 9 成论文是 0 引用（2026-12-07 回填：1,661 篇中 1,505 篇为 0，156 篇 ≥1，仅 9 篇 ≥5），全库任何分位都是 0；只看日均又会让“发布 4 天、1 次引用（日均 0.25）”的论文上榜，所以加了总引用下限。2026-12-07 的阈值 = 0.17，共 5 篇高引。改规则：`radar/citations.py` 顶部的 `HOT_Q, HOT_N, HOT_PD_FLOOR, HOT_N_ANY`。
+- **网站**：每张卡片“推荐度”旁边显示“引用 N · 日均 X · MM-DD（数据日期）”，悬停有口径说明；筛选栏“排序”下拉：按日期（默认，原来的按天分组）/ 按引用量 / 按日均引用（URL `#o=cite` / `#o=pd`，可与方向、清北航、搜索组合，“重点推荐”视图同样可用；“阅读清单”视图不显示）。
+- **邮件**：每篇论文的链接行后加“· 引用 N · 日均 X”（0 引用显示“引用 0”，未收录显示“引用 暂无”），纯文本版每篇多一行；正文末尾（“完整列表”之前）新增一节“近期高引用增速”：库内 arXiv 首版在 60 天内、引用 ≥ 3 的论文，按近 7 天新增引用（有快照历史后）再按日均排序，最多 5 篇。主题、收件人、发送方式不变。
+- **抽查**：S2 网页 `https://www.semanticscholar.org/arxiv/<id>`；OpenAlex `https://api.openalex.org/works/doi:10.48550/arxiv.<id>`（看 `cited_by_count`）。两边数字经常不同（各自收录的引用来源不同），网站显示较大的那个。
+- **测试**：`python3 tests/test_citations.py`（离线，模拟接口）。
 
 ## 机构解析说明
 - 顺序：arXiv 元数据 → PDF 首页（普通文本 + `-layout` 文本，按作者上标与单位编号/列位置对应；“X is with … University” 脚注；所有单位同校则全员；邮箱前缀）→ OpenAlex（仅在 PDF 无法定位具体作者时补充；新论文常延迟，且有时把所有机构赋给所有作者，故优先级最低）。

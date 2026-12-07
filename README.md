@@ -13,6 +13,7 @@
 3. **机构解析**（`radar/affil.py`）：arXiv 元数据 → 论文 PDF 前两页（pdftotext，作者上标与单位编号对应）→ OpenAlex（按 DOI `10.48550/arXiv.<id>`，提供逐作者机构）。新论文在 OpenAlex 中通常有数天延迟，未解析完整的论文会在之后 14 天内自动复查。
 4. **摘要**：自动抽取摘要中的关键句（"we propose…"）+ 中文关键词标签；`data/zh_summaries.json` 中可写入人工中文简介（id → 文本），重建时自动合并。
 5. **推荐度与重点推荐**（`radar/interest.py`）：兴趣权重（端侧部署、模型压缩/加速、智能体记忆、跨设备协同、座舱交互、具身智能）+ 可落地信号（公开代码、真机/实车实验、延迟/显存数据、面向部署、即插即用），偏理论工作降权但保留；每天挑 3–5 篇，规则生成“解决什么 / 为什么可落地 / 可以用来做 / 一句话”。往期推荐见网站“★ 重点推荐”视图（`site/data/picks.json`）。
-6. **输出**：`site/`（网站），`out-digest/latest.html|txt`（每日邮件正文，本地生成，不入库）。
+6. **引用量**（`radar/citations.py`）：按 arXiv ID 批量查 Semantic Scholar 与 OpenAlex，取较大值；日均 = 总引用 ÷ 距首版天数；网站可按引用量/日均排序并标“高引”，邮件每篇标引用数并有“近期高引用增速”一节（见 `RUNBOOK.md`）。
+7. **输出**：`site/`（网站），`out-digest/latest.html|txt`（每日邮件正文，本地生成，不入库）。
 
 人工修正：把误收论文的 ID 加入 `data/rejected_ids.json` 即会从库与网站中移除。

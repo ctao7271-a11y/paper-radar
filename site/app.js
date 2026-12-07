@@ -11,7 +11,7 @@
   const SIG = { code: "开源/项目页", real: "真实设备/真机实验", numbers: "延迟/显存等数据", deploy: "面向部署", plug: "免训练/即插即用", open_model: "基于开源模型" };
   const SRC = { pdf: "PDF 首页", openalex: "OpenAlex", arxiv: "arXiv" };
   const WD = ["周日", "周一", "周二", "周三", "周四", "周五", "周六"];
-  const st = { view: "list", topic: "all", onlyFlag: false, schools: new Set(["tsinghua", "pku", "buaa"]), q: "", it: "" };
+  const st = { view: "list", topic: "all", onlyFlag: false, schools: new Set(["tsinghua", "pku", "buaa"]), q: "", it: "", sort: "" };
   let manifest = null, loaded = 0, papers = [], picks = [];
   const $ = (s) => document.querySelector(s);
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -193,6 +193,7 @@
     st.onlyFlag = h.get("f") === "1";
     if (h.get("s")) st.schools = new Set(h.get("s").split(",").filter((x) => SCHOOL[x]));
     st.q = h.get("q") || "";
+    st.sort = ["cite", "pd"].includes(h.get("o")) ? h.get("o") : "";
   }
   function writeHash() {
     const h = new URLSearchParams();
@@ -202,6 +203,7 @@
     if (st.onlyFlag) h.set("f", "1");
     if (st.onlyFlag && st.schools.size < 3) h.set("s", [...st.schools].join(","));
     if (st.q) h.set("q", st.q);
+    if (st.sort) h.set("o", st.sort);
     const s = h.toString();
     history.replaceState(null, "", s ? "#" + s : location.pathname);
   }
@@ -215,6 +217,7 @@
     $("#schools").hidden = !st.onlyFlag;
     document.querySelectorAll("#schools .chip").forEach((c) => c.classList.toggle("on", st.schools.has(c.dataset.school)));
     $("#q").value = st.q;
+    $("#sort").value = st.sort;
   }
 
   // ---------------------------------------------------------------- data
@@ -258,10 +261,34 @@
       return `<span class="badge" title="${esc(SCHOOL[k])}作者：${esc(who.join(", ") || "未能定位到具体作者")}">${SCHOOL[k]} <em>${esc(names)}</em></span>`;
     }).join("");
   }
+  // citations: ci = max(Semantic Scholar, OpenAlex) or null (not indexed yet), cd = per day since arXiv v1, ca = data date
+  const fmtPd = (x) => (x == null ? "—" : String(+x.toFixed(x >= 10 ? 1 : 2)));   // 1.27, 0.1, 12.3, 0
+  function citeHTML(p) {
+    if (!("ci" in p)) return "";
+    const date = p.ca ? `<em>${esc(p.ca.slice(5))}</em>` : "";
+    const tip = `引用数取 Semantic Scholar 与 OpenAlex 两边的较大值；日均 = 总引用 ÷ 距 arXiv 首版天数（至少 1 天）。数据日期 ${esc(p.ca || "—")}（北京时间）`;
+    if (p.ci == null) return `<span class="cite none" title="${tip}">引用 暂无${date ? " · " + date : ""}</span>`;
+    return `<span class="cite${p.ci ? "" : " zero"}${p.hot ? " hot" : ""}" title="${tip}">引用 <b>${p.ci}</b> · 日均 <b>${fmtPd(p.cd)}</b>${date ? " · " + date : ""}</span>`;
+  }
   function sigs(p) {
     const out = (p.sig || []).map((k) => `<span>${SIG[k]}</span>`);
     if (p.th) out.push('<span class="th">偏理论</span>');
-    return `<div class="sig"><span class="rec" title="按研究兴趣与可落地信号计算的推荐度">推荐度 ${Math.round(p.r || 0)}</span>${out.join("")}</div>`;
+    return `<div class="sig"><span class="rec" title="按研究兴趣与可落地信号计算的推荐度">推荐度 ${Math.round(p.r || 0)}</span>${citeHTML(p)}${out.join("")}</div>`;
+  }
+  function hotPill(p) {
+    if (!p.hot) return "";
+    const h = (manifest && manifest.cite) || {};
+    return `<span class="pill hot" title="高引用：总引用 ≥ ${h.n_any ?? 10}，或总引用 ≥ ${h.n ?? 5} 且日均 ≥ ${h.pd ?? "—"}（有引用论文日均的前 10%）">▲ 高引</span>`;
+  }
+  const citeKey = (p) => (st.sort === "pd" ? p.cd : p.ci) ?? -1;
+  function citeSorted(items) {
+    return items.slice().sort((a, b) => citeKey(b) - citeKey(a) || (st.sort === "pd" ? (b.ci ?? -1) - (a.ci ?? -1) : (b.cd ?? -1) - (a.cd ?? -1)) || (b.d > a.d) - (b.d < a.d) || (b.r || 0) - (a.r || 0));
+  }
+  function renderCiteSorted(items, showWhy, scope) {
+    const lab = st.sort === "pd" ? "按日均引用排序" : "按引用量排序";
+    const c = (manifest && manifest.cite) || {};
+    const g = citeSorted(items);
+    return `<section><div class="day cs"><h2>${lab}</h2><span>${g.length} 篇${scope} · 数据日期 ${esc(c.at || "—")}（Semantic Scholar / OpenAlex 取较大值）</span></div>${g.map((p) => card(p, showWhy)).join("")}</section>`;
   }
   function why(p) {
     const k = p.pk;
@@ -285,7 +312,7 @@
     const en = p.en ? `<p class="en"><span class="k">要点</span>${esc(p.en)}</p>` : "";
     return `<article class="card${flag ? " flag" : ""}${pk ? " pick" : ""}${myList[p.id] ? " saved" : ""}" data-id="${esc(p.id)}">
       ${head(p.id)}
-      <div class="cardhead">${p.pk ? `<span class="pill pick">★ 推荐${pk ? "" : " " + esc(p.pk.date.slice(5))}</span>` : ""}${p.tp.map((t) => `<span class="pill t-${t}">${TOPIC[t]}</span>`).join("")}${badges(p)}${p.v ? `<span class="pill venue">${esc(p.v)}</span>` : ""}</div>
+      <div class="cardhead">${p.pk ? `<span class="pill pick">★ 推荐${pk ? "" : " " + esc(p.pk.date.slice(5))}</span>` : ""}${hotPill(p)}${p.tp.map((t) => `<span class="pill t-${t}">${TOPIC[t]}</span>`).join("")}${badges(p)}${p.v ? `<span class="pill venue">${esc(p.v)}</span>` : ""}</div>
       <h3><a href="https://arxiv.org/abs/${esc(p.id)}" target="_blank" rel="noopener" data-open="${esc(p.id)}">${esc(p.t)}</a></h3>
       <p class="au">${authors(p)}</p>
       ${pk ? why(p) : ""}
@@ -361,6 +388,12 @@
     if (st.view === "mine") { renderMine(); return; }
     if (st.view === "picks") {
       const items = picks.filter(match);
+      if (st.sort) {
+        $("#list").innerHTML = items.length ? renderCiteSorted(items, true, "推荐") : '<p class="empty">没有符合条件的推荐论文。</p>';
+        $("#count").textContent = `往期推荐 ${picks.length} 篇 · 显示 ${items.length}`;
+        $("#more").hidden = true;
+        return;
+      }
       const groups = new Map();
       for (const p of items) { if (!groups.has(p.pk.date)) groups.set(p.pk.date, []); groups.get(p.pk.date).push(p); }
       let html = "";
@@ -375,6 +408,12 @@
     }
     $("#more").hidden = loaded >= manifest.months.length;
     const items = papers.filter(match);
+    if (st.sort) {
+      $("#list").innerHTML = items.length ? renderCiteSorted(items, false, `（已加载 ${loaded}/${manifest.months.length} 个月）`) : '<p class="empty">没有符合条件的论文。</p>';
+      const nHot = items.filter((p) => p.hot).length;
+      $("#count").textContent = `显示 ${items.length} 篇 · 高引 ${nHot} 篇 · 已加载 ${loaded}/${manifest.months.length} 个月`;
+      return;
+    }
     const groups = new Map();
     for (const p of items) { if (!groups.has(p.d)) groups.set(p.d, []); groups.get(p.d).push(p); }
     let html = "";
@@ -415,6 +454,7 @@
     document.addEventListener("click", (e) => { const b = e.target.closest("button[data-rm]"); if (b) { setChecked(b.dataset.rm, false); render(); } });
     window.addEventListener("storage", (e) => { if (e.key === LS_LIST) { myList = lsGet(LS_LIST); badge(); render(); } });
     let t;
+    $("#sort").addEventListener("change", (e) => { st.sort = e.target.value; update(); });
     $("#q").addEventListener("input", (e) => { clearTimeout(t); t = setTimeout(() => { st.q = e.target.value.trim(); update(); }, 150); });
     $("#more").addEventListener("click", async () => { $("#more").disabled = true; await loadMore(1); $("#more").disabled = false; render(); });
     // auth modal

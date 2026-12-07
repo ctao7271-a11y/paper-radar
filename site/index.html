@@ -9,7 +9,7 @@
 <meta name="theme-color" content="#F7F6FC">
 <meta name="color-scheme" content="light">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css?v=d4b5a378">
+<link rel="stylesheet" href="style.css?v=46e619c1">
 </head>
 <body>
 <header class="top">
@@ -81,6 +81,11 @@
       <button class="chip on" data-school="pku">北大</button>
       <button class="chip on" data-school="buaa">北航</button>
     </div>
+    <label class="sortsel" title="引用数 = Semantic Scholar 与 OpenAlex 取较大值；日均 = 总引用 ÷ 距 arXiv 首版天数"><span>排序</span><select id="sort" aria-label="排序">
+      <option value="">按日期（推荐度）</option>
+      <option value="cite">按引用量</option>
+      <option value="pd">按日均引用</option>
+    </select></label>
     <input type="search" id="q" placeholder="搜索标题 / 作者 / 关键词 / arXiv ID" aria-label="搜索">
     <div class="interests" id="interests" hidden aria-label="按兴趣方向筛选推荐"></div>
   </div>
@@ -141,7 +146,7 @@
   </form>
 </aside>
 <script src="supabase-2.119.2.js" defer></script>
-<script src="app.js?v=d4b5a378" defer></script>
-<script src="chat.js?v=d4b5a378" defer></script>
+<script src="app.js?v=46e619c1" defer></script>
+<script src="chat.js?v=46e619c1" defer></script>
 </body>
 </html>

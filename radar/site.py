@@ -1,12 +1,13 @@
 """Static site builder. Output: site/index.html, site/app.js, site/style.css, site/data/*.json"""
 import os, json, datetime as dt, shutil
-from . import config as C
+from . import config as C, citations
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ASSETS = os.path.join(HERE, "assets")
 
-def slim(p):
+def slim(p, cut=None):
     af = p.get("affil", {})
+    ci = p.get("cite") or {}
     return {
         "id": p["id"],
         "t": p["title"],
@@ -28,6 +29,11 @@ def slim(p):
         "th": int(p.get("interest", {}).get("theory", False)),
         "pk": p.get("pick") or None,
         "s": round(max(p.get("score", {}).get(t, 0) for t in p.get("topics", ["x"])) if p.get("topics") else 0, 1),
+        # citations: ci = max(Semantic Scholar, OpenAlex) or null, cd = per day, ca = data date (Beijing), hot = 1
+        "ci": ci.get("n"),
+        "cd": ci.get("pd"),
+        "ca": ci.get("at", ""),
+        "hot": int(citations.is_hot(p, cut)),
     }
 
 def build(store, state, out):
@@ -43,9 +49,10 @@ def build(store, state, out):
     html = html.replace('href="style.css"', f'href="style.css?v={ver}"').replace('src="app.js"', f'src="app.js?v={ver}"').replace('src="chat.js"', f'src="chat.js?v={ver}"')
     open(os.path.join(out, "index.html"), "w", encoding="utf-8").write(html)
     open(os.path.join(out, ".nojekyll"), "w").close()
+    cut = citations.threshold(store)
     months = {}
     for p in store.values():
-        months.setdefault(p["published"][:7], []).append(slim(p))
+        months.setdefault(p["published"][:7], []).append(slim(p, cut))
     manifest = {"updated": dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes"), "months": [],
                 "total": len(store),
                 "counts": {"cockpit": sum("cockpit" in p.get("topics", []) for p in store.values()),
@@ -54,7 +61,9 @@ def build(store, state, out):
                            "vertical": sum("vertical" in p.get("topics", []) for p in store.values()),
                            "picks": sum(bool(p.get("pick")) for p in store.values()),
                            "flagged": sum(bool(p.get("flag")) for p in store.values())},
-                "last_run": state.get("last_run", "")}
+                "last_run": state.get("last_run", ""),
+                "cite": {**citations.hot_rule(cut), "at": max((((p.get("cite") or {}).get("at")) or "" for p in store.values()), default=""),
+                         "hot": sum(citations.is_hot(p, cut) for p in store.values())}}
     keep = set()
     for m in sorted(months, reverse=True):
         items = sorted(months[m], key=lambda x: (x["d"], x["r"]), reverse=True)
@@ -66,7 +75,7 @@ def build(store, state, out):
         if f.endswith(".json") and f not in keep and f not in ("manifest.json", "picks.json"):
             os.remove(os.path.join(out, "data", f))
     # cumulative top-picks archive (all days, newest first) – loaded independently of the monthly files
-    picks = sorted((slim(p) for p in store.values() if p.get("pick")), key=lambda x: (x["pk"]["date"], -x["pk"]["rank"]), reverse=True)
+    picks = sorted((slim(p, cut) for p in store.values() if p.get("pick")), key=lambda x: (x["pk"]["date"], -x["pk"]["rank"]), reverse=True)
     json.dump(picks, open(os.path.join(out, "data", "picks.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     manifest["pick_days"] = sorted({x["pk"]["date"] for x in picks}, reverse=True)
     json.dump(manifest, open(os.path.join(out, "data", "manifest.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
