@@ -22325,7 +22325,7 @@
    ],
    "n": 2,
    "oa": 1,
-   "pd": 0.09,
+   "pd": 0.08,
    "ss": 2
   },
   "comment": "",
@@ -25082,7 +25082,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.09,
+   "pd": 0.08,
    "ss": 1
   },
   "comment": "Accepted by NeurIPS 2026",
@@ -25958,7 +25958,7 @@
    ],
    "n": 3,
    "oa": 3,
-   "pd": 0.14,
+   "pd": 0.13,
    "ss": 2
   },
   "comment": "34 pages, 19 figures. Project Page: https://roboflywheel-com.github.io/RoboFlywheel-Soft/",
@@ -26754,7 +26754,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.05,
+   "pd": 0.04,
    "ss": 1
   },
   "comment": "",
@@ -26843,7 +26843,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.05,
+   "pd": 0.04,
    "ss": 1
   },
   "comment": "10 pages, 10 figures, 9 tables",
@@ -27633,7 +27633,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.05,
+   "pd": 0.04,
    "ss": 1
   },
   "comment": "",
@@ -28410,7 +28410,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.05,
+   "pd": 0.04,
    "ss": 1
   },
   "comment": "",
@@ -28735,7 +28735,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.05,
+   "pd": 0.04,
    "ss": 1
   },
   "comment": "Apoorva Vashisth and Manav Kulshrestha contributed equally to this work. Prof. Zachary Kingston and Prof. Aniket Bera jointly advised this work",
@@ -30406,7 +30406,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.05,
+   "pd": 0.04,
    "ss": 0
   },
   "comment": "Accepted to the CoRL 2026 Workshop on The Action Gap (TAG 2026). OpenReview: https://openreview.net/forum?id=b7wZqqQzON",
@@ -30622,7 +30622,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.05,
+   "pd": 0.04,
    "ss": 1
   },
   "comment": "",
@@ -32827,7 +32827,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.05,
+   "pd": 0.04,
    "ss": 0
   },
   "comment": "",
@@ -34149,7 +34149,7 @@
    ],
    "n": 10,
    "oa": 10,
-   "pd": 0.48,
+   "pd": 0.45,
    "ss": 8
   },
   "comment": "",
@@ -42637,7 +42637,7 @@
    ],
    "n": 7,
    "oa": 7,
-   "pd": 0.35,
+   "pd": 0.33,
    "ss": 6
   },
   "comment": "",
@@ -52551,7 +52551,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.05,
+   "pd": 0.04,
    "ss": 0
   },
   "comment": "Accepted to the UrbanState Workshop at WACV 2027. 8 pages + references + 5-page supplementary appendix. Code and data: https://github.com/binayksingh/Awesome-Urban-State-Representation",
@@ -53137,7 +53137,7 @@
    ],
    "n": 3,
    "oa": 0,
-   "pd": 0.16,
+   "pd": 0.15,
    "ss": 3
   },
   "comment": "The code and demonstration videos are available at https://www.youwei-yu.com/nfc/",
@@ -55999,7 +55999,7 @@
    ],
    "n": 3,
    "oa": 3,
-   "pd": 0.16,
+   "pd": 0.15,
    "ss": 2
   },
   "comment": "65 pages, including appendix",
@@ -56693,7 +56693,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.06,
+   "pd": 0.05,
    "ss": 1
   },
   "comment": "Supplementary material will be included in the next version",
@@ -59268,7 +59268,7 @@
    ],
    "n": 4,
    "oa": 4,
-   "pd": 0.22,
+   "pd": 0.21,
    "ss": 3
   },
   "comment": "",
@@ -59828,7 +59828,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.06,
+   "pd": 0.05,
    "ss": 0
   },
   "comment": "45 pages, 21 figures",
@@ -60035,7 +60035,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.06,
+   "pd": 0.05,
    "ss": 1
   },
   "comment": "29 pages, 9 figures, 15 tables",
@@ -60374,7 +60374,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.06,
+   "pd": 0.05,
    "ss": 1
   },
   "comment": "Project page: https://embodiedcity.github.io/MAWAM/",
@@ -64342,7 +64342,7 @@
    ],
    "n": 3,
    "oa": 3,
-   "pd": 0.18,
+   "pd": 0.17,
    "ss": 2
   },
   "comment": "",
@@ -66874,7 +66874,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.12,
+   "pd": 0.11,
    "ss": 1
   },
   "comment": "Project Page: https://puzhenyuan.github.io/EgoStudy-website",
@@ -69238,7 +69238,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.12,
+   "pd": 0.11,
    "ss": 1
   },
   "comment": "",
@@ -70178,7 +70178,7 @@
    ],
    "n": 6,
    "oa": 6,
-   "pd": 0.38,
+   "pd": 0.35,
    "ss": 3
   },
   "comment": "Project Page: https://lab.einsia.ai/robo-universe/",
@@ -70874,7 +70874,7 @@
    ],
    "n": 3,
    "oa": 3,
-   "pd": 0.19,
+   "pd": 0.18,
    "ss": 1
   },
   "comment": "",
@@ -75162,7 +75162,7 @@
    ],
    "n": 3,
    "oa": 3,
-   "pd": 0.19,
+   "pd": 0.18,
    "ss": 2
   },
   "comment": "",
@@ -81819,7 +81819,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.13,
+   "pd": 0.12,
    "ss": 2
   },
   "comment": "",
@@ -82110,7 +82110,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.07,
+   "pd": 0.06,
    "ss": 0
   },
   "comment": "",
@@ -82445,7 +82445,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.13,
+   "pd": 0.12,
    "ss": 1
   },
   "comment": "38 pages. Project page: https://github.com/RoboFlywheel-com/RoboFlywheel-World",
@@ -82554,7 +82554,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.13,
+   "pd": 0.12,
    "ss": 0
   },
   "comment": "Website: http://embodisafety.github.io/",
@@ -82688,7 +82688,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.07,
+   "pd": 0.06,
    "ss": 1
   },
   "comment": "",
@@ -82783,7 +82783,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.07,
+   "pd": 0.06,
    "ss": 0
   },
   "comment": "Project: https://liu115.github.io/physicl video: https://youtu.be/UgyQFQSU-oc",
@@ -83182,7 +83182,7 @@
    ],
    "n": 3,
    "oa": 3,
-   "pd": 0.2,
+   "pd": 0.19,
    "ss": 2
   },
   "comment": "23 pages, 9 figures, 7 tables. Project page: https://vme0522.github.io/PyRUA-Dex/",
@@ -84548,7 +84548,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.07,
+   "pd": 0.06,
    "ss": 1
   },
   "comment": "",
@@ -84652,7 +84652,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.13,
+   "pd": 0.12,
    "ss": 1
   },
   "comment": "21 pages, 15 figures, 13 tables",
@@ -85799,7 +85799,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.07,
+   "pd": 0.06,
    "ss": 1
   },
   "comment": "",
@@ -87596,7 +87596,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.07,
+   "pd": 0.06,
    "ss": 1
   },
   "comment": "17 pages",
@@ -88704,7 +88704,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.07,
+   "pd": 0.06,
    "ss": 1
   },
   "comment": "",
@@ -89588,7 +89588,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.07,
+   "pd": 0.06,
    "ss": 0
   },
   "comment": "",
@@ -89784,7 +89784,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.07,
+   "pd": 0.06,
    "ss": 1
   },
   "comment": "",
@@ -90548,7 +90548,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.07,
+   "pd": 0.06,
    "ss": 1
   },
   "comment": "",
@@ -91186,7 +91186,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.07,
+   "pd": 0.06,
    "ss": 1
   },
   "comment": "Technical report. 23 pages, 13 figures, 9 tables. Project page: https://horizonrobotics.github.io/robot_lab/holobrain_0_5/",
@@ -91511,7 +91511,7 @@
    ],
    "n": 1,
    "oa": 0,
-   "pd": 0.07,
+   "pd": 0.06,
    "ss": 1
   },
   "comment": "",
@@ -91603,7 +91603,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.07,
+   "pd": 0.06,
    "ss": 1
   },
   "comment": "",
@@ -93548,7 +93548,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.14,
+   "pd": 0.13,
    "ss": 2
   },
   "comment": "Project page: https://kaiknower.github.io/RoboEvo2/",
@@ -94295,7 +94295,7 @@
    ],
    "n": 5,
    "oa": 5,
-   "pd": 0.36,
+   "pd": 0.33,
    "ss": 1
   },
   "comment": "",
@@ -96982,7 +96982,7 @@
    ],
    "n": 14,
    "oa": 14,
-   "pd": 1.0,
+   "pd": 0.93,
    "ss": 11
   },
   "comment": "2024 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
@@ -112077,7 +112077,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.17,
+   "pd": 0.15,
    "ss": 2
   },
   "comment": "Project page: https://mundo-world-model.github.io/",
@@ -115896,7 +115896,7 @@
    ],
    "n": 13,
    "oa": 4,
-   "pd": 1.08,
+   "pd": 1.0,
    "ss": 13
   },
   "comment": "",
@@ -117362,7 +117362,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.17,
+   "pd": 0.15,
    "ss": 2
   },
   "comment": "Project page: https://sadmanpinon.github.io/lememoire/",
@@ -119319,7 +119319,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.09,
+   "pd": 0.08,
    "ss": 1
   },
   "comment": "",
@@ -119559,7 +119559,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.09,
+   "pd": 0.08,
    "ss": 1
   },
   "comment": "Technical report, 23 pages. Project page: https://atlas-humanoid.github.io",
@@ -120103,7 +120103,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.09,
+   "pd": 0.08,
    "ss": 0
   },
   "comment": "Project page: https://berkegokmen1.github.io/contrastive-direction-steering/",
@@ -120999,7 +120999,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.09,
+   "pd": 0.08,
    "ss": 1
   },
   "comment": "18 pages, 15 figures",
@@ -122737,7 +122737,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.09,
+   "pd": 0.08,
    "ss": 1
   },
   "comment": "",
@@ -122955,7 +122955,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.09,
+   "pd": 0.08,
    "ss": 1
   },
   "comment": "26 pages, 12 figures, 29 tables. Project page: https://sailab.ai/nablapo/",
@@ -124487,7 +124487,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.09,
+   "pd": 0.08,
    "ss": 1
   },
   "comment": "Project page: https://aim-uofa.github.io/EmbodiedBrain/",
@@ -125450,7 +125450,7 @@
    ],
    "n": 3,
    "oa": 2,
-   "pd": 0.3,
+   "pd": 0.27,
    "ss": 3
   },
   "comment": "",
@@ -125545,7 +125545,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.1,
+   "pd": 0.09,
    "ss": 1
   },
   "comment": "9 pages, 5 figures, 1 table",
@@ -125640,7 +125640,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.1,
+   "pd": 0.09,
    "ss": 1
   },
   "comment": "Project page: https://dexhoi27.github.io",
@@ -125995,7 +125995,7 @@
    ],
    "n": 1,
    "oa": 0,
-   "pd": 0.1,
+   "pd": 0.09,
    "ss": 1
   },
   "comment": "Model checkpoints are available at https://huggingface.co/facebook/MobileLLM-R2-2.5B",
@@ -127105,7 +127105,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.1,
+   "pd": 0.09,
    "ss": 1
   },
   "comment": "",
@@ -127745,7 +127745,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.2,
+   "pd": 0.18,
    "ss": 2
   },
   "comment": "",
@@ -128039,7 +128039,7 @@
    ],
    "n": 2,
    "oa": 0,
-   "pd": 0.2,
+   "pd": 0.18,
    "ss": 2
   },
   "comment": "",
@@ -128746,7 +128746,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.1,
+   "pd": 0.09,
    "ss": 1
   },
   "comment": "28 pages, 11 figures, 19 tables. Project page: https://fitz-yuan.github.io/Myodyssey/",
@@ -129468,7 +129468,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.1,
+   "pd": 0.09,
    "ss": 0
   },
   "comment": "Project Page: https://agenticei.github.io/AEI-Survey-page/",
@@ -133241,7 +133241,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.1,
+   "pd": 0.09,
    "ss": 1
   },
   "comment": "project page: https://sanbens.github.io/dexify/",
@@ -135021,7 +135021,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.2,
+   "pd": 0.18,
    "ss": 2
   },
   "comment": "Technical report. Project page: https://symbiosis-robotics.github.io/HUMANO/",
@@ -135536,7 +135536,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.1,
+   "pd": 0.09,
    "ss": 0
   },
   "comment": "18 pages, 5 figures, 13 tables",
@@ -136328,7 +136328,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.11,
+   "pd": 0.1,
    "ss": 1
   },
   "comment": "Project Website: simscale-agentic.github.io",
@@ -139089,7 +139089,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.11,
+   "pd": 0.1,
    "ss": 1
   },
   "comment": "Project page: https://chenhongjin811.github.io/NavCWM/",
@@ -139393,7 +139393,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.11,
+   "pd": 0.1,
    "ss": 1
   },
   "comment": "8 pages, 5 figures, 7 tables, Project page: https://github.com/leggedrobotics/terrain-grounded-imagination",
@@ -140688,7 +140688,7 @@
    ],
    "n": 7,
    "oa": 3,
-   "pd": 0.7,
+   "pd": 0.64,
    "ss": 7
   },
   "comment": "21 pages, 8 figures, 10 tables, accepted in IEEE Transactions on Cognitive and Developmental Systems",
@@ -141626,7 +141626,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.11,
+   "pd": 0.1,
    "ss": 0
   },
   "comment": "9 pages, 5 figures, 1 table",
@@ -142979,7 +142979,7 @@
    ],
    "n": 1,
    "oa": 0,
-   "pd": 0.11,
+   "pd": 0.1,
    "ss": 1
   },
   "comment": "Technical report. 30 pages, 6 figures, 5 tables",
@@ -143765,7 +143765,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.11,
+   "pd": 0.1,
    "ss": 1
   },
   "comment": "NeurIPS 2026 Evaluations and Datasets Track. Project Page: https://ryohachiuma.github.io/VESPER/",
@@ -146082,7 +146082,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.11,
+   "pd": 0.1,
    "ss": 1
   },
   "comment": "",
@@ -146905,7 +146905,7 @@
    ],
    "n": 1,
    "oa": 0,
-   "pd": 0.11,
+   "pd": 0.1,
    "ss": 1
   },
   "comment": "",
@@ -146995,7 +146995,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.11,
+   "pd": 0.1,
    "ss": 1
   },
   "comment": "Accepted at NeurIPS 2026 Main Track (poster). 53 pages, 8 figures",
@@ -149817,7 +149817,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.11,
+   "pd": 0.1,
    "ss": 1
   },
   "comment": "",
@@ -150496,7 +150496,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.11,
+   "pd": 0.1,
    "ss": 1
   },
   "comment": "26 pages",
@@ -153000,7 +153000,7 @@
    ],
    "n": 1,
    "oa": 0,
-   "pd": 0.11,
+   "pd": 0.1,
    "ss": 1
   },
   "comment": "",
@@ -153350,7 +153350,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.11,
+   "pd": 0.1,
    "ss": 0
   },
   "comment": "https://three-bee.github.io/registeer_website",
@@ -155635,7 +155635,7 @@
    ],
    "n": 1,
    "oa": 0,
-   "pd": 0.12,
+   "pd": 0.11,
    "ss": 1
   },
   "comment": "",
@@ -155785,7 +155785,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.12,
+   "pd": 0.11,
    "ss": 0
   },
   "comment": "",
@@ -158752,7 +158752,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.12,
+   "pd": 0.11,
    "ss": 1
   },
   "comment": "",
@@ -161476,7 +161476,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.12,
+   "pd": 0.11,
    "ss": 1
   },
   "comment": "",
@@ -170343,7 +170343,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.11,
+   "pd": 0.1,
    "ss": 1
   },
   "comment": "",
@@ -171519,7 +171519,7 @@
    ],
    "n": 1,
    "oa": 0,
-   "pd": 0.14,
+   "pd": 0.12,
    "ss": 1
   },
   "comment": "9 pages, 8 figures, 5 tables. Published in the AAAI Spring Symposium Series (SSS 2026)",
@@ -172335,7 +172335,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.14,
+   "pd": 0.12,
    "ss": 0
   },
   "comment": "Accepted for IEEE Robotics and Automation Letters (RA-L)",
@@ -174944,7 +174944,7 @@
    ],
    "n": 1,
    "oa": 0,
-   "pd": 0.14,
+   "pd": 0.12,
    "ss": 1
   },
   "comment": "",
@@ -176355,7 +176355,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.14,
+   "pd": 0.12,
    "ss": 0
   },
   "comment": "",
@@ -179784,7 +179784,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.14,
+   "pd": 0.12,
    "ss": 1
   },
   "comment": "8 pages. Published in IEEE Robotics and Automation Letters (RA-L), 2026",
@@ -181107,7 +181107,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.17,
+   "pd": 0.14,
    "ss": 0
   },
   "comment": "Project Page: https://sage-physicalai.github.io/sagevla-a2",
@@ -185010,7 +185010,7 @@
    ],
    "n": 11,
    "oa": 11,
-   "pd": 1.83,
+   "pd": 1.57,
    "ss": 5
   },
   "comment": "3 pages, 1 figure, 1 table. Author version of the AAMAS 2026 Demonstration Track paper. Citation BibTeX included in source package",
@@ -192840,7 +192840,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.2,
+   "pd": 0.17,
    "ss": 0
   },
   "comment": "",
@@ -210922,7 +210922,7 @@
    ],
    "n": 1,
    "oa": 0,
-   "pd": 0.33,
+   "pd": 0.25,
    "ss": 1
   },
   "comment": "8 pages, paper accepted at ASP-DAC 2027 to be hosted in Tokyo, Jan 25-28th",
@@ -215043,7 +215043,7 @@
    ],
    "n": 1,
    "oa": 0,
-   "pd": 0.5,
+   "pd": 0.33,
    "ss": 1
   },
   "comment": "",
@@ -223453,7 +223453,8 @@
   ],
   "updated": "2026-08-06T00:04:16Z",
   "venue": "",
-  "version": "v1"
+  "version": "v1",
+  "zh_summary": "清华：提出 MoEWeaver，把专家压缩为适合 GPU 的共享基和适合 CPU 的稀疏增量，并联合设计执行流水线与运行时调度，在资源受限设备上做高吞吐、高精度的 MoE 推理；相比压缩基线精度提升 13.1%–57.1%，相比卸载基线最高加速 2.1 倍。"
  },
  "2612.13725": {
   "abstract": "On-device AI is increasingly deployed on battery and thermal-constrained mobile systems, making energy efficiency a first order concern. Existing benchmarks report latency, throughput, or aggregate energy, but they offer limited support for explaining why one framework-backend-device deployment consumes less energy than another. We present EdgeEnergyBench, an explainable energy benchmark for on-device AI, together with EEProfiler, a measurement tool for external power-system trace alignment and accelerator-side Performance Monitoring Counter (PMC)/kernel collection on heterogeneous mobile SoCs. This benchmark-plus-tool combination standardizes deployment-level comparison across representative vision, audio, and LLM workloads while providing the low-level evidence needed for diagnosis. Across three mobile/edge platforms and mainstream inference frameworks, we show that deployment energy cost is highly configuration-specific: mature accelerator paths can offer large reductions,but backend maturity, kernel coverage, quantization choices,and DVFS policy strongly shape the final operating point.The synchronized traces then serve as demonstrations of explainability, exposing stage-dependent LLM quantization and DVFS behavior as well as kernel hotspots that can guide compiler and runtime optimization.",
@@ -223520,7 +223521,7 @@
    "date": "2026-12-10",
    "line": "让模型能在本地设备（车机、手机、机器人芯片）上直接运行；面向部署，适合做端侧 Demo 的起点。",
    "rank": 4,
-   "solve": "目标：让模型能在本地设备（车机、手机、机器人芯片）上直接运行；让模型反应更快、动作更流畅。（原文要点：We present EdgeEnergyBench, an explainable energy benchmark for on-device AI, together with EEProfiler, a measurement tool for external power-system trace alignment and accelerator-side Performance Monitoring Counter (PMC)/kernel collection on heterogeneous mobile SoCs.）",
+   "solve": "发布面向端侧 AI 的可解释能耗基准 EdgeEnergyBench 及测量工具 EEProfiler，可对齐外部功耗曲线并采集移动 SoC 加速器侧的性能计数；在三个移动/边缘平台上表明能耗高度依赖框架、后端、量化与调频策略等具体配置。",
    "use": "可作为在车机或机器人芯片上跑模型的端侧 Demo 起点；可参考其压缩/加速方法，评估模型在车载或机器人芯片上的可行性。",
    "why": "从设计上就面向实际部署。"
   },
@@ -223546,7 +223547,8 @@
   ],
   "updated": "2026-08-08T08:39:53Z",
   "venue": "",
-  "version": "v1"
+  "version": "v1",
+  "zh_summary": "发布面向端侧 AI 的可解释能耗基准 EdgeEnergyBench 及测量工具 EEProfiler，可对齐外部功耗曲线并采集移动 SoC 加速器侧的性能计数；在三个移动/边缘平台上表明能耗高度依赖框架、后端、量化与调频策略等具体配置。"
  },
  "2612.13756": {
   "abstract": "Memory systems for long-horizon agents expose more of the history to the model through richer stores or longer contexts. Yet every memory system we reproduce scores below long-context reading, the backbone LLM reading the raw history in its native context window with no memory system. Long-context reading errs on a quarter of single-hop fact consolidation questions whose answer is in context. What determines the answer is which original records reach the model. We therefore define memory's task as evidence access: delivering the few original records a question requires. Reading by cue leaves two gaps: a visible gap, where a record already read points to missing evidence, and an invisible gap, where no cue exists and evidence is silently missed. We present SeaMem, which organizes an intact history into scopes, Owners: reads inside an Owner deliver few, precise original records; a Planner follows cues across Owners; and a structured read gives every Owner a share of the reading budget. On MemoryAgentBench, SeaMem scores 63.3 $\\pm$ 0.6 against 59.2 for long-context reading at about half its tokens, leading where a cue exists and within two points where none does. On BEAM it attains the highest average from 100K to 1M tokens.",
@@ -223629,7 +223631,8 @@
   ],
   "updated": "2026-10-25T13:33:52Z",
   "venue": "",
-  "version": "v1"
+  "version": "v1",
+  "zh_summary": "清华：提出长期智能体记忆方法 SeaMem，把完整历史组织成若干 Owner 范围，由规划器沿线索跨范围查找原始记录，并让每个 Owner 分到阅读预算；在 MemoryAgentBench 上得分 63.3，高于直接长上下文阅读的 59.2，且只用约一半 token。"
  },
  "2612.13763": {
   "abstract": "AI agents that edit a patient world model's weights, an instance of weight-space programming, can repair its drug effect on the question asked, yet leave it wrong where no one asked. In simulated intensive care units with known drug effects, Claude and Codex edited trained models, without gradients or the truth, to correct their predicted effects of doubling and halving insulin and norepinephrine. We scored every edit on the questions asked, unasked doses, and every model output. On doubled insulin, 2 of 23 submissions came within a tenth of the true effect by 95% interval, both Claude's on the first model. Even these fail where no one asked: every correction, our reference script included, fails when insulin is stopped, and 19 of the 20 insulin edits fall short when it is tripled. On unchecked outputs, 6 of the 17 submissions on other models pass the fit check yet raise total log loss beyond the spread between training seeds. Replaying the agents' estimation code shows three of the four misses on the first model had the right estimate but an edit falling short. Clinical world-model corrections should be scored with known truth, where the corrector was not asked to look.",
@@ -224172,7 +224175,8 @@
   ],
   "updated": "2026-12-08T18:58:14Z",
   "venue": "",
-  "version": "v1"
+  "version": "v1",
+  "zh_summary": "座舱相关：提出 PsyPhys-Bench，用 21 个公开数据集的 10,110 道题评测 31 个视觉语言模型能否从人脸识别情绪与生理状态；模型能较好识别情绪和驾驶员注意力，但心率等生理估计与接触式传感器几乎不相关（r ≤ 0.17），作者把原因定位在视觉编码器丢失了脉搏的细微变化。"
  },
  "2612.13848": {
   "abstract": "Robot foundation models have achieved remarkable progress in robotic manipulation, yet they often do not verify whether their actions produce the intended effects. Agentic harnesses address this by monitoring execution with an external progress estimator and intervening upon failure. However, existing estimators infer progress from the overall appearance of the scene, which makes them unreliable when an action fails, and reduce it to a single scalar that cannot help the harness diagnose when, why, and where to resume. To address these limitations, we propose Agentic Progress Estimation (APE), a novel framework that estimates progress more accurately and extends it to a structured progress state capturing failure timing (When), type (Why), and re-entry point (Where). Our key insight is that accurate progress estimation requires verifying the physical effects of robot motion from multiple specialized perspectives, and deviations from the expected effects provide the diagnosis. Specifically, we introduce three agents, built on off-the-shelf vision-language models (VLMs), that track gripper motion, object states, and physical contact. APE then coordinates these agents and fuses their evidence, grounding both progress and diagnosis rather than merely predicting them from fragmentary observations. In our experiments on RoboCasa365, APE demonstrates significant improvements in failure diagnosis and recovery, such as up to 28.5 points in diagnosis F1 over the strongest baseline and a relative improvement of 70% in the success rate of a recent robot foundation model without any training. Furthermore, we show that APE can even curate a policy's own rollouts for training by weighting each segment with its progress gain, boosting the success rate by 37% in simulation and 60% on a real robot.",
@@ -224954,7 +224958,7 @@
    "date": "2026-12-10",
    "line": "让智能体记住过去的经验并持续改进；已开源，可做带记忆助手的原型参考。",
    "rank": 2,
-   "solve": "目标：让智能体记住过去的经验并持续改进。（原文要点：In this paper, we propose DEC-MEM, a principled memory mechanism for deconfounding episode outcomes.）",
+   "solve": "提出机器学习工程师智能体的记忆机制 DEC-MEM：当一次研发得到负面结果时，先反事实地排查原因，把假设连同归因和证据一起存下，检索时让被误判的有效假设（假阴性）有机会重新被检验，从而比现有基线更准确地识别假阴性假设，并提升累计研发表现。",
    "use": "可作为“带记忆的智能体”原型参考，例如让助手跨会话记住用户偏好；可作为智能体工具调用、任务规划类 Demo 的参考。",
    "why": "已公开代码或项目页，可以直接上手复现。"
   },
@@ -224978,7 +224982,8 @@
   ],
   "updated": "2026-12-08T21:40:21Z",
   "venue": "ICLR",
-  "version": "v1"
+  "version": "v1",
+  "zh_summary": "提出机器学习工程师智能体的记忆机制 DEC-MEM：当一次研发得到负面结果时，先反事实地排查原因，把假设连同归因和证据一起存下，检索时让被误判的有效假设（假阴性）有机会重新被检验，从而比现有基线更准确地识别假阴性假设，并提升累计研发表现。"
  },
  "2612.14021": {
   "abstract": "Simulation is fundamental to scaling robot learning, yet images rendered in simulation differ significantly from real images. This visual sim-to-real gap limits the use of simulated data. No standardized sim-to-real rendering technique yet exists for robotics. Existing methods generalize poorly beyond specific scenarios, have weak geometric consistency, and lack flexibility across robotics applications. We present RobotDLSS, a one-step diffusion renderer inspired by DLSS for video games. Given simulated images and a few reference real images of target scenes and objects, RobotDLSS synthesizes photorealistic, pixel-aligned video frames grounded in the references. RobotDLSS outperforms existing image-editing, video-generation, and neural-rendering methods on image quality for static and moving cameras over diverse robots, while running at 14.5 FPS on a single H100. We demonstrate two robotics applications: (i) RobotDLSS generates realistic training data. We train diffusion policy, $π_{0.5}$ and MolmoBot entirely on simulated data. They generalize to real-robot manipulation tasks and improve significantly over ray-tracing with texture-swap augmentation. (ii) RobotDLSS enables accurate evaluation of real robot policies in simulation, outperforming hand-tuned visual matching in SIMPLER. Code and models: https://allenai.github.io/RobotDLSS",
@@ -226138,7 +226143,8 @@
   ],
   "updated": "2026-12-09T04:00:38Z",
   "venue": "",
-  "version": "v1"
+  "version": "v1",
+  "zh_summary": "清华：提出 R2V-LiDARGen，把同步的路侧观测生成车端视角的激光雷达点云，在 R2V-Dataset 上整体 Chamfer Distance 为 1.7035，比基于几何的 RS2AD-LiDAR 降低 2.56%，比改造的 RangeLDM 降低 30.34%。"
  },
  "2612.14276": {
   "abstract": "Dexterous hands could let robots handle everyday objects as humans do. Toward this goal, flow-matching policies are increasingly used to imitate dexterous skills from diverse demonstrations. However, when the load, friction, or fragility of an object changes beyond the demonstrations, even policies with tactile input often fail to adapt their grip force, since imitation alone cannot handle such changes. This paper introduces TACT, which adaptively controls the grip force of a flow-matching policy by tuning its initial noise. During training, each demonstration is paired with an initial noise whose component along a fixed force axis increases with its grip force. For an optimally trained policy, we prove that each value of this component commands a fixed quantile of the demonstrated grip forces, so moving the noise along this axis changes how firmly the hand grasps. During execution, TACT moves the noise along this axis toward the grip force that the load requires, in a closed loop with fingertip tactile feedback. With further real-time chunk interpolation, each correction takes effect within the current action chunk, so sudden load changes need not wait for the next policy inference. In simulation, on four tasks with unknown load, friction, and fragility, TACT keeps a stable grasp in 85.7% of episodes, against 57.3% to 73.0% for the same architecture trained with prevalent flow matching, tactile input, or a force condition. On a real hand, it succeeds in 81.3% of 80 trials across two tasks with unknown loads, against at most 51.3% for the baselines.",
@@ -226351,7 +226357,8 @@
   ],
   "updated": "2026-12-09T04:06:27Z",
   "venue": "NeurIPS",
-  "version": "v1"
+  "version": "v1",
+  "zh_summary": "清华：RoboSynChallenge 技术报告 SLA-TriMix，用 565 条真实双臂示教对齐仿真，生成 1 万条量级中的 9,000 条合成轨迹（10 个任务各 900 条），再按合成多任务、真实数据适配、单任务微调三阶段训练；在官方真机决赛中以 53%（200 次中 106 次）成功率获全球第三。"
  },
  "2612.14294": {
   "abstract": "Robots that interact with people need natural interaction data, which records both sides of an interaction together with the actions behind them. Such data is conventionally collected by teleoperating robots or by recording people with head-worn cameras, handheld grippers and gloves, but these devices change how people interact, interrupt long sessions and record only their user. We present Wearable-Free Human Real2Sim2Real, which records people interacting naturally with room cameras and without any gadgets, for sessions as long as 13.8 hours, and recreates everyone present in a physics twin of the room together with the objects they handle. Because every person becomes a posed 3D body in the twin, one recording turns into many, since each person's first-person view and any robot viewpoint can be rendered with the actions behind it and among the objects of other recordings, and the recorded people remain in the twin as partners that a robot is trained and tested against. The twin is accurate on public benchmarks it was never trained on and consistent with physics, and a learner trained only on its renders carries over to real camera frames, where it chooses the named one of four real objects more often than the same learner trained on the room cameras' own video. Because both sides are recorded, the pointing person's 3D arm, reconstructed without any device, predicts which object the partner brought while a learner on pixels stays at chance, and a coding agent writes humanoid controllers that choose the box that people they never met point at, well above chance. On a physical humanoid in a building that no recording saw, the same policy as in the twin greets a live person back in every trial and picks up the box the person points at in two of five.",
@@ -226755,7 +226762,8 @@
   ],
   "updated": "2026-12-09T05:09:18Z",
   "venue": "",
-  "version": "v1"
+  "version": "v1",
+  "zh_summary": "北航：提出带平衡种群演化的 FXP* 和因果消息聚合 CMA，用于多智能体机器人足球的协同对抗训练；在轮式机器人足球的直接对战中优于所有对比方法，并在中型和小型人形机器人上展示了传球、分工和无球跑位等协同行为。"
  },
  "2612.14355": {
   "abstract": "Vision-Language-Action (VLA) policies are fine-tuned to perform new tasks. However, fine-tuning for each newly encountered task incurs cumulative computational costs and task execution delays. Recent approaches thus enable In-Context Learning (ICL) in VLA policies through post-training, since pretrained VLA policies do not readily support ICL. Yet these approaches do not fully utilize demonstration information given as context, limiting task adaptation. To address this, we propose BRIDGE (Binding and Reconstruction for In-context Demonstration-Guided Execution), a post-training recipe that enhances the use of multimodal information in demonstrations by (1) binding action tokens to observation and instruction tokens within each demonstration to better capture their mappings and (2) reconstructing demonstration actions to encourage the use of demonstration information when predicting actions for the query. Experiments on multiple VLA backbones and benchmarks show that BRIDGE enables effective adaptation to new tasks, making use of multimodal information and outperforming state-of-the-art VLA ICL methods.",
@@ -227152,7 +227160,8 @@
   ],
   "updated": "2026-12-09T05:40:09Z",
   "venue": "",
-  "version": "v1"
+  "version": "v1",
+  "zh_summary": "清华、北大：提出家用移动操作智能体框架 MobileRUA，结合可达性掩码、在线 TSDF 建图和两级动作原语；无需逐任务训练，在 100 个 BEHAVIOR-1K 任务上成功率 42.00%，高于 RoboHarness V2 的 26.00%。"
  },
  "2612.14378": {
   "abstract": "Imitation learning has brought fine manipulation to multi-fingered robot hands, but every new object, scene, or task still calls for new teleoperated demonstrations and further training. Coding agents built on large language models follow new instructions without robot data, yet they struggle to produce the contact-rich finger motion that dexterous manipulation requires. We present Dataset as Policy (DaP), in which a coding agent adapts and composes contact motions from human demonstrations into programs for new tasks. We segment a public 300-hour teleoperation dataset of two 22-DoF tactile hands at changes in hand-object contact into contact snippets, short segments in which a hand grasps, manipulates, or releases an object. Snippets with compatible hand states are linked into a graph, so that motions from different demonstrations can be composed. Given a new instruction, the agent plans a path on this graph, fits each snippet to the object with stereo vision and fingertip touch, and writes the motions that no snippet covers. On a real robot, DaP unscrews the caps of three unseen bottles, picks and places under flashing colored light, and completes an eight-stage task absent from the dataset, without policy training or new demonstrations. Over these tasks, it succeeds in 80% of trials, against 18% for a coding agent without contact snippets and 0% for a VLA model fine-tuned on the same dataset. DaP also turns verified runs into demonstrations that teach a VLA model a new task, which the model then performs faster than DaP.",
@@ -227234,7 +227243,7 @@
    "date": "2026-12-10",
    "line": "让机器人“看懂指令→动手执行”更可靠；已开源、有真实设备验证，可做具身 PoC 的基线。",
    "rank": 5,
-   "solve": "目标：让机器人“看懂指令→动手执行”更可靠；补充高质量训练数据。（原文要点：We present Dataset as Policy (DaP), in which a coding agent adapts and composes contact motions from human demonstrations into programs for new tasks.）",
+   "solve": "提出 Dataset as Policy：把 300 小时双 22 自由度触觉手遥操作数据切成接触片段并连成图，由编程智能体组合这些片段来完成新的灵巧操作任务，无需训练策略或新增示教；真机试验成功率 80%，不用接触片段的编程智能体为 18%，在同一数据上微调的 VLA 为 0%。",
    "use": "可作为“看懂指令→动手执行”的具身 PoC 基线；可作为机器人抓取/操作类 PoC 的起点。",
    "why": "已公开代码或项目页，可以直接上手复现；在真实设备、机器人或车辆上做了实验（或有用户测试），不只停留在仿真。"
   },
@@ -227261,7 +227270,8 @@
   ],
   "updated": "2026-12-09T05:40:24Z",
   "venue": "",
-  "version": "v1"
+  "version": "v1",
+  "zh_summary": "提出 Dataset as Policy：把 300 小时双 22 自由度触觉手遥操作数据切成接触片段并连成图，由编程智能体组合这些片段来完成新的灵巧操作任务，无需训练策略或新增示教；真机试验成功率 80%，不用接触片段的编程智能体为 18%，在同一数据上微调的 VLA 为 0%。"
  },
  "2612.14388": {
   "abstract": "Long-horizon manipulation is inherently non-Markovian, as successful execution depends on task-relevant events that are no longer observable in the current input. While memory-augmented policies retain past experience, most actions merely move the robot, and only the few that cause a task-relevant change warrant a memory update. Effectively maintaining and utilizing semantic-guided online memory raises two coupled challenges: identifying when the observation stream provides sufficient evidence to record such a change, and how the retained history can be turned into actionable context for subsequent execution. We introduce RoboMemo, a semantic-guided online memory framework that couples memory maintenance with policy execution. For memory maintenance, a lightweight Status Head uses the current and preceding action chunks to anticipate when evidence of a task-relevant change is likely to emerge, while an execution controller localizes the corresponding evidence window as execution unfolds. A frozen multimodal writer then determines what semantic change is supported by the collected evidence and adds, revises, or removes memory terms accordingly. For memory utilization, the retained memory and localized visual evidence are jointly reasoned over to derive a short-horizon subgoal and a task-relevant visual keyframe that condition the vision-language-action (VLA) policy for subsequent execution. RoboMemo achieves 60.13% average success over the 16 RoboMME tasks and 42.5% over four real-robot tasks, outperforming the strongest baselines at 56.83% and 35.0%. With the same architecture and memory pipeline, it also surpasses the methods proposed with RMBench and RoboMemArena, reaching 76.2% and 43.5% task success.",
@@ -228819,7 +228829,8 @@
   ],
   "updated": "2026-12-09T09:17:47Z",
   "venue": "",
-  "version": "v1"
+  "version": "v1",
+  "zh_summary": "清华：提出只用手部信息的灵巧重定向方法 DexCoRe，离线用接触一致的配对数据训练，CPU 上推理 0.99 毫秒；三个真机任务平均成功率 88.3%，高于 DexPilot 的 50.0% 和 GeoRT 的 48.3%。"
  },
  "2612.14630": {
   "abstract": "A change in water level or flow can be a routine response to a controller action. Its significance for monitoring depends on what the plant was doing and how it should have responded. This paper proposes a latent world model for transferring such expectations between industrial plants that share a measurable process loop. The model learns multi-step sensor predictions conditioned on recorded actuation. It uses medoids of normal operating histories to identify regimes, matches source and target regimes through their observed sensor responses, and uses the matched source dynamics as a prior for fitting target dynamics. A calibrated forecast-surprise score converts discrepancies into alarms. In a scalar transition model, we derive when a transferred prior reduces estimation error and when it causes negative transfer. We specify a bidirectional evaluation on the Secure Water Treatment and Water Distribution testbeds to distinguish the contributions of action conditioning, multi-step prediction, and regime matching. The protocol uses normal data for fitting and calibration and reserves event annotations for evaluation.",
@@ -229166,7 +229177,8 @@
   ],
   "updated": "2026-12-09T10:16:18Z",
   "venue": "",
-  "version": "v1"
+  "version": "v1",
+  "zh_summary": "北大：提出异步事件相机 VLA 模型 FlashVLA，用无需场景阈值的维纳可靠性估计为 RGB 加权，支持 10 Hz 视觉语言模型与 50 Hz 事件流的异步控制；高速/暗光拦截抓取成功率 92.4%，0.70 m/s 时为 77.8%，而 PUMA 为 4.4%。"
  },
  "2612.14754": {
   "abstract": "Drivers on ride-share applications need to evaluate each trip from an offer screen, usually within seconds and often while driving. We conducted a qualitative study to examine how these offer presentations shape decisions of drivers across ride-hailing apps: Uber, Pathao, and inDrive, on motorbikes, cars, and CNG auto-rickshaws in Dhaka, Bangladesh. We interviewed 20 drivers, collected adapted Raw NASA-TLX (RTLX) workload ratings, and discussed offer screen designs from the three apps. Drivers rated effort as the heaviest part of assessing offers, followed by mental and temporal demand. Our findings show that 14 of 19 drivers could not see whether a discount was applied to a trip, and 10 had problems on discounted trips, often receiving less cash than expected at the end. Drivers also reported that locations often appeared only as a postcode or large area, leading them to accept trips into areas they wanted to avoid. Moreover, some participants mentioned that the apps we examined made declining harder than accepting trips, to different degrees. Our findings reveal that offer screens impose workload onto drivers at the moment of decision through time limits, incomplete information, and unequal choices. We conclude by discussing offer screen design changes for more supportive and transparent ride-share platforms for drivers, especially in cash-based economies like Bangladesh.",
@@ -229241,7 +229253,8 @@
   ],
   "updated": "2026-12-09T10:41:41Z",
   "venue": "",
-  "version": "v1"
+  "version": "v1",
+  "zh_summary": "座舱相关：访谈孟加拉国达卡 20 名网约车司机，分析 Uber、Pathao、inDrive 的接单界面；14/19 名司机看不出行程是否有折扣，地点常只显示邮编或大片区域，部分应用让拒单比接单更难，结论是限时、信息不完整和不平等的选项增加了司机决策时的负担。"
  },
  "2612.14764": {
   "abstract": "Flow-matching robot policies have demonstrated strong performance, yet typically sample from random Gaussian noise without explicitly guiding starting-point sampling using expert demonstrations. We investigate action inversion as an interface for such guidance. Our theoretical analysis shows that matching expert conditional starting-point distributions reduces expert--policy action-distribution mismatch, while experiments reveal the behavioral value of expert starting points and their correspondence with the current observation. Motivated by these findings, we introduce Expert-Inversion Prior (EIP), which learns observation-conditioned priors from expert-inverted starting points, incorporating expert information while retaining distributional action generation. We instantiate EIP with conditional Gaussian and conditional Flow priors. Across 12 simulation tasks, EIP-Gaussian and EIP-Flow improve average success over the base policies by 25.5 and 25.8 percentage points on FM-UNet, and by 20.5 and 21.8 percentage points on FM-DiT, respectively. Across four real-world tasks, the corresponding gains are 27.5 and 25.0 percentage points. These improvements require neither action-generator updates nor additional demonstrations. Reduced-step inference further improves success over the standard baselines while reducing latency by 20%-58% in our evaluations. These findings provide theoretical and empirical insights into expert-guided starting-point sampling for robot policies.",
@@ -229396,7 +229409,7 @@
    "date": "2026-12-10",
    "line": "让模型能在本地设备（车机、手机、机器人芯片）上直接运行；已开源、有实测数据，适合做端侧 Demo 的起点。",
    "rank": 1,
-   "solve": "目标：让模型能在本地设备（车机、手机、机器人芯片）上直接运行；让模型反应更快、动作更流畅。（原文要点：We show that sub-30M models can narrow this gap across diverse real-world domains while running faster than real time even on budget phones.）",
+   "solve": "发布参数量不到 3000 万、已开源的中英文流式语音识别模型 VoxNexus-ASR（中文 28M、英文 24M），在低端手机上也能快于实时运行；0.96 秒流式下中文 CER 12.76%、英文 WER 13.09%，优于 154M 的 X-ASR 和 809M 的 Whisper large-v3-turbo，并开源覆盖 47 个子集、1246 小时的中英文基准 Open VN。",
    "use": "可作为在车机或机器人芯片上跑模型的端侧 Demo 起点；可参考其压缩/加速方法，评估模型在车载或机器人芯片上的可行性。",
    "why": "已公开代码或项目页，可以直接上手复现；给出了可量化的效果数据（如 2 GB）；从设计上就面向实际部署。"
   },
@@ -229421,7 +229434,8 @@
   ],
   "updated": "2026-12-09T11:21:52Z",
   "venue": "",
-  "version": "v1"
+  "version": "v1",
+  "zh_summary": "发布参数量不到 3000 万、已开源的中英文流式语音识别模型 VoxNexus-ASR（中文 28M、英文 24M），在低端手机上也能快于实时运行；0.96 秒流式下中文 CER 12.76%、英文 WER 13.09%，优于 154M 的 X-ASR 和 809M 的 Whisper large-v3-turbo，并开源覆盖 47 个子集、1246 小时的中英文基准 Open VN。"
  },
  "2612.14808": {
   "abstract": "People already have a compact way to say what should happen to things. On a floor plan they circle items, draw arrows to where things belong, cross out what should go, and put a question mark beside what needs checking. We propose that these familiar symbols can serve as a language for tasking robots that does not depend on the robot's body: a symbol states what should happen and where, and the robot that receives it decides how. We present Leviosa, an extended reality (XR) system on Apple Vision Pro in which an operator draws such symbols with a spatial pen (Logitech Muse) on a world-in-miniature of a 30 x 30 m factory hall. A handful of symbols expresses eleven object tasks, because the scene completes their meaning. The same line carries an object to the floor, onto a box, or to the operator, depending on where it ends. An arrow pushes when drawn along the map, but lifts when the pen moves up through the air. Every mark is checked against the selected robot as it is drawn, and refused with a reason when that robot cannot carry it out. The same symbols drive a simulated humanoid (Unitree G1), a drone with a winch claw, and four fixed industrial arms. We evaluate the system without users. A demonstration shows every mark read and carried out by all three robots. A benchmark of 84,000 synthetic marks shows that the reader recognises all but one of 12,000 clean marks and 98.2% of marks under 1 mm of simulated tremor. A census of 1,494 tasks, covering every movable object, six tasks and three robots, shows how differently the robots answer: of 240 tasks on objects a person could carry, 40 can be done by all three robots and 83 by only one. We discuss what a shared vocabulary hides about different robots, and the studies with people that should follow.",
@@ -231371,7 +231385,8 @@
   ],
   "updated": "2026-12-09T16:17:02Z",
   "venue": "",
-  "version": "v1"
+  "version": "v1",
+  "zh_summary": "北大：提出 RoboExam，在双臂平台的 24 个操作任务上，用相同任务和条件分别评测视觉语言智能体、动作条件世界模型和机器人策略，含 2,400 条训练示教和 600 个共享仿真评测案例；视觉变化对策略、世界模型和混合智能体影响最大。"
  },
  "2612.15247": {
   "abstract": "Humanoid navigation on rough terrain often uses perception, planning, and locomotion modules with fixed interfaces, or multi-stage teacher-student training. We present LoNG, which learns locomotion, navigation, and gaze in one policy and one training stage, without human motion references, a teacher policy, or pretrained modules. Learning them at once is hard: decisions range from subsecond balance corrections to route choices rewarded seconds later, and no label says where to look. LoNG separates these time scales in the objective: a dense stability channel and a sparse navigation channel each have their own critic and horizon. Navigation is learned from a goal reward that prescribes no path. Gaze is part of the action, guided by a self-supervised hindsight prior that rewards the head for having looked where the robot walked next. Each depth frame is reprojected into a robot-centric height grid that stays aligned as the head moves. In simulation, LoNG reaches 80.9% of goals on terrain with obstacles and mazes, against at most 20.2% with the same reward at a shared horizon. On the robot, one policy walks over stairs, detours around obstacles, and reaches goals beyond 20 m.",
@@ -231993,7 +232008,8 @@
   ],
   "updated": "2026-12-09T17:04:13Z",
   "venue": "",
-  "version": "v1"
+  "version": "v1",
+  "zh_summary": "清华：提出 WorldScape 3.0，基于可执行、可版本化的白盒场景表示，从单张照片、视频或文本构建可交互的 3D 世界，支持运行中实时编辑，渲染超过 30 FPS，并支持多智能体交互与记忆。"
  },
  "2612.15351": {
   "abstract": "Pretrained robot policies, such as Vision-Language-Action (VLA) models, can fail after supervised fine-tuning (SFT) when the task setup changes, especially on contact-rich tasks. Real-world reinforcement learning (RL) is widely used to adapt such policies, but when the SFT policy rarely succeeds in the target environment, existing real-world RL methods become inefficient and can fail to improve the policy. We study real-world RL in such out-of-distribution (OOD) target environments. Unlike most real-world RL methods, we collect no additional demonstrations in the OOD target environment, and instead reuse the demonstrations already collected for SFT. Our key insight is that the dynamics and the task progress captured by the demonstrations transfer to the OOD target environment even when the demonstrated actions do not. We propose DEPO, Dynamics-guided Exploration and Policy Optimization, which pretrains a dynamics model and a value function from the demonstrations, and uses both models to steer the exploration of the policy and to provide model-based gradients for optimizing flow-matching policies. On two contact-rich real-world tasks where the SFT policy has a near-zero success rate, DEPO reaches a success rate of 96.7% within 75 minutes of wall-clock training time and 73.3% within 54 minutes, while the strongest baseline reaches 56.7% and 13.3% with the same number of training episodes. Project page: https://um-arm-lab.github.io/DEPO/",
@@ -232395,7 +232411,8 @@
   ],
   "updated": "2026-12-09T18:51:44Z",
   "venue": "",
-  "version": "v1"
+  "version": "v1",
+  "zh_summary": "清华：提出物理编码模型 Phycoder 及机器人使用强化学习框架 SPARK，用恒定的马尔可夫状态代替不断增长的完整对话记录，从二值仿真奖励直接训练；在 LIBERO 全部 40 个任务上达到 75.0%，略高于 PEAR 的 74.4%，训练只用 3.1k H100 GPU 小时，计算量少 10 倍以上。"
  },
  "2612.15479": {
   "abstract": "Evaluating robot policies at scale remains a fundamental bottleneck: real-world testing is costly and difficult to reproduce, while simulation benchmarks require substantial environment engineering and manually designed task evaluators. We introduce RobotArena$\\infty$ 360, a framework for scalable, simulation-native evaluation of robot policies. Given a single image of a real manipulation environment, RobotArena$\\infty$ 360 constructs a fully 3D interactive digital twin by combining generative Gaussian reconstruction with metric alignment and collision-aware geometry, supporting arbitrary camera viewpoints including wrist cameras and exposing privileged physical state for evaluation. RobotArena$\\infty$ 360 further introduces agentic scoring: rather than using foundation models to evaluate rollout videos directly, we harness a coding agent to translate natural-language tasks into deterministic programs over simulator state. These programs decompose tasks into interpretable physical milestones and measure both binary success and continuous progress without model inference at evaluation time. We instantiate 20 environments from DROID and benchmark six state-of-the-art policies spanning diverse architectures. Our experiments uncover substantial performance differences obscured by binary success alone and show that agent-generated evaluators align more closely with human judgment than VLM-based scoring does. We also pinpoint key sources of simulation-evaluation mismatch, including shadows, controller dynamics, and inference latency. Together, RobotArena$\\infty$ 360 turns existing robot datasets into programmable evaluation platforms even under limited camera views or lack of complete environment or object scans, while substantially reducing human effort and cost.",
@@ -232557,7 +232574,7 @@
    "date": "2026-12-10",
    "line": "让智能体记住过去的经验并持续改进；已开源，可做带记忆助手的原型参考。",
    "rank": 3,
-   "solve": "目标：让智能体记住过去的经验并持续改进。（原文要点：We introduce pix2mem-agent, a memory-writing agent that learns to transform isolated image captions into contextualized visual memories.）",
+   "solve": "提出记忆写入智能体 pix2mem-agent，用强化学习把孤立的图像描述改写成结合用户长期相册上下文的视觉记忆；下游问答得分提升 12.3%，同时减少任务智能体的 token 用量。",
    "use": "可作为“带记忆的智能体”原型参考，例如让助手跨会话记住用户偏好；可作为智能体工具调用、任务规划类 Demo 的参考。",
    "why": "已公开代码或项目页，可以直接上手复现。"
   },
@@ -232581,6 +232598,7 @@
   ],
   "updated": "2026-12-09T18:59:28Z",
   "venue": "",
-  "version": "v1"
+  "version": "v1",
+  "zh_summary": "提出记忆写入智能体 pix2mem-agent，用强化学习把孤立的图像描述改写成结合用户长期相册上下文的视觉记忆；下游问答得分提升 12.3%，同时减少任务智能体的 token 用量。"
  }
 }
