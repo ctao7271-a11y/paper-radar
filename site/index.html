@@ -9,7 +9,7 @@
 <meta name="theme-color" content="#F7F6FC">
 <meta name="color-scheme" content="light">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css?v=f768fac5">
+<link rel="stylesheet" href="style.css?v=5b29337f">
 </head>
 <body>
 <header class="top">
@@ -103,8 +103,8 @@
       <button role="tab" data-au-role="all" aria-selected="true">全部</button>
       <button role="tab" data-au-role="first" aria-selected="false">一作作者</button>
     </div>
-    <label class="sortsel" title="总文章数 = 该作者在本站论文库中被收录的论文数；一作数 = 其中第一作者论文数"><span>排序</span><select id="au-sort" aria-label="作者排序">
-      <option value="tot">按总文章数</option>
+    <label class="sortsel" title="清北论文数 = 该作者署名清华大学或北京大学的论文数；一作数 = 其中第一作者论文数"><span>排序</span><select id="au-sort" aria-label="作者排序">
+      <option value="tot">按清北论文数</option>
       <option value="fa">按一作数</option>
     </select></label>
     <input type="search" id="au-q" placeholder="搜索作者姓名 / 论文标题" aria-label="搜索作者或论文">
@@ -126,7 +126,7 @@
     <p class="count" id="au-count" aria-live="polite"></p>
     <div id="au-list"><p class="loading">加载中…</p></div>
     <nav class="pager" id="au-pager" aria-label="分页"></nav>
-    <p class="fine au-note">本榜列出论文库中署名清华大学或北京大学的作者。总文章数为该作者在本站论文库中被收录的论文数，一作数为其中第一作者论文数；同时署名两校的作者在两个学校筛选中都会出现。作者单位来自论文 PDF 首页解析并用 OpenAlex 核对，可能有遗漏或误差，以论文原文为准。外链仅收录作者自己公开的 GitHub、个人主页与 Google Scholar 页面。</p>
+    <p class="fine au-note">本榜只统计并列出署名清华大学或北京大学的论文。清北论文数为该作者署名清华或北大的论文数，一作数为其中该作者为第一作者的篇数；学校标注依据这些论文的署名，同时涉及两校的作者在两个学校筛选中都会出现。作者单位来自论文 PDF 首页解析并用 OpenAlex 核对，可能有遗漏或误差，以论文原文为准。外链仅收录作者自己公开的 GitHub、个人主页与 Google Scholar 页面。</p>
   </section>
 </main>
 
@@ -156,7 +156,7 @@
   <ul>
     <li><b>来源：</b>每天检索 arXiv（cs.RO、cs.AI、cs.CV、cs.CL、cs.HC、cs.LG、cs.AR、cs.DC、eess.SY 等分类）的新论文，用关键词规则筛选三个方向：“智能座舱”（舱内感知、驾驶员状态、车载语音/多模态助手、人机交互）、“具身智能”（VLA、机器人操作与学习、人形、世界模型、仿真到真实等）、“端侧·智能体”（端侧/车载/机器人芯片上的模型部署、量化压缩与推理加速、智能体记忆、跨设备协同）；另有“垂类模型训练”筛选（2026-11-30 起）：面向医疗、金融、法律、材料/化学、科学、工业、汽车等具体行业或领域训练/适配大模型的论文——继续预训练、领域 SFT/指令微调、LoRA 等参数高效微调、RLHF/DPO/GRPO 对齐、蒸馏、领域数据配方；要求同时出现“训练方法”和“领域”两类信号，只是评测或提示词调用现成模型的不算。</li>
     <li><b>推荐度与重点推荐：</b>每篇论文按规则打一个推荐度分：研究兴趣权重（端侧部署、模型压缩/加速、智能体记忆、跨设备协同、座舱交互、具身智能）＋可落地信号（公开代码/项目页、真机或实车实验、给出延迟/显存等数据、面向部署、免训练即插即用）。偏理论、缺少实验的工作会降权但仍保留。每天从新论文中挑出 3–5 篇“重点推荐”，附通俗说明：解决什么、为什么可落地、可以用来做什么。说明由规则与中文简介自动生成，仅供快速筛选。</li>
-    <li><b>清北作者榜：</b>按作者汇总论文库中署名清华大学或北京大学的论文，可按学校、是否一作筛选，按总文章数或一作数排序，并展开查看论文与 arXiv 链接。数据文件随站点一起发布，每日更新不会覆盖。</li>
+    <li><b>清北作者榜：</b>按作者汇总论文库中署名清华大学或北京大学的论文（只统计清华、北大署名的论文），可按学校、是否一作筛选，按清北论文数或一作数排序，并展开查看论文与 arXiv 链接。数据文件随站点一起发布，每日更新不会覆盖。</li>
     <li><b>机构标注：</b>作者单位来自论文 PDF 首页解析，并用 OpenAlex 补充核对。新论文的单位数据可能缺失或略有延迟，系统会在之后几天自动复查。标注仅供参考，以论文原文为准。</li>
     <li><b>阅读清单：</b>勾选卡片上的“阅读清单”即可收藏；未登录时保存在当前浏览器，登录后在多台设备间同步；可在阅读清单页导出/导入备份。</li>
     <li><b>打开次数：</b>卡片上的“打开 N 次”统计所有访客点击该论文标题、arXiv 或 PDF 链接的总次数（同一浏览器 30 秒内重复点击同一篇只计一次）。</li>
@@ -179,7 +179,7 @@
   </form>
 </aside>
 <script src="supabase-2.119.2.js" defer></script>
-<script src="app.js?v=f768fac5" defer></script>
-<script src="chat.js?v=f768fac5" defer></script>
+<script src="app.js?v=5b29337f" defer></script>
+<script src="chat.js?v=5b29337f" defer></script>
 </body>
 </html>

@@ -437,7 +437,7 @@
     const rows = a.p.map(([id, fa]) => { const p = ps[id] || {}; return `<li><span class="pd">${esc(p.d || "")}</span><span class="pt"><a href="https://arxiv.org/abs/${esc(id)}" target="_blank" rel="noopener noreferrer">${esc(p.t || id)}</a>${fa ? '<span class="fa">一作</span>' : ""}</span><a class="ax" href="https://arxiv.org/abs/${esc(id)}" target="_blank" rel="noopener noreferrer">arXiv ${esc(id)}</a></li>`; }).join("");
     return `<article class="card au-card">
       <div class="cardhead"><h3 class="au-name">${esc(a.n)}</h3>${sch}<span class="grow"></span></div>
-      <div class="au-nums"><span title="该作者在本站论文库中被收录的论文数"><b>${a.tot}</b>总文章数</span><span title="其中第一作者论文数"><b>${a.fa}</b>一作数</span><span title="其中署名清华/北大的论文数"><b>${a.cs}</b>清北署名论文</span>${a.lp ? `<span class="au-last">最近 ${esc(a.lp)}</span>` : ""}</div>
+      <div class="au-nums"><span title="该作者署名清华大学或北京大学的论文数"><b>${a.tot}</b>清北论文数</span><span title="上述清北论文中该作者为第一作者的篇数"><b>${a.fa}</b>一作数</span>${a.lp ? `<span class="au-last">最近 ${esc(a.lp)}</span>` : ""}</div>
       ${topics || tg ? `<div class="tags">${topics}${tg}</div>` : ""}
       ${links ? `<div class="links au-links">${links}</div>` : ""}
       <details class="au-papers"><summary>论文（${a.tot}）</summary><ol>${rows}</ol></details>
@@ -475,7 +475,7 @@
     set("#au-s-fa", all.filter((a) => a.fa > 0).length);
     $("#au-list").innerHTML = items.length ? items.slice(a0, a0 + AU_PER).map(auCard).join("") : '<p class="empty">没有符合条件的作者。</p>';
     $("#au-count").textContent = items.length
-      ? `共 ${items.length} 位作者 · 显示第 ${a0 + 1}–${Math.min(items.length, a0 + AU_PER)} 位 · 第 ${au.page}/${pages} 页 · ${au.sort === "fa" ? "按一作数" : "按总文章数"}排序`
+      ? `共 ${items.length} 位作者 · 显示第 ${a0 + 1}–${Math.min(items.length, a0 + AU_PER)} 位 · 第 ${au.page}/${pages} 页 · ${au.sort === "fa" ? "按一作数" : "按清北论文数"}排序`
       : "共 0 位作者";
     $("#au-pager").innerHTML = pagerHTML(au.page, pages);
   }
