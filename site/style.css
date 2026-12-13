@@ -335,3 +335,57 @@ body.ai-open .ai-fab{opacity:0;pointer-events:none}
   .ai-form{padding-bottom:calc(12px + env(safe-area-inset-bottom))}
   .ai-form textarea{font-size:16px}
 }
+
+/* ---- 清北作者榜 */
+.au-view,.au-bar{display:none}
+body.v-authors .au-view{display:block}
+body.v-authors .au-bar{display:block}
+body.v-authors .toolbar:not(.au-bar),body.v-authors .hero .stats,body.v-authors #today,body.v-authors #list,body.v-authors #count,body.v-authors .more{display:none!important}
+.au-stats{grid-template-columns:1.35fr repeat(3,1fr);margin-top:18px}
+.au-view .count{scroll-margin-top:132px}
+.au-card h3.au-name{margin:0;font-size:17px}
+.au-card .cardhead{margin-bottom:4px}
+.au-nums{display:flex;flex-wrap:wrap;gap:4px 22px;align-items:baseline;margin:4px 0 6px;font-size:12.5px;color:var(--mut)}
+.au-nums span{display:inline-flex;align-items:baseline;gap:6px}
+.au-nums b{font-family:var(--mono);font-size:20px;font-weight:600;color:var(--ink);font-variant-numeric:tabular-nums}
+.au-nums .au-last{margin-left:auto;color:var(--mut2);font-size:12px}
+.au-card .tags .more{background:none;border-style:dashed;color:var(--mut2)}
+.au-links{margin-top:8px}
+.au-papers{margin-top:8px;border-top:1px solid var(--ln);padding-top:8px}
+.au-papers summary{cursor:pointer;font-size:13px;font-weight:600;color:var(--vi-t);min-height:28px;line-height:28px;list-style:none}
+.au-papers summary::-webkit-details-marker{display:none}
+.au-papers summary::before{content:"▸";display:inline-block;width:1.1em;color:var(--mut2)}
+.au-papers[open] summary::before{content:"▾"}
+.au-papers ol{list-style:none;margin:6px 0 2px;padding:0}
+.au-papers li{display:grid;grid-template-columns:84px 1fr auto;gap:2px 12px;align-items:baseline;padding:6px 0;border-bottom:1px dashed var(--ln);font-size:13px}
+.au-papers li:last-child{border-bottom:0}
+.au-papers .pd{font-family:var(--mono);font-size:12px;color:var(--mut2)}
+.au-papers .pt a{color:var(--ink);font-weight:500}
+.au-papers .pt a:hover{color:var(--vi-t)}
+.au-papers .fa{margin-left:8px;font-size:11px;font-weight:700;color:var(--pk-t);background:var(--pk1);border-radius:var(--rp);padding:1px 8px;white-space:nowrap}
+.au-papers .ax{font-family:var(--mono);font-size:11.5px;color:var(--bl-t);white-space:nowrap}
+.pager{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px;margin:22px 0 8px}
+.pager button{min-width:36px;min-height:36px;border:1px solid var(--ln2);background:var(--sf);border-radius:var(--rp);padding:4px 12px;font-size:13px;font-weight:600;color:var(--mut);cursor:pointer}
+.pager button:hover:not(:disabled){border-color:var(--vi3);color:var(--vi-t)}
+.pager button.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.pager button:disabled{opacity:.4;cursor:default}
+.pager .gap{color:var(--mut2);padding:0 2px}
+.au-note{margin:10px 0 0;line-height:1.7}
+#au-q{flex:1 1 220px;min-width:0;border:1px solid var(--ln2);border-radius:var(--rp);padding:7px 16px;font-size:13.5px;min-height:36px;background:var(--sf)}
+#au-q::placeholder{color:var(--mut2)}
+#au-q:focus{outline:none;border-color:var(--vi);box-shadow:0 0 0 3px var(--vi2)}
+@media (max-width:900px){.au-stats{grid-template-columns:repeat(2,1fr)}.au-stats .stat.main{grid-column:auto}}
+@media (max-width:720px){
+  .top{position:static}
+  .topbar{flex-wrap:wrap;height:auto;padding-top:8px;padding-bottom:8px;row-gap:8px}
+  .brand{margin-right:auto}
+  .views{order:3;width:100%;justify-content:space-between}
+  .views button{flex:1 1 auto;justify-content:center;white-space:nowrap;padding:6px 6px}
+  #au-q{flex-basis:100%}
+  .au-nums{gap:2px 16px}
+  .au-nums .au-last{margin-left:0;width:100%}
+  .au-papers li{grid-template-columns:1fr;gap:1px}
+  .au-papers .pd{order:2}
+  .au-papers .ax{order:3}
+  .pager button{min-width:34px;padding:4px 10px}
+}

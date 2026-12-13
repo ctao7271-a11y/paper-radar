@@ -1,6 +1,6 @@
 """Static site builder. Output: site/index.html, site/app.js, site/style.css, site/data/*.json"""
 import os, json, datetime as dt, shutil
-from . import config as C, citations
+from . import config as C, citations, authors as authors_mod
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ASSETS = os.path.join(HERE, "assets")
@@ -72,10 +72,12 @@ def build(store, state, out):
         json.dump(items, open(os.path.join(out, "data", fn), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
         manifest["months"].append({"m": m, "file": fn, "n": len(items)})
     for f in os.listdir(os.path.join(out, "data")):
-        if f.endswith(".json") and f not in keep and f not in ("manifest.json", "picks.json"):
+        if f.endswith(".json") and f not in keep and f not in ("manifest.json", "picks.json", "authors.json"):
             os.remove(os.path.join(out, "data", f))
     # cumulative top-picks archive (all days, newest first) – loaded independently of the monthly files
     picks = sorted((slim(p, cut) for p in store.values() if p.get("pick")), key=lambda x: (x["pk"]["date"], -x["pk"]["rank"]), reverse=True)
     json.dump(picks, open(os.path.join(out, "data", "picks.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     manifest["pick_days"] = sorted({x["pk"]["date"] for x in picks}, reverse=True)
     json.dump(manifest, open(os.path.join(out, "data", "manifest.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    # 「清北作者榜」: sanitised author list -> data/authors.json (kept across rebuilds; source: data/qingbei_authors.json)
+    authors_mod.build(out)

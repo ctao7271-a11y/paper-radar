@@ -5,3 +5,8 @@ data/run.log
 data/*.tmp
 __pycache__/
 *.pyc
+
+# local-only working data (never publish)
+private-*/
+*_full.json
+*_full.csv

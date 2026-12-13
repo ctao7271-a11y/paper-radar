@@ -13,6 +13,9 @@
   const WD = ["周日", "周一", "周二", "周三", "周四", "周五", "周六"];
   const st = { view: "list", topic: "all", onlyFlag: false, schools: new Set(["tsinghua", "pku", "buaa"]), q: "", it: "", sort: "" };
   let manifest = null, loaded = 0, papers = [], picks = [];
+  // 清北作者榜 state (data/authors.json is loaded the first time the tab is opened)
+  const AU_PER = 20, AU_SCHOOL = { thu: "清华", pku: "北大" };
+  const au = { data: null, loading: false, error: false, school: "all", role: "all", sort: "tot", q: "", page: 1 };
   const $ = (s) => document.querySelector(s);
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const byId = (id) => papers.find((x) => x.id === id) || picks.find((x) => x.id === id);
@@ -188,7 +191,12 @@
     const h = new URLSearchParams(location.hash.slice(1));
     if (h.get("access_token")) return;    // auth redirect: handled by the client
     if (["all", "cockpit", "embodied", "edge", "vertical"].includes(h.get("t"))) st.topic = h.get("t");
-    st.view = ["picks", "mine"].includes(h.get("v")) ? h.get("v") : "list";
+    st.view = ["picks", "mine", "authors"].includes(h.get("v")) ? h.get("v") : "list";
+    au.school = ["thu", "pku"].includes(h.get("as")) ? h.get("as") : "all";
+    au.role = h.get("ar") === "first" ? "first" : "all";
+    au.sort = h.get("ao") === "fa" ? "fa" : "tot";
+    au.q = h.get("aq") || "";
+    au.page = Math.max(1, parseInt(h.get("ap"), 10) || 1);
     st.it = INTEREST[h.get("i")] ? h.get("i") : "";
     st.onlyFlag = h.get("f") === "1";
     if (h.get("s")) st.schools = new Set(h.get("s").split(",").filter((x) => SCHOOL[x]));
@@ -198,6 +206,15 @@
   function writeHash() {
     const h = new URLSearchParams();
     if (st.view !== "list") h.set("v", st.view);
+    if (st.view === "authors") {
+      if (au.school !== "all") h.set("as", au.school);
+      if (au.role !== "all") h.set("ar", au.role);
+      if (au.sort !== "tot") h.set("ao", au.sort);
+      if (au.q) h.set("aq", au.q);
+      if (au.page > 1) h.set("ap", String(au.page));
+      history.replaceState(null, "", "#" + h.toString());
+      return;
+    }
     if (st.view === "picks" && st.it) h.set("i", st.it);
     if (st.topic !== "all") h.set("t", st.topic);
     if (st.onlyFlag) h.set("f", "1");
@@ -211,6 +228,11 @@
     document.querySelectorAll(".views button").forEach((b) => b.setAttribute("aria-selected", String(b.dataset.view === st.view)));
     $("#interests").hidden = st.view !== "picks";
     document.body.classList.toggle("v-mine", st.view === "mine");
+    document.body.classList.toggle("v-authors", st.view === "authors");
+    document.querySelectorAll("#au-school button").forEach((b) => b.setAttribute("aria-selected", String(b.dataset.auSchool === au.school)));
+    document.querySelectorAll("#au-role button").forEach((b) => b.setAttribute("aria-selected", String(b.dataset.auRole === au.role)));
+    $("#au-sort").value = au.sort;
+    if ($("#au-q").value !== au.q) $("#au-q").value = au.q;
     document.querySelectorAll("#interests .chip").forEach((c) => c.classList.toggle("on", c.dataset.it === st.it));
     document.querySelectorAll(".seg button[data-topic]").forEach((b) => b.setAttribute("aria-selected", String(b.dataset.topic === st.topic)));
     $("#only-flag").checked = st.onlyFlag;
@@ -382,9 +404,85 @@
     $("#mine-export").addEventListener("click", exportData);
     $("#mine-import").addEventListener("change", (e) => { if (e.target.files[0]) importData(e.target.files[0]); e.target.value = ""; });
   }
+
+  // ---------------------------------------------------------------- 清北作者榜
+  async function loadAuthors() {
+    if (au.data || au.loading) return;
+    au.loading = true;
+    try {
+      au.data = await getJSON("authors.json");
+      for (const a of au.data.authors) {
+        a._n = a.n.toLowerCase();
+        a._h = a._n + " " + a.p.map((x) => (au.data.papers[x[0]] || {}).t || "").join(" ").toLowerCase();
+      }
+    } catch (e) { au.error = true; }
+    au.loading = false;
+    if (st.view === "authors") render();
+  }
+  const safeUrl = (u) => { try { const x = new URL(u); return /^https?:$/.test(x.protocol) ? x.href : ""; } catch (e) { return ""; } };
+  function auFiltered() {
+    const words = au.q.toLowerCase().split(/\s+/).filter(Boolean);
+    const items = au.data.authors.filter((a) =>
+      (au.school === "all" || a.sc.includes(au.school)) && (au.role === "all" || a.fa > 0) && words.every((w) => a._h.includes(w)));
+    const k = au.sort === "fa" ? ["fa", "tot"] : ["tot", "fa"];
+    return items.sort((x, y) => (y[k[0]] - x[k[0]]) || (y[k[1]] - x[k[1]]) || x.n.localeCompare(y.n));
+  }
+  function auCard(a) {
+    const ps = au.data.papers;
+    const sch = a.sc.map((s) => `<span class="badge">${AU_SCHOOL[s]}</span>`).join("");
+    const links = [["gh", "GitHub"], ["hp", "个人主页"], ["gs", "Google Scholar"]].flatMap(([k, lab]) =>
+      (a[k] || []).map(safeUrl).filter(Boolean).map((u) => `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${lab}</a>`)).join("");
+    const topics = (a.tp || []).map((t) => `<span class="pill">${esc(t)}</span>`).join("");
+    const TG = 8, tg = (a.tg || []).slice(0, TG).map((t) => `<span class="tag">${esc(t)}</span>`).join("") + ((a.tg || []).length > TG ? `<span class="tag more">+${a.tg.length - TG}</span>` : "");
+    const rows = a.p.map(([id, fa]) => { const p = ps[id] || {}; return `<li><span class="pd">${esc(p.d || "")}</span><span class="pt"><a href="https://arxiv.org/abs/${esc(id)}" target="_blank" rel="noopener noreferrer">${esc(p.t || id)}</a>${fa ? '<span class="fa">一作</span>' : ""}</span><a class="ax" href="https://arxiv.org/abs/${esc(id)}" target="_blank" rel="noopener noreferrer">arXiv ${esc(id)}</a></li>`; }).join("");
+    return `<article class="card au-card">
+      <div class="cardhead"><h3 class="au-name">${esc(a.n)}</h3>${sch}<span class="grow"></span></div>
+      <div class="au-nums"><span title="该作者在本站论文库中被收录的论文数"><b>${a.tot}</b>总文章数</span><span title="其中第一作者论文数"><b>${a.fa}</b>一作数</span><span title="其中署名清华/北大的论文数"><b>${a.cs}</b>清北署名论文</span>${a.lp ? `<span class="au-last">最近 ${esc(a.lp)}</span>` : ""}</div>
+      ${topics || tg ? `<div class="tags">${topics}${tg}</div>` : ""}
+      ${links ? `<div class="links au-links">${links}</div>` : ""}
+      <details class="au-papers"><summary>论文（${a.tot}）</summary><ol>${rows}</ol></details>
+    </article>`;
+  }
+  function pagerHTML(page, pages) {
+    if (pages <= 1) return "";
+    const want = new Set([1, pages, page - 1, page, page + 1]);
+    if (page <= 3) { want.add(2); want.add(3); }
+    if (page >= pages - 2) { want.add(pages - 1); want.add(pages - 2); }
+    const nums = [...want].filter((n) => n >= 1 && n <= pages).sort((x, y) => x - y);
+    let out = `<button type="button" data-page="${page - 1}"${page <= 1 ? " disabled" : ""}>上一页</button>`, prev = 0;
+    for (const n of nums) {
+      if (n - prev > 1) out += '<span class="gap" aria-hidden="true">…</span>';
+      out += `<button type="button" data-page="${n}"${n === page ? ' aria-current="page" class="on"' : ""}>${n}</button>`;
+      prev = n;
+    }
+    return out + `<button type="button" data-page="${page + 1}"${page >= pages ? " disabled" : ""}>下一页</button>`;
+  }
+  function renderAuthors() {
+    if (!au.data) {
+      loadAuthors();
+      $("#au-list").innerHTML = au.error ? '<p class="empty">作者数据加载失败，请稍后刷新。</p>' : '<p class="loading">加载中…</p>';
+      $("#au-count").textContent = ""; $("#au-pager").innerHTML = "";
+      return;
+    }
+    const all = au.data.authors, items = auFiltered();
+    const pages = Math.max(1, Math.ceil(items.length / AU_PER));
+    au.page = Math.min(Math.max(1, au.page), pages);
+    const a0 = (au.page - 1) * AU_PER;
+    const set = (id, n) => { $(id).textContent = n; $(id).closest(".stat").style.setProperty("--w", Math.max(4, Math.round(100 * n / Math.max(1, all.length))) + "%"); };
+    set("#au-s-n", all.length);
+    set("#au-s-thu", all.filter((a) => a.sc.includes("thu")).length);
+    set("#au-s-pku", all.filter((a) => a.sc.includes("pku")).length);
+    set("#au-s-fa", all.filter((a) => a.fa > 0).length);
+    $("#au-list").innerHTML = items.length ? items.slice(a0, a0 + AU_PER).map(auCard).join("") : '<p class="empty">没有符合条件的作者。</p>';
+    $("#au-count").textContent = items.length
+      ? `共 ${items.length} 位作者 · 显示第 ${a0 + 1}–${Math.min(items.length, a0 + AU_PER)} 位 · 第 ${au.page}/${pages} 页 · ${au.sort === "fa" ? "按一作数" : "按总文章数"}排序`
+      : "共 0 位作者";
+    $("#au-pager").innerHTML = pagerHTML(au.page, pages);
+  }
   function render() {
     if (!manifest) return;
     renderToday();
+    if (st.view === "authors") { renderAuthors(); return; }
     if (st.view === "mine") { renderMine(); return; }
     if (st.view === "picks") {
       const items = picks.filter(match);
@@ -455,6 +553,15 @@
     window.addEventListener("storage", (e) => { if (e.key === LS_LIST) { myList = lsGet(LS_LIST); badge(); render(); } });
     let t;
     $("#sort").addEventListener("change", (e) => { st.sort = e.target.value; update(); });
+    document.querySelectorAll("#au-school button").forEach((b) => b.addEventListener("click", () => { au.school = b.dataset.auSchool; au.page = 1; update(); }));
+    document.querySelectorAll("#au-role button").forEach((b) => b.addEventListener("click", () => { au.role = b.dataset.auRole; au.page = 1; update(); }));
+    $("#au-sort").addEventListener("change", (e) => { au.sort = e.target.value; au.page = 1; update(); });
+    let at; $("#au-q").addEventListener("input", (e) => { clearTimeout(at); at = setTimeout(() => { au.q = e.target.value.trim(); au.page = 1; update(); }, 150); });
+    $("#au-pager").addEventListener("click", (e) => {
+      const b = e.target.closest("button[data-page]"); if (!b || b.disabled) return;
+      au.page = parseInt(b.dataset.page, 10) || 1; update();
+      $("#au-count").scrollIntoView({ block: "start" });
+    });
     $("#q").addEventListener("input", (e) => { clearTimeout(t); t = setTimeout(() => { st.q = e.target.value.trim(); update(); }, 150); });
     $("#more").addEventListener("click", async () => { $("#more").disabled = true; await loadMore(1); $("#more").disabled = false; render(); });
     // auth modal
