@@ -12664,7 +12664,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.02,
+   "pd": 0.01,
    "ss": 0
   },
   "comment": "",
@@ -26366,7 +26366,7 @@
    ],
    "n": 3,
    "oa": 3,
-   "pd": 0.09,
+   "pd": 0.08,
    "ss": 1
   },
   "comment": "",
@@ -26798,7 +26798,7 @@
    ],
    "n": 3,
    "oa": 3,
-   "pd": 0.09,
+   "pd": 0.08,
    "ss": 0
   },
   "comment": "83 pages. Project page: https://physicalworldagent.github.io. GitHub: https://github.com/PhysicalWorldAgent/Awesome-PhysicalWorldAgent",
@@ -29358,7 +29358,7 @@
    ],
    "n": 3,
    "oa": 3,
-   "pd": 0.09,
+   "pd": 0.08,
    "ss": 2
   },
   "comment": "",
@@ -31994,7 +31994,7 @@
    ],
    "n": 4,
    "oa": 4,
-   "pd": 0.12,
+   "pd": 0.11,
    "ss": 2
   },
   "comment": "34 pages, 19 figures. Project Page: https://roboflywheel-com.github.io/RoboFlywheel-Soft/",
@@ -33095,7 +33095,7 @@
    ],
    "n": 4,
    "oa": 4,
-   "pd": 0.12,
+   "pd": 0.11,
    "ss": 4
   },
   "comment": "10 pages, 10 figures, 9 tables",
@@ -42033,7 +42033,7 @@
    ],
    "n": 19,
    "oa": 19,
-   "pd": 0.58,
+   "pd": 0.56,
    "ss": 10
   },
   "comment": "",
@@ -52369,7 +52369,7 @@
    ],
    "n": 7,
    "oa": 7,
-   "pd": 0.22,
+   "pd": 0.21,
    "ss": 6
   },
   "comment": "",
@@ -53608,7 +53608,7 @@
    ],
    "n": 5,
    "oa": 5,
-   "pd": 0.16,
+   "pd": 0.15,
    "ss": 3
   },
   "comment": "",
@@ -65173,7 +65173,7 @@
    ],
    "n": 3,
    "oa": 0,
-   "pd": 0.1,
+   "pd": 0.09,
    "ss": 3
   },
   "comment": "The code and demonstration videos are available at https://www.youwei-yu.com/nfc/",
@@ -66177,7 +66177,7 @@
    ],
    "n": 4,
    "oa": 4,
-   "pd": 0.13,
+   "pd": 0.12,
    "ss": 2
   },
   "comment": "",
@@ -68683,7 +68683,7 @@
    ],
    "n": 3,
    "oa": 3,
-   "pd": 0.1,
+   "pd": 0.09,
    "ss": 3
   },
   "comment": "65 pages, including appendix",
@@ -71906,7 +71906,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.07,
+   "pd": 0.06,
    "ss": 0
   },
   "comment": "Code available at: https://github.com/ToghrulAbbasov19/look-back",
@@ -73352,7 +73352,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.07,
+   "pd": 0.06,
    "ss": 1
   },
   "comment": "45 pages, 21 figures",
@@ -74018,7 +74018,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.07,
+   "pd": 0.06,
    "ss": 2
   },
   "comment": "Project page: https://embodiedcity.github.io/MAWAM/",
@@ -85782,7 +85782,7 @@
    ],
    "n": 3,
    "oa": 3,
-   "pd": 0.11,
+   "pd": 0.1,
    "ss": 2
   },
   "comment": "",
@@ -86006,7 +86006,7 @@
    ],
    "n": 10,
    "oa": 10,
-   "pd": 0.36,
+   "pd": 0.34,
    "ss": 9
   },
   "comment": "Project Page: https://lab.einsia.ai/robo-universe/",
@@ -86822,7 +86822,7 @@
    ],
    "n": 8,
    "oa": 8,
-   "pd": 0.29,
+   "pd": 0.28,
    "ss": 6
   },
   "comment": "",
@@ -87687,7 +87687,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.04,
+   "pd": 0.03,
    "ss": 0
   },
   "comment": "",
@@ -89516,7 +89516,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.04,
+   "pd": 0.03,
    "ss": 0
   },
   "comment": "",
@@ -89770,7 +89770,7 @@
    ],
    "n": 9,
    "oa": 9,
-   "pd": 0.32,
+   "pd": 0.31,
    "ss": 3
   },
   "comment": "",
@@ -90353,7 +90353,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.04,
+   "pd": 0.03,
    "ss": 1
   },
   "comment": "",
@@ -90858,7 +90858,7 @@
    ],
    "n": 3,
    "oa": 3,
-   "pd": 0.11,
+   "pd": 0.1,
    "ss": 2
   },
   "comment": "",
@@ -90963,7 +90963,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.04,
+   "pd": 0.03,
    "ss": 1
   },
   "comment": "34 pages (8-page main paper and 23-page supplementary material), 19 figures, 28 tables. Project page: https://forall-labs.github.io/CALVIN-MAX/",
@@ -91094,7 +91094,7 @@
    ],
    "n": 3,
    "oa": 3,
-   "pd": 0.11,
+   "pd": 0.1,
    "ss": 2
   },
   "comment": "",
@@ -91766,7 +91766,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.04,
+   "pd": 0.03,
    "ss": 1
   },
   "comment": "8 pages, 3 figures, 2 tables",
@@ -92046,7 +92046,7 @@
    ],
    "n": 9,
    "oa": 9,
-   "pd": 0.32,
+   "pd": 0.31,
    "ss": 7
   },
   "comment": "",
@@ -92733,7 +92733,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.04,
+   "pd": 0.03,
    "ss": 1
   },
   "comment": "",
@@ -93792,7 +93792,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.04,
+   "pd": 0.03,
    "ss": 1
   },
   "comment": "31 pages, including supplementary material. Code: https://github.com/QZhang2111/psg",
@@ -94080,7 +94080,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.04,
+   "pd": 0.03,
    "ss": 0
   },
   "comment": "26 pages, 6 figures, including appendix. Project page: https://houpengyu123.github.io/PoseVLN/",
@@ -94839,7 +94839,7 @@
    ],
    "n": 3,
    "oa": 3,
-   "pd": 0.11,
+   "pd": 0.1,
    "ss": 1
   },
   "comment": "",
@@ -95298,7 +95298,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.04,
+   "pd": 0.03,
    "ss": 1
   },
   "comment": "",
@@ -96449,7 +96449,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.04,
+   "pd": 0.03,
    "ss": 0
   },
   "comment": "8 pages, 5 figures, 4 tables",
@@ -96597,7 +96597,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.04,
+   "pd": 0.03,
    "ss": 0
   },
   "comment": "",
@@ -96732,7 +96732,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.04,
+   "pd": 0.03,
    "ss": 0
   },
   "comment": "",
@@ -97130,7 +97130,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.04,
+   "pd": 0.03,
    "ss": 1
   },
   "comment": "",
@@ -97909,7 +97909,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.04,
+   "pd": 0.03,
    "ss": 1
   },
   "comment": "27 pages, 15 figures",
@@ -98637,7 +98637,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.04,
+   "pd": 0.03,
    "ss": 1
   },
   "comment": "33 pages, 6 figures, 14 tables, including appendices",
@@ -99627,7 +99627,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.04,
+   "pd": 0.03,
    "ss": 1
   },
   "comment": "Project website: https://showlab.github.io/MRBench/",
@@ -99766,7 +99766,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.04,
+   "pd": 0.03,
    "ss": 1
   },
   "comment": "",
@@ -100143,7 +100143,7 @@
    ],
    "n": 7,
    "oa": 6,
-   "pd": 0.26,
+   "pd": 0.25,
    "ss": 7
   },
   "comment": "",
@@ -101770,7 +101770,7 @@
    ],
    "n": 8,
    "oa": 8,
-   "pd": 0.3,
+   "pd": 0.29,
    "ss": 5
   },
   "comment": "23 pages, 9 figures, 7 tables. Project page: https://vme0522.github.io/PyRUA-Dex/",
@@ -102409,7 +102409,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.04,
+   "pd": 0.03,
    "ss": 1
   },
   "comment": "The Fortieth Annual Conference on Neural Information Processing Systems, NeurIPS 2026",
@@ -105259,7 +105259,7 @@
    ],
    "n": 4,
    "oa": 4,
-   "pd": 0.15,
+   "pd": 0.14,
    "ss": 4
   },
   "comment": "34 pages (8-page main paper, references, and 24-page supplementary material), 9 figures, 20 tables. Zirui Li and Yujie Yan contributed equally. Project page: https://lzrbit.github.io/FailPoint_X/ ; Code: https://github.com/yujieyan81/failpoint-x",
@@ -112087,7 +112087,7 @@
    ],
    "n": 4,
    "oa": 4,
-   "pd": 0.15,
+   "pd": 0.14,
    "ss": 3
   },
   "comment": "",
@@ -114344,7 +114344,7 @@
    ],
    "n": 3,
    "oa": 3,
-   "pd": 0.12,
+   "pd": 0.11,
    "ss": 2
   },
   "comment": "Project page: https://kaiknower.github.io/RoboEvo2/",
@@ -115259,7 +115259,7 @@
    ],
    "n": 17,
    "oa": 16,
-   "pd": 0.65,
+   "pd": 0.63,
    "ss": 17
   },
   "comment": "",
@@ -118007,7 +118007,7 @@
    ],
    "n": 3,
    "oa": 3,
-   "pd": 0.12,
+   "pd": 0.11,
    "ss": 1
   },
   "comment": "",
@@ -118546,7 +118546,7 @@
    ],
    "n": 14,
    "oa": 14,
-   "pd": 0.54,
+   "pd": 0.52,
    "ss": 11
   },
   "comment": "2024 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
@@ -119070,7 +119070,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.08,
+   "pd": 0.07,
    "ss": 2
   },
   "comment": "",
@@ -122529,7 +122529,7 @@
    ],
    "n": 3,
    "oa": 2,
-   "pd": 0.12,
+   "pd": 0.11,
    "ss": 3
   },
   "comment": "",
@@ -122779,7 +122779,7 @@
    ],
    "n": 3,
    "oa": 2,
-   "pd": 0.12,
+   "pd": 0.11,
    "ss": 3
   },
   "comment": "",
@@ -124415,7 +124415,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.08,
+   "pd": 0.07,
    "ss": 2
   },
   "comment": "",
@@ -136953,7 +136953,7 @@
    ],
    "n": 5,
    "oa": 5,
-   "pd": 0.21,
+   "pd": 0.2,
    "ss": 2
   },
   "comment": "Project page: https://mundo-world-model.github.io/",
@@ -141636,7 +141636,7 @@
    ],
    "n": 16,
    "oa": 6,
-   "pd": 0.67,
+   "pd": 0.64,
    "ss": 16
   },
   "comment": "",
@@ -146115,7 +146115,7 @@
    ],
    "n": 3,
    "oa": 3,
-   "pd": 0.13,
+   "pd": 0.12,
    "ss": 3
   },
   "comment": "Technical report, 23 pages. Project page: https://atlas-humanoid.github.io",
@@ -146779,7 +146779,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.09,
+   "pd": 0.08,
    "ss": 2
   },
   "comment": "Project page: https://berkegokmen1.github.io/contrastive-direction-steering/",
@@ -150255,7 +150255,7 @@
    ],
    "n": 3,
    "oa": 2,
-   "pd": 0.13,
+   "pd": 0.12,
    "ss": 3
   },
   "comment": "26 pages, 12 figures, 29 tables. Project page: https://sailab.ai/nablapo/",
@@ -153254,7 +153254,7 @@
    ],
    "n": 4,
    "oa": 4,
-   "pd": 0.18,
+   "pd": 0.17,
    "ss": 4
   },
   "comment": "",
@@ -153492,7 +153492,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.05,
+   "pd": 0.04,
    "ss": 1
   },
   "comment": "Project page: https://dexhoi27.github.io",
@@ -155293,7 +155293,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.05,
+   "pd": 0.04,
    "ss": 1
   },
   "comment": "",
@@ -155424,7 +155424,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.05,
+   "pd": 0.04,
    "ss": 0
   },
   "comment": "",
@@ -156077,7 +156077,7 @@
    ],
    "n": 8,
    "oa": 6,
-   "pd": 0.36,
+   "pd": 0.35,
    "ss": 8
   },
   "comment": "",
@@ -157018,7 +157018,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.05,
+   "pd": 0.04,
    "ss": 1
   },
   "comment": "24 pages, including supplementary material",
@@ -157294,7 +157294,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.05,
+   "pd": 0.04,
    "ss": 1
   },
   "comment": "28 pages, 11 figures, 19 tables. Project page: https://fitz-yuan.github.io/Myodyssey/",
@@ -159103,7 +159103,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.05,
+   "pd": 0.04,
    "ss": 1
   },
   "comment": "40 pages, 13 figures",
@@ -159954,7 +159954,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.05,
+   "pd": 0.04,
    "ss": 1
   },
   "comment": "Code and evaluation results: https://ludwigstr.github.io/DLO-Anything/",
@@ -161101,7 +161101,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.05,
+   "pd": 0.04,
    "ss": 0
   },
   "comment": "",
@@ -161597,7 +161597,7 @@
    ],
    "n": 5,
    "oa": 3,
-   "pd": 0.23,
+   "pd": 0.22,
    "ss": 5
   },
   "comment": "",
@@ -162278,7 +162278,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.05,
+   "pd": 0.04,
    "ss": 1
   },
   "comment": "",
@@ -162773,7 +162773,7 @@
    ],
    "n": 3,
    "oa": 3,
-   "pd": 0.14,
+   "pd": 0.13,
    "ss": 2
   },
   "comment": "project page: https://sanbens.github.io/dexify/",
@@ -164937,7 +164937,7 @@
    ],
    "n": 4,
    "oa": 4,
-   "pd": 0.18,
+   "pd": 0.17,
    "ss": 2
   },
   "comment": "Technical report. Project page: https://symbiosis-robotics.github.io/HUMANO/",
@@ -165572,7 +165572,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.05,
+   "pd": 0.04,
    "ss": 0
   },
   "comment": "18 pages, 5 figures, 13 tables",
@@ -166532,7 +166532,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.1,
+   "pd": 0.09,
    "ss": 2
   },
   "comment": "Project Website: simscale-agentic.github.io",
@@ -169893,7 +169893,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.1,
+   "pd": 0.09,
    "ss": 1
   },
   "comment": "Project page: https://chenhongjin811.github.io/NavCWM/",
@@ -171828,7 +171828,7 @@
    ],
    "n": 7,
    "oa": 3,
-   "pd": 0.32,
+   "pd": 0.3,
    "ss": 7
   },
   "comment": "21 pages, 8 figures, 10 tables, accepted in IEEE Transactions on Cognitive and Developmental Systems",
@@ -174695,7 +174695,7 @@
    ],
    "n": 2,
    "oa": 1,
-   "pd": 0.1,
+   "pd": 0.09,
    "ss": 2
   },
   "comment": "Technical report. 30 pages, 6 figures, 5 tables",
@@ -179599,7 +179599,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.1,
+   "pd": 0.09,
    "ss": 1
   },
   "comment": "Accepted at NeurIPS 2026 Main Track (poster). 53 pages, 8 figures",
@@ -183449,7 +183449,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.1,
+   "pd": 0.09,
    "ss": 1
   },
   "comment": "",
@@ -183868,7 +183868,7 @@
    ],
    "n": 4,
    "oa": 4,
-   "pd": 0.19,
+   "pd": 0.18,
    "ss": 2
   },
   "comment": "26 pages",
@@ -186876,7 +186876,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.1,
+   "pd": 0.09,
    "ss": 2
   },
   "comment": "",
@@ -190841,7 +190841,7 @@
    ],
    "n": 3,
    "oa": 3,
-   "pd": 0.15,
+   "pd": 0.14,
    "ss": 3
   },
   "comment": "Technical Report",
@@ -193163,7 +193163,7 @@
    ],
    "n": 3,
    "oa": 1,
-   "pd": 0.15,
+   "pd": 0.14,
    "ss": 3
   },
   "comment": "",
@@ -203415,7 +203415,7 @@
    ],
    "n": 3,
    "oa": 3,
-   "pd": 0.16,
+   "pd": 0.15,
    "ss": 2
   },
   "comment": "",
@@ -206505,7 +206505,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.11,
+   "pd": 0.1,
    "ss": 2
   },
   "comment": "",
@@ -215699,7 +215699,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.11,
+   "pd": 0.1,
    "ss": 2
   },
   "comment": "",
@@ -217748,7 +217748,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.11,
+   "pd": 0.1,
    "ss": 2
   },
   "comment": "47 pages, 8 figures, 15 tables. Project lead: Shiyu Huang. Corresponding author: Baoqiu Cui. Project page: https://roban-ai.github.io/blog/levels-of-embodied-intelligence Companion repository: https://github.com/Roban-AI/levels-of-embodied-intelligence",
@@ -220026,7 +220026,7 @@
    ],
    "n": 17,
    "oa": 13,
-   "pd": 0.94,
+   "pd": 0.89,
    "ss": 17
   },
   "comment": "",
@@ -220743,7 +220743,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.06,
+   "pd": 0.05,
    "ss": 0
   },
   "comment": "Project Page: https://sage-physicalai.github.io/sagevla-a2",
@@ -221773,7 +221773,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.06,
+   "pd": 0.05,
    "ss": 1
   },
   "comment": "",
@@ -221921,7 +221921,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.06,
+   "pd": 0.05,
    "ss": 1
   },
   "comment": "",
@@ -222297,7 +222297,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.06,
+   "pd": 0.05,
    "ss": 1
   },
   "comment": "",
@@ -222419,7 +222419,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.06,
+   "pd": 0.05,
    "ss": 1
   },
   "comment": "Project website: https://an-axolotl.github.io/Language-Co-Design/",
@@ -222873,7 +222873,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.06,
+   "pd": 0.05,
    "ss": 1
   },
   "comment": "Project website: https://research.nvidia.com/labs/amri/projects/RoboLINE",
@@ -223895,7 +223895,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.06,
+   "pd": 0.05,
    "ss": 1
   },
   "comment": "15 pages, 12 figures, 6 tables. Project page: https://ai4ce.github.io/DejaVenu/",
@@ -224392,7 +224392,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.06,
+   "pd": 0.05,
    "ss": 0
   },
   "comment": "",
@@ -225610,7 +225610,7 @@
    ],
    "n": 11,
    "oa": 11,
-   "pd": 0.61,
+   "pd": 0.58,
    "ss": 5
   },
   "comment": "3 pages, 1 figure, 1 table. Author version of the AAMAS 2026 Demonstration Track paper. Citation BibTeX included in source package",
@@ -227918,7 +227918,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.06,
+   "pd": 0.05,
    "ss": 0
   },
   "comment": "Project Page: https://yihua7.github.io/OnTo-website/",
@@ -229480,7 +229480,7 @@
    ],
    "n": 3,
    "oa": 2,
-   "pd": 0.17,
+   "pd": 0.16,
    "ss": 3
   },
   "comment": "Accepted at AAAI 2027. Includes supplementary material",
@@ -231007,7 +231007,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.06,
+   "pd": 0.05,
    "ss": 0
   },
   "comment": "InterpScience Workshop at NeurIPS 2026, camera-ready, 17 pages",
@@ -231543,7 +231543,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.12,
+   "pd": 0.11,
    "ss": 1
   },
   "comment": "",
@@ -232290,7 +232290,7 @@
    ],
    "n": 4,
    "oa": 3,
-   "pd": 0.24,
+   "pd": 0.22,
    "ss": 4
   },
   "comment": "",
@@ -234445,7 +234445,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.05,
+   "pd": 0.04,
    "ss": 1
   },
   "comment": "19 pages, including supplementary material",
@@ -252854,7 +252854,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.07,
+   "pd": 0.06,
    "ss": 0
   },
   "comment": "",
@@ -253122,7 +253122,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.07,
+   "pd": 0.06,
    "ss": 1
   },
   "comment": "",
@@ -254706,7 +254706,7 @@
    ],
    "n": 1,
    "oa": 0,
-   "pd": 0.07,
+   "pd": 0.06,
    "ss": 1
   },
   "comment": "6 pages, 6 figures, 1 table. Preliminary results; extended experiments in progress",
@@ -255306,7 +255306,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.07,
+   "pd": 0.06,
    "ss": 0
   },
   "comment": "28 pages and 26 figures, including supplementary material. Project page at https://bbbbhua1.github.io/e2RUA-page/ and code at https://github.com/roboquiz/roboquiz",
@@ -255689,7 +255689,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.07,
+   "pd": 0.06,
    "ss": 1
   },
   "comment": "13 pages, 4 figures",
@@ -255826,7 +255826,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.07,
+   "pd": 0.06,
    "ss": 1
   },
   "comment": "",
@@ -256856,7 +256856,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.07,
+   "pd": 0.06,
    "ss": 1
   },
   "comment": "",
@@ -257280,7 +257280,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.13,
+   "pd": 0.12,
    "ss": 0
   },
   "comment": "",
@@ -258170,7 +258170,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.07,
+   "pd": 0.06,
    "ss": 1
   },
   "comment": "",
@@ -259093,7 +259093,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.13,
+   "pd": 0.12,
    "ss": 2
   },
   "comment": "",
@@ -259231,7 +259231,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.07,
+   "pd": 0.06,
    "ss": 0
   },
   "comment": "36 pages, 10 figures, 27 tables. Code: https://github.com/R0k1e/vendor-onboarding",
@@ -259498,7 +259498,7 @@
    ],
    "n": 1,
    "oa": 0,
-   "pd": 0.07,
+   "pd": 0.06,
    "ss": 1
   },
   "comment": "8 pages, paper accepted at ASP-DAC 2027 to be hosted in Tokyo, Jan 25-28th",
@@ -259622,7 +259622,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.13,
+   "pd": 0.12,
    "ss": 2
   },
   "comment": "Manuscript accepted at the CoRL 2026 workshop on Contact-Rich Loco-Manipulation. Project webpage: https://aditya.bhatts.org/TheBlindSkateboarder",
@@ -262331,7 +262331,7 @@
    ],
    "n": 2,
    "oa": 1,
-   "pd": 0.14,
+   "pd": 0.13,
    "ss": 2
   },
   "comment": "Project page: https://contactforge.github.io",
@@ -266981,7 +266981,7 @@
    ],
    "n": 2,
    "oa": 1,
-   "pd": 0.14,
+   "pd": 0.13,
    "ss": 2
   },
   "comment": "6 pages, 4 figures, 2 tables",
@@ -275758,7 +275758,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.15,
+   "pd": 0.14,
    "ss": 1
   },
   "comment": "",
@@ -281072,7 +281072,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.08,
+   "pd": 0.07,
    "ss": 1
   },
   "comment": "",
@@ -281768,7 +281768,7 @@
    ],
    "n": 1,
    "oa": 0,
-   "pd": 0.08,
+   "pd": 0.07,
    "ss": 1
   },
   "comment": "19 pages, 3 figures, 9 tables, including appendices. Project page: https://kaname-madoka18.github.io/mobilerua-page/ Code: https://github.com/kaname-madoka18/MobileRUA Dataset: https://huggingface.co/datasets/MobileRUA/MobileRUA-Dataset",
@@ -282306,7 +282306,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.08,
+   "pd": 0.07,
    "ss": 1
   },
   "comment": "23 pages, 6 figures, 14 tables",
@@ -282430,7 +282430,7 @@
    ],
    "n": 2,
    "oa": 0,
-   "pd": 0.15,
+   "pd": 0.14,
    "ss": 2
   },
   "comment": "6 pages, 2 figures, 4 tables",
@@ -284625,7 +284625,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.08,
+   "pd": 0.07,
    "ss": 1
   },
   "comment": "",
@@ -286432,7 +286432,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.15,
+   "pd": 0.14,
    "ss": 2
   },
   "comment": "",
@@ -286571,7 +286571,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.08,
+   "pd": 0.07,
    "ss": 1
   },
   "comment": "",
@@ -286832,7 +286832,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.08,
+   "pd": 0.07,
    "ss": 1
   },
   "comment": "Project page: https://kevin2000a.github.io/lend_me_your_hands/",
@@ -287968,7 +287968,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.17,
+   "pd": 0.15,
    "ss": 0
   },
   "comment": "",
@@ -289417,7 +289417,7 @@
    ],
    "n": 2,
    "oa": 1,
-   "pd": 0.17,
+   "pd": 0.15,
    "ss": 2
   },
   "comment": "",
@@ -298432,7 +298432,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.09,
+   "pd": 0.08,
    "ss": 1
   },
   "comment": "Project Page: https://robot-opensauce.github.io/",
@@ -299442,7 +299442,7 @@
    ],
    "n": 3,
    "oa": 1,
-   "pd": 0.27,
+   "pd": 0.25,
    "ss": 3
   },
   "comment": "21 pages, 11 figures, 7 tables. Project page: https://dagroup-pku.github.io/PyRUA-Lean/coder/",
@@ -299571,7 +299571,7 @@
    ],
    "n": 1,
    "oa": 0,
-   "pd": 0.09,
+   "pd": 0.08,
    "ss": 1
   },
   "comment": "6 pages, 4 figures, 4 tables",
@@ -302704,7 +302704,7 @@
    ],
    "n": 1,
    "oa": 0,
-   "pd": 0.09,
+   "pd": 0.08,
    "ss": 1
   },
   "comment": "",
@@ -303397,7 +303397,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.18,
+   "pd": 0.17,
    "ss": 2
   },
   "comment": "",
@@ -306331,7 +306331,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.09,
+   "pd": 0.08,
    "ss": 1
   },
   "comment": "35 pages, 23 figures, including supplementary material",
@@ -308617,7 +308617,7 @@
    ],
    "n": 1,
    "oa": 0,
-   "pd": 0.09,
+   "pd": 0.08,
    "ss": 1
   },
   "comment": "",
@@ -312781,7 +312781,7 @@
    ],
    "n": 1,
    "oa": 0,
-   "pd": 0.1,
+   "pd": 0.09,
    "ss": 1
   },
   "comment": "Accepted to CoRL 2026 Workshop on Learning Effective Abstractions for Planning (LEAP)",
@@ -314598,7 +314598,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.1,
+   "pd": 0.09,
    "ss": 1
   },
   "comment": "6 pages, 3 figures, 4 tables. Project page: https://renming-huang.github.io/EgoMINT/",
@@ -315097,7 +315097,7 @@
    ],
    "n": 1,
    "oa": 0,
-   "pd": 0.11,
+   "pd": 0.1,
    "ss": 1
   },
   "comment": "17 pages, 4 figures, 7 tables",
@@ -316568,7 +316568,7 @@
    ],
    "n": 4,
    "oa": 4,
-   "pd": 0.44,
+   "pd": 0.4,
    "ss": 2
   },
   "comment": "",
@@ -321374,7 +321374,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.12,
+   "pd": 0.11,
    "ss": 1
   },
   "comment": "26 pages, 12 figures, 8 tables. Code: https://github.com/Zihan-Zoe/PreplayWM ; Data: https://huggingface.co/datasets/Zihan-Zoe/PreplayWM-OOD",
@@ -325795,7 +325795,7 @@
    ],
    "n": 1,
    "oa": 0,
-   "pd": 0.12,
+   "pd": 0.11,
    "ss": 1
   },
   "comment": "34 pages, 14 figures, 12 tables",
@@ -326055,7 +326055,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.12,
+   "pd": 0.11,
    "ss": 1
   },
   "comment": "Technical report. 31 pages, 9 figures, 14 tables",
@@ -328249,7 +328249,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.12,
+   "pd": 0.11,
    "ss": 1
   },
   "comment": "",
@@ -333838,7 +333838,7 @@
    ],
    "n": 1,
    "oa": 0,
-   "pd": 0.14,
+   "pd": 0.12,
    "ss": 1
   },
   "comment": "",
@@ -338695,7 +338695,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.14,
+   "pd": 0.12,
    "ss": 1
   },
   "comment": "6 pages, 4 figures, accepted at AIxVR 2027",
@@ -340973,7 +340973,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.14,
+   "pd": 0.12,
    "ss": 0
   },
   "comment": "",
@@ -342677,7 +342677,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.17,
+   "pd": 0.14,
    "ss": 1
   },
   "comment": "51 pages, 14 figures",
@@ -342927,7 +342927,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.17,
+   "pd": 0.14,
    "ss": 0
   },
   "comment": "15 pages, 2 figures",
@@ -343251,7 +343251,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.17,
+   "pd": 0.14,
    "ss": 1
   },
   "comment": "https://sage-physicalai.github.io/dexmanip_survey.github.io/",
@@ -343681,7 +343681,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.17,
+   "pd": 0.14,
    "ss": 1
   },
   "comment": "",
@@ -344601,7 +344601,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.17,
+   "pd": 0.14,
    "ss": 1
   },
   "comment": "",
@@ -351585,7 +351585,7 @@
    ],
    "n": 2,
    "oa": 1,
-   "pd": 0.33,
+   "pd": 0.29,
    "ss": 2
   },
   "comment": "Project page: https://legend717.github.io/astra-guide-vla-website/",
@@ -352335,7 +352335,7 @@
    ],
    "n": 1,
    "oa": 0,
-   "pd": 0.2,
+   "pd": 0.17,
    "ss": 1
   },
   "comment": "",
@@ -355490,7 +355490,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.2,
+   "pd": 0.17,
    "ss": 1
   },
   "comment": "26 pages, 19 figures, 15 tables. Published in IEEE Access",
@@ -360152,7 +360152,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.2,
+   "pd": 0.17,
    "ss": 0
   },
   "comment": "17 pages, 8 figures. Project page: https://jinnnn.dev/a2-jepa/",
@@ -363899,7 +363899,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.25,
+   "pd": 0.2,
    "ss": 0
   },
   "comment": "",
@@ -376675,7 +376675,8 @@
   ],
   "updated": "2026-12-19T02:39:38Z",
   "venue": "",
-  "version": "v1"
+  "version": "v1",
+  "zh_summary": "提出 MXI-RoboICL，一种基于冻结视觉语言模型、具几何感知的具身上下文学习框架：把腕部图像与拍摄时的相机位姿、机器人状态配对，并叠加抓取中心等信息；在 RoboDojo 34 个一次性任务上得分 75.93，为所比较八个系统中四类均值最高。"
  },
  "2612.31889": {
   "abstract": "Embodied drone tracking requires a drone agent to follow a moving target while actively controlling its viewpoint and avoiding obstacles. Drones offer broad views and flexible altitude adjustment, yet target motion and interrupted visibility make this perception-control coupling challenging. Existing benchmarks provide limited coverage of substantial target elevation changes and complex occlusions. We introduce the Embodied Drone Tracking Benchmark (EDT-Bench), built on UnrealZoo to address this gap. It supports language, point, bounding box, mask, and template initialization across diverse environments. Across 96 scenes, EDT-Bench contains 4,496 expert--perturbed pairs and 1,024 test reference flights, totaling 10,016 trajectories and 2,078,438 frames. We further propose EDT, a baseline built on frozen SAM2 representations. Its action head uses spatial features and compressed memory to predict waypoints, supervised by relative pose and velocity. A unified closed-loop protocol tests robustness at varying difficulty, including long occlusions, and generalization across scenes and target categories. In the matched box-prompt comparison, EDT outperforms the baselines on all four metrics, reaching 67.68% success. Together, EDT-Bench and EDT offer training and evaluation resources alongside a reference baseline for multi-prompt embodied drone tracking under diverse targets and complex scenarios.",
@@ -377165,7 +377166,8 @@
   ],
   "updated": "2026-12-19T06:57:09Z",
   "venue": "",
-  "version": "v1"
+  "version": "v1",
+  "zh_summary": "提出 PhiDrive，一种受物理场启发、先学习交通风险势再学习驾驶动作的视觉-语言-动作自动驾驶框架；在 NAVSIM v1 上取得 92.84 PDMS，v2 指标下 86.29 EPDMS，在 1,298 个困难场景上奖励优化前平均 PDMS 提升 86.2%。"
  },
  "2612.32033": {
   "abstract": "Physical world models that adapt instantaneously when hidden physical parameters shift at deployment are essential for reliable simulation, model-based control, and future imagined reinforcement learning. Yet under unfamiliar friction, mass, joint damping, or restitution, standard test-time calibration breaks down: averaging physics embeddings and running test-time gradients both degrade accuracy and fail under mismatched clips. Across four 2D/3D domains and three world-model architectures, mechanistic diagnostics and manifold-projection tests uncover the practical consequences of two established squared-error bias-variance principles in frozen world models. First (Law 1), physics encoders concentrate representations along a curved, low-dimensional structure where curvature and mismatch distort latent averaging in some regimes, whereas behavior-space aggregation stays on valid clips and captures variance reduction ($-\\mathrm{Var}_w$) and reliability weighting. Second (Law 2), averaging trajectories before scoring quadratic goal costs drops the variance penalty $\\mathrm{Var}_w$, letting planners exploit disagreement instead of hedging against it. Guided by both principles, we introduce ORBIT (On-Manifold Bayesian Rollout Inference and Planning), a training-free, zero-backpropagation framework using scale-bounded, median-floored cross-clip consistency with generalized Gibbs weighting and two iterative reliability reweighting steps. Operating purely in trajectory space, ORBIT applies natively to token-conditioned, prefix-conditioned, and JEPA world models, outperforming representation averaging, aggregate tuned TTO, and compute-matched baselines across clean, contaminated, and OOD regimes while achieving competitive closed-loop control with a privileged oracle without simulator parameters.",
@@ -377588,7 +377590,8 @@
   ],
   "updated": "2026-12-19T13:06:21Z",
   "venue": "",
-  "version": "v1"
+  "version": "v1",
+  "zh_summary": "提出 Loop.xpu，面向异构手机 SoC 的循环语言模型推理运行时：按硬件成本与验证反馈自适应推测解码、在执行计划间共享内存，并用 GPU 异步筛选 KV 块做早期循环稀疏注意力；在三个 LoopLM 上相对串行 NPU 执行取得 1.41–2.75 倍无损解码加速。"
  },
  "2612.32128": {
   "abstract": "Vision-language-action (VLA) models are limited by the scarcity of robot action labels, while egocentric human videos offer manipulation experience at a scale that teleoperation cannot match. Latent action models (LAMs) bridge this gap, but for human videos--which carry no action labels--existing contrastive recipes align visual latents with an exponential moving average (EMA) teacher copy of the visual encoder, so human-derived latent actions are never directly grounded in an executable action vocabulary. We present Ego-LAM (Ego-to-Robot Alignment of Latent Actions), a latent action model that makes this grounding explicit by aligning human-video latents onto an executable robot action vocabulary. We train an action vector-quantized variational autoencoder (VQ-VAE) on robot and synthetic data to learn an executable action vocabulary. We then train a visual VQ-VAE and use a mean-squared-error (MSE) objective to directly align its visual latent actions to the action codes, thereby grounding them in executable actions. On the unified benchmark, Ego-LAM achieves the best visual-to-action reconstruction among all compared variants, indicating that it recovers latent actions from ego and robot videos more accurately. Direct action-grounded alignment improves visual-to-action reconstruction by about 12x on human and 27x on robot data over the original CLAP recipe, yielding substantially stronger latent actions for VLA pretraining. This report validates Ego-LAM as a latent action model only; evaluation of downstream VLA policies trained on the grounded latents is deferred to follow-up work. We describe the proposed three-tower policy architecture and our large-scale data pretraining plan in Appendix A.",
@@ -378296,7 +378299,8 @@
   ],
   "updated": "2026-12-19T14:35:19Z",
   "venue": "",
-  "version": "v1"
+  "version": "v1",
+  "zh_summary": "提出把机器人控制表述为纯视频生成：在视频画面中加入“动作面板”图像块，用像素渲染本体状态与未来 6 自由度末端位姿，无需额外动作模块；基于 Wan2.2-5B 在 LIBERO-Plus 上达 88.1%，6 个真实 Franka 任务 75.8%，3 个双臂 Galbot 任务 58.3%。"
  },
  "2612.32225": {
   "abstract": "In robotic manipulation, imitation-learned policies typically perform well in in-distribution (ID) layouts but struggle with out-of-distribution (OOD) object configurations. Adapting these policies to new layouts often requires substantial additional data collection and policy retraining, even when the manipulation task remains unchanged. We propose ShiftBack, an inference-time method that brings the inputs of a frozen manipulation policy back within its training distribution through inexpensive, coordinated corrections to the robot's starting pose and visual observations. ShiftBack first extracts spatial references for grasping and placement from gripper events in the original demonstrations. At test time, we use an open-vocabulary object detector (OWLv2) to localize the target object and placement destination, and estimate their spatial displacements using a calibrated third-person camera and the demonstrated grasp and release heights, without requiring depth sensing or additional manual annotations. Based on the estimated displacement, we reposition the robot arm's starting pose and translate the third-person images to align the target object with its location in the demonstrations. Once the object is grasped, the same procedure is applied to the placement destination. Across the four LIBERO-Pro relocation suites, ShiftBack substantially improves the OOD success rates of frozen $π_{0.5}$ from 16/46/34/7\\,\\% to 74/70/50/17\\,\\% with no measurable loss on ID layouts, with gains extending to four other manipulation policies. On a real Franka robot, ShiftBack increases successful trials from 1/10 to 7/10 under object relocation and from 0/10 to 7/10 under placement-target relocation, without additional demonstrations or retraining. Code and videos: https://github.com/ThoughtToTorque/ShiftBack.",
@@ -378881,7 +378885,8 @@
   ],
   "updated": "2026-12-19T15:57:39Z",
   "venue": "",
-  "version": "v1"
+  "version": "v1",
+  "zh_summary": "提出 MedKgSD，面向医学多模态大模型持续学习的知识引导在策略自蒸馏框架：用生物医学知识图谱构造训练时的特权知识条件，并用按 token 选择的熵校准筛选可靠教师信号，在多种医学 MLLM 骨干上改善新任务适应与旧能力保持的权衡。"
  },
  "2612.32395": {
   "abstract": "Despite recent advances in multimodal large language models (MLLMs) and coding agents, complex dexterous manipulation remains challenging due to intricate contact dynamics and multi-finger coordination. We introduce EvoDex, a self-evolving agent framework that integrates within-task refinement and across-task capability evolution. Within tasks, EvoDex leverages contact-grounded dexterous reasoning and physics-guided action imagination to plan and refine manipulation strategies. Through autonomous exploration, it transforms self-diagnosed capability gaps into targeted practice and progressively accumulates manipulation skills and physical knowledge through interaction and verification. Experiments on DexJoCo, Bench2Dex, and HandsOn demonstrate its effectiveness across foundation models. Notably, EvoDex achieves 81.8% success on DexJoCo (Rand-Full), while the cost-efficient DeepSeek-V4.1-Flash achieves 65.5%, outperforming the Base Agent by 38.2 percentage points after 16 exploration rounds. Further experiments demonstrate progressive skill accumulation, complex in-hand manipulation, and 78.3% success across three real-world tasks. These results highlight the potential of self-evolving agents to acquire dexterous manipulation capabilities through physical interaction. The project page is available at https://matrix0721.github.io/Evodex_page/",
@@ -378949,7 +378954,7 @@
    "date": "2026-12-22",
    "line": "让智能体记住过去的经验并持续改进；已开源、有真实设备验证，可做抓取/操作 PoC 的起点。",
    "rank": 5,
-   "solve": "目标：让智能体记住过去的经验并持续改进；让智能体自己总结经验、学会使用工具。（原文要点：We introduce EvoDex, a self-evolving agent framework that integrates within-task refinement and across-task capability evolution.）",
+   "solve": "提出 EvoDex，一种结合任务内改进与跨任务能力进化的自演化智能体框架，用于复杂灵巧操作；在 DexJoCo（Rand-Full）上成功率 81.8%，三个真实世界任务成功率 78.3%。",
    "use": "可作为机器人抓取/操作类 PoC 的起点；可作为智能体工具调用、任务规划类 Demo 的参考。",
    "why": "已公开代码或项目页，可以直接上手复现；在真实设备、机器人或车辆上做了实验（或有用户测试），不只停留在仿真；基于主流开源模型，便于复用。"
   },
@@ -378974,7 +378979,8 @@
   ],
   "updated": "2026-12-19T16:55:16Z",
   "venue": "",
-  "version": "v1"
+  "version": "v1",
+  "zh_summary": "提出 EvoDex，一种结合任务内改进与跨任务能力进化的自演化智能体框架，用于复杂灵巧操作；在 DexJoCo（Rand-Full）上成功率 81.8%，三个真实世界任务成功率 78.3%。"
  },
  "2612.32424": {
   "abstract": "We present VibeArena, which builds executable 3D worlds in code and improves construction knowledge and agent harness policies using construction and execution experience. The challenge is to reuse successful builds and repairs while preserving relations between object mechanisms and spatial context. Therefore, VibeArena links scene layout, object geometry, articulation, physical properties, and tasks in a shared world program that coordinates multiple agents. Hierarchical intermediate representations carry interaction constraints into code-based object generation, while execution feedback directs targeted revisions to structures that determine task feasibility. Validated builds provide templates, accepted repairs provide conditional rules, and their histories refine inspection and repair scheduling. Self-evolution consolidates construction experience into reusable templates, conditional rules, and scheduling policies, with rules and policies validated across scenes and refined or retired as evidence accumulates. Experiments demonstrate leading performance in object and scene generation quality, physical stability, and downstream tasks, with visual examples of diverse scenes and detailed articulated assets. VibeArena uses lessons from building and testing worlds to improve how it constructs later worlds.",
@@ -379358,7 +379364,8 @@
   ],
   "updated": "2026-12-19T22:18:37Z",
   "venue": "",
-  "version": "v1"
+  "version": "v1",
+  "zh_summary": "提出 SlotWorld，一种快速的以物体为中心的世界模型：用少量物体槽表示每帧并与动作条件下的动力学联合学习，可由单帧预测数百步，推演速度比以往世界模型快最多两个数量级；在其中训练 29 秒的气垫球策略优于在先进视频世界模型中训练 15 小时以上的策略。"
  },
  "2612.32631": {
   "abstract": "Multi-engine NPUs expose explicit DMA, software-managed scratchpad, and tensor, vector, and scalar engines. Scheduling directly controls movement overlap and engine utilization, yet its best choice depends on program transformations-tiling, loop order, hoisting, and mapping-that determine operations, dependencies, and buffer lifetimes. On Trainium 2, legal schedules for one transformation span 3.3x in latency, and transformation rankings change with scheduling policy. Existing search typically scores transformations without optimizing their induced schedules, while profiling every transformation-schedule pair requires generation, compilation, and device execution. We present STEP, a framework that couples program transformation and kernel scheduling through a composable performance model. For each transformed kernel, STEP constructs a directed acyclic graph (DAG) of DMA and compute operations, synthesizes a legal multi-engine schedule, and derives full-kernel latency, engine utilization, and scratchpad pressure by composing pre-characterized operation costs under dependency and capacity constraints. The modeled operations retain their transformation provenance, allowing attributed bottlenecks to guide the next transformation update. Across validation workloads, the model preserves candidate rankings while evaluating candidates 859x faster than profiling on geometric mean (485-1,642x). A shared optimization core supports AWS Trainium 2 and Google TPU v5e/v6e through compact performance-and-constraints tables and thin code-generation backends. STEP outperforms vendor compilers by 2.1x, 1.4x, and 1.3x geomean, exceeds NKI-ported academic baselines by 1.2x to 2.5x, and on full-model Qwen-8B serving improves TTFT by up to 2.3x and decode throughput by up to 1.8x.",
@@ -380317,7 +380324,8 @@
   ],
   "updated": "2026-12-20T05:40:45Z",
   "venue": "",
-  "version": "v1"
+  "version": "v1",
+  "zh_summary": "Code2Anything 探讨可执行世界模型与智能体框架如何通过多轮交互与修订共同演化，按修订对象与保留方式比较不同系统，并提出联合修订相对仅更新模型或仅更新框架的收益等开放问题。"
  },
  "2612.32909": {
   "abstract": "Frontier agents can solve manipulation tasks without task-specific training, but their inference latency prevents them from handling moving objects. We introduce \\ours{} (TSAF): a real-to-sim-to-real framework that distills frontier agents into real-time visuomotor policies for dynamic manipulation. Our key insight is that pausing the simulation while the agent reasons lets it demonstrate dynamic tasks regardless of its latency. From a short real-world recording without expert demonstrations, TSAF reconstructs the task in simulation, where the agent demonstrates it while deciding how long the simulation advances between decisions. We augment demonstrations with perturbed object motion and distill them into a latency-aware policy deployed with simulated background patching. With 20 agent demonstrations per task, TSAF achieves 75\\%, 65\\%, and 45\\% real-world success when catching a rolling ball, tossing a cube into a moving basket, and catching a bouncing ball. Thus, frontier agents can teach robots dynamic skills by reasoning at their own pace. Project page: \\href{https://think-slow-act-fast.github.io/}{https://think-slow-act-fast.github.io/}.",
@@ -380760,7 +380768,8 @@
   ],
   "updated": "2026-12-20T07:46:39Z",
   "venue": "",
-  "version": "v1"
+  "version": "v1",
+  "zh_summary": "提出面向冻结 VLA 策略的意图感知选择性纠偏：由教师给出有序交互点计划，仅当策略当前朝向的交互点与计划不一致时才修改动作；在 LIBERO-PRO 上把 MolmoAct2 在位置扰动下的成功率从 22.2% 提升到 51.0%、任务扰动下从 47.2% 提升到 69.8%，未扰动场景仅下降 1.2 个百分点。"
  },
  "2612.33028": {
   "abstract": "Embodied question answering (EQA) suffers from limited onboard reasoning capacity, leading to degraded answer ac?curacy. Collaborative EQA (CoEQA) is a promising so?lution, where a robot uses a local small vision-language model (VLM) for low-cost semantic memory and selec?tively invokes a remote large VLM for high-quality memory refinement. However, deciding which memory chunks to refine is nontrivial due to the coupling between task util?ity and communication resources. To this end, we propose scene-graph augmented memory probing (SGAMP), which estimates chunk-wise refinement values using scene-graph generated exams, and optimizes chunk selection under com?munication constraints. Despite the resulting mixed discrete-continuous nonconvexity, we develop a group relative policy optimization (GRPO) algorithm for tackling the optimiza?tion problem. Experiments demonstrate that SGAMP-guided GRPO improves EQA accuracy over existing benchmarks while maintaining real-time inference.",
@@ -381252,7 +381261,8 @@
   ],
   "updated": "2026-12-20T09:38:21Z",
   "venue": "ICLR",
-  "version": "v1"
+  "version": "v1",
+  "zh_summary": "提出 EvUBody，首个在自然 RGB-事件视觉观测与高精度、空间对齐的上肢-手部耦合 3D 运动参考之间取得平衡的数据集与基准，并提出融合稀疏 RGB 空间锚点与连续事件流的因果重建框架；在稀疏 RGB 设定下，加入事件后仿真与真实子集的整体重建误差均低于仅 RGB 基线。"
  },
  "2612.33100": {
   "abstract": "Robot policies need varied indoor worlds for training and unfamiliar layouts for testing. For a kitchen retrieval task, each new layout must still have doors that open and shelves that hold graspable objects. The cost and time of building each world limit the range of settings a policy can encounter. To control scene-authoring costs, ScenePress supports lightweight language models through either low-cost APIs or self-hosted open-weight deployments. Both use the same harness to turn prompts into simulation-ready indoor scenes. The model chooses the furnishings and describes their appearance, supports and spatial relations in a high-level language. These relations narrow the search for poses so a CPU compiler can quickly lay out the room. When a placement fails a check, the compiler reports the violated rule and can return a tested edit at the responsible source line. In PartKit, a lightweight model turns an asset description into a retrieval query, selects a program and sets dimensions, style and part counts. The program builds the visible parts, joints and interior supports from these shared settings. We generate settings ranging from homes to pharmacies and robotics labs. On seven household prompts, median generation time was 7.5 minutes and mean online cost was $0.16 per scene. We further validate the generated scenes through robot task execution in simulation, demonstrating their utility as interactive environments for embodied agents. The source code is available at https://github.com/VAST-AI-Research/ScenePress.",
@@ -381519,7 +381529,8 @@
   ],
   "updated": "2026-12-20T12:52:32Z",
   "venue": "",
-  "version": "v1"
+  "version": "v1",
+  "zh_summary": "提出 Movens-Live，端到端人形全双工交互模型，从连续音视频流同时生成语音与全身动作，并构建首个人形全双工交互数据集与基准 Movens-Duplex；在该基准上将附和时的动作接管率降低 85.7%、犹豫时的过早回答降低 35.7%、被打断时的加加速度降低 63.5%。"
  },
  "2612.33252": {
   "abstract": "Humanoid policies are often trained with the manufacturer's (CAD) model, which differs from the robot. Classical exciting trajectories fix the duration and optimize a global criterion. We instead bound the accuracy and the coupling of each parameter, and the duration becomes the result. We minimize it by column generation over brief collision-free minimum-time motions. The certificate is checked before the experiment, for a rigid model and a reference noise. On a simulated Unitree H1-2, certified trajectories last 74 s for an arm and 24 s for the legs, at most half as long as literature designs, even with the same prior on the products of inertia of the legs. On the robot, a leg design that misses the coupling bound gives a model about 20% worse, while one that meets the certificate predicts as well as ours from a longer motion. Our identified model, with flexible joints and load-dependent friction, divides the torque error of the CAD model by four on the arm and two on the legs on exciting motions. Over 60 robot runs, imitation policies trained with a model identified this way rather than the CAD one drift less, track the base velocity better and use less mechanical work. Their joint angle errors grow by at most 0.2 degrees. Under the same generic randomization, the effort and base velocity gains remain. For each of the 14 measures, the identified simulator is closer to the robot in at least two thirds of the runs. Model and code: https://gepetto.github.io/robot-motion/certified-sysid/",
@@ -381887,7 +381898,8 @@
   ],
   "updated": "2026-12-20T13:54:50Z",
   "venue": "",
-  "version": "v1"
+  "version": "v1",
+  "zh_summary": "提出 RITE，位于高层任务源与冻结全身跟踪器之间的人形机器人时间关键躲避反射层；仿真中在 5,019 次正面行走遭遇中 75.5% 无接触且不摔倒，在真实 Unitree G1 上避开 30 次来袭威胁中的 22 次（73.3%），且零摔倒。"
  },
  "2612.33271": {
   "abstract": "When people pick up an object, the material they see shapes where the hand goes and how firmly it closes, without conscious thought. Vision-language-action (VLA) models inherit knowledge of materials from their vision-language model (VLM), yet every object is gripped with the same default force. The knowledge stays in words about whole objects, whereas a grasp needs it for each part and as a force. We present MatVLA, which delivers material knowledge to action without retraining the policy. We build a dataset of 2,742 objects with 5,772 automatically labeled parts and train adapters and heads on the VLM inside the VLA to predict the material and fragility of every part and the mass of the object. The predictions give each part a window of safe grip forces. This force map guides the flow-matching sampler toward the part with the widest window and keeps the grip force within it, while a short lift measures the load from joint torques alone and updates the window. On our benchmark of 160 RoboCasa scenes with fragile, slippery, narrow-window, and look-alike objects, MatVLA raises the damage-free success of a frozen $π_{0.5}$ from 18.1% to 61.9%, against 32.5% for the strongest of eight baselines, and ranks first on all four sets.",
@@ -383856,7 +383868,8 @@
   ],
   "updated": "2026-12-21T03:24:04Z",
   "venue": "ECCV",
-  "version": "v1"
+  "version": "v1",
+  "zh_summary": "提出 Twin-DAgger，把每次真实世界人工干预同时视为定位易失败区域的空间探针和标记关键偏离时刻的时间先验，并据此定向生成数字孪生数据；在真实操作任务上仅用 15% 的人工干预即达到常规 DAgger 的性能，相同数据预算下比不考虑失败的数字孪生基线成功率高 20%。"
  },
  "2612.33931": {
   "abstract": "Large language models (LLMs) hold promise for making legal consultation more accessible. In realistic legal consultation, however, user queries are often initially underspecified and incomplete, so legal experts must ask clarification questions over multiple turns to elicit missing legal facts. Since different answers can lead to substantially different legal reasoning and advice, existing benchmarks, which typically evaluate a single fixed scenario per case and report average-case metrics, obscure failures on consequential factual branches. Meanwhile, cloud-based LLMs achieve strong performance but incur high costs and privacy risks, whereas smaller local models are more affordable yet typically lack sufficient legal-reasoning capabilities. To address these gaps, we introduce LawBranch, a branch-aware Chinese civil-law benchmark comprising 1,500 human-verified cases and 5,399 factual branches. Further analysis reveals that both clarification and advice quality degrade consistently in multi-turn dialogue, while worst-branch reliability is at least 40% lower than the corresponding average-branch metric. We therefore propose Clarification-First Edge-Cloud Collaboration (CFCol), where a cloud agent handles clarification planning and legal advice generation, while an on-device agent and a memory manager are responsible for de-identification and dialogue coordination. Across diverse cloud and edge LLM instantiations, CFCol improves both clarification and advice performance, reduces cloud cost by at least 25%, and offers privacy advantages over cloud-only deployment.",
@@ -384423,7 +384436,8 @@
   ],
   "updated": "2026-12-21T04:40:56Z",
   "venue": "",
-  "version": "v1"
+  "version": "v1",
+  "zh_summary": "提出 EmbodiGrade，将具身泛化分解为 10 个受控维度，含 568 个实验室任务与 50 个真实工作任务，设少样本、零样本和上下文学习三条评测轨道；评测 21 个模型发现新物体位置与新动作是最具挑战的维度。"
  },
  "2612.34022": {
   "abstract": "Video generative models hold great promise as visual world models for embodied agents. However, their predictions rely largely on appearance priors from pre-training (e.g., how brittle an object looks in a static image), rather than on the agent's visual experience with the objects at hand and the physical properties it reveals. We introduce in-context adaptation to object physics, a new task in which a video model must base its predictions on observed physical behavior. Given one or more reference videos showing how objects respond to physical interactions, the model generates videos of the same objects in new scenarios consistent with the demonstrated physical properties. This prior experience may come from the same scene (e.g., collected by a robot), or may need to be generalized across environments, actions, and embodiments. To tackle this task, we propose Experience Prompting, which prompts a pre-trained video generative model with these reference videos through ControlNet branches that extract behavioral evidence from them. We construct a diverse simulation dataset spanning varying degrees of restitution, plastic deformation, and fracture, with reference-query pairs involving different interactions. Trained only on this synthetic data, our model generalizes to real-world scenarios and human-object interactions, transfers physical properties across interactions, and composes evidence from multiple references. After task-specific fine-tuning, it predicts the consequences of actions in physics-aware tasks on simulated and real robots.",
@@ -384963,7 +384977,8 @@
   ],
   "updated": "2026-12-21T06:11:18Z",
   "venue": "",
-  "version": "v1"
+  "version": "v1",
+  "zh_summary": "提出 WeaveMem，一种可扩展的流式视觉记忆：把演示与执行历史组织为块，将视觉锚点与表示后续变化的紧凑 token 配对；在 RoboMME 和 MIKASA-Robo-VLA-30 上分别取得 61.17% 和 30.67% 成功率，并可迁移到真实双臂机器人，联合扩展数据与训练后 RoboMME 成功率升至 85.00%。"
  },
  "2612.34118": {
   "abstract": "Vision-language-action (VLA) models provide a promising foundation for generalist robotic manipulation, yet their adaptation through online reinforcement learning remains costly in robot interactions and human resets. Existing approaches typically optimize policies at the episode level, although failures of pretrained policies often arise within short, temporally localized segments of otherwise successful behaviors. We hypothesize that exploiting this temporal locality can improve the sample efficiency of online adaptation, while repeatedly practicing these segments can reduce reliance on human resets. To test this hypothesis, we present HATSUNE, a temporally localized residual policy learning framework that concentrates learning on grasp segments identified through the VLA's own action predictions. The key idea is to leverage temporal localization to enable dense geometric feedback and autonomous retries through reverse replay, while preserving pretrained behaviors outside the targeted segments. This enables informative experience collection without repeatedly executing entire tasks or requiring task-specific reset procedures. Experiments on six LIBERO-Plus tasks show that HATSUNE raises success within four human resets and outperforms DSRL and EXPO-FT by 14-63 points on five tasks. Ablation studies confirm that temporal localization is most effective when coupled with dense geometric feedback, while segment repetition consistently improves sample efficiency per human reset. These results demonstrate that exploiting temporal locality enables both informative feedback and autonomous practice, substantially reducing the human effort required for online VLA adaptation.",
@@ -386026,7 +386041,8 @@
   ],
   "updated": "2026-12-21T08:24:38Z",
   "venue": "",
-  "version": "v1"
+  "version": "v1",
+  "zh_summary": "提出 PLATO，一种统一的世界状态表示，用于 VLA 的感知与预测：以多视角观测学习并加入几何、语义和正逆动力学监督，128 个离散状态 token 作为自回归未来状态目标；未来状态监督使真实世界平均成功率在标准与随机条件下分别提升 11.7 和 25.4%。"
  },
  "2612.34336": {
   "abstract": "Recent advances in Vision-Language-Action (VLA) models have enabled robotic agents to integrate multimodal understanding with precise action execution. However, existing 3D VLA models rarely preserve metric geometry throughout policy inference. Point clouds serve mainly to render multi-view images, after which reasoning proceeds over RGB tokens, leaving a geometry bottleneck between 3D perception and action prediction. We propose StateVLA, a geometry-grounded VLA model that bridges this gap with a persistent 3D state interface. From calibrated multi-view RGB-D observations, StateVLA lifts vision-language features onto a fused point cloud and enriches them with hierarchical geometric structure. Semantics therefore remain attached to their metric supports. Since task identity and scene geometry transform differently under camera and object motion, this state is factorized into camera-invariant task tokens and an SE(3)-equivariant geometric field, enabling robust task identification and transformation-consistent action grounding. A coarse-to-fine point-action decoder then grounds the target in the global metric workspace and refines the end-effector pose from waypoint-centered geometry. As a result, where to act and how to act follow from a single geometric representation rather than from image-plane projection. StateVLA establishes new state-of-the-art success rates across three benchmarks and real-robot deployment, improving robustness to viewpoint changes and generalization to unseen tasks. Code is available at https://github.com/peacelwh/StateVLA.",
@@ -386841,7 +386857,8 @@
   ],
   "updated": "2026-12-21T11:01:05Z",
   "venue": "",
-  "version": "v1"
+  "version": "v1",
+  "zh_summary": "通过为每个视觉运动策略构造相机图像全部置零的“盲”对照，发现 LIBERO 上盲策略在未扰动时也能完成 62.5–82.1% 的回合，而在光照和背景变化下有视觉的策略反而比盲对照少完成 30.1–67.6 个百分点，因此建议在 LIBERO 类鲁棒性评测中同时报告盲基线。"
  },
  "2612.34538": {
   "abstract": "A designer editing a virtual model may know the required change in length without knowing how far to move a hand to produce it. V2B separates these decisions. One hand selects a Cartesian axis and the other requests a signed increment. We reconstruct two gesture vocabularies from a 2016 virtual reality prototype and ask how many target changes each can express within a fixed number of commands. We compare 385 sets of one to four magnitudes under three rules for intermediate values. For 20 target changes from 5 to 100 ticks in steps of 5, the original magnitudes of 10, 25 and 50 reach 17 targets in at most three commands when intermediate values are unrestricted, and 15 when they must stay between the start and the target. Under the latter rule, 5, 20 and 50 reach 19 targets. This is the unique best triple among all 19,600 choices of distinct integer magnitudes from 1 to 50. Allowing a five-tick excursion on either side lets a different triple, 5, 30 and 50, reach all 20 targets. These results show how the permissible path of an edit affects the choice of gesture increments. They quantify numerical reachability under correct command recognition. Human performance and tracking accuracy remain open empirical questions.",
