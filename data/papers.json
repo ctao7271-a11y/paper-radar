@@ -23185,7 +23185,7 @@
    ],
    "n": 6,
    "oa": 6,
-   "pd": 0.15,
+   "pd": 0.14,
    "ss": 4
   },
   "comment": "",
@@ -24587,7 +24587,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.03,
+   "pd": 0.02,
    "ss": 1
   },
   "comment": "Under review",
@@ -24755,7 +24755,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.03,
+   "pd": 0.02,
    "ss": 0
   },
   "comment": "Tech Report",
@@ -24900,7 +24900,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.03,
+   "pd": 0.02,
    "ss": 1
   },
   "comment": "Submitted to the 2027 International Symposium on Medical Robotics (ISMR). † Equal contribution. ‡ Equal supervision",
@@ -25136,7 +25136,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.03,
+   "pd": 0.02,
    "ss": 1
   },
   "comment": "11 pages, 5 figures, and 7 tables",
@@ -25770,7 +25770,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.03,
+   "pd": 0.02,
    "ss": 1
   },
   "comment": "Project page: https://www.yimingdou.com/DreamFAR/",
@@ -26402,7 +26402,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.03,
+   "pd": 0.02,
    "ss": 0
   },
   "comment": "7 pages, 2 figures",
@@ -26523,7 +26523,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.03,
+   "pd": 0.02,
    "ss": 0
   },
   "comment": "9 pages, 7 figures, 2 tables. Supplementary video in the ancillary files. Dataset: https://doi.org/10.5281/zenodo.24274994",
@@ -26930,7 +26930,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.03,
+   "pd": 0.02,
    "ss": 1
   },
   "comment": "",
@@ -28128,7 +28128,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.03,
+   "pd": 0.02,
    "ss": 1
   },
   "comment": "",
@@ -28519,7 +28519,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.03,
+   "pd": 0.02,
    "ss": 1
   },
   "comment": "Technical report. Project page: https://teleop.agibot.com/",
@@ -28633,7 +28633,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.03,
+   "pd": 0.02,
    "ss": 1
   },
   "comment": "16 pages, 3 figures, 4 tables, and supplemental material included",
@@ -29169,7 +29169,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.03,
+   "pd": 0.02,
    "ss": 0
   },
   "comment": "14 pages, 11 figures",
@@ -29659,7 +29659,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.03,
+   "pd": 0.02,
    "ss": 1
   },
   "comment": "",
@@ -29937,7 +29937,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.03,
+   "pd": 0.02,
    "ss": 1
   },
   "comment": "",
@@ -30209,7 +30209,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.03,
+   "pd": 0.02,
    "ss": 1
   },
   "comment": "13 pages, 5 tables, 5 figures",
@@ -30701,7 +30701,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.03,
+   "pd": 0.02,
    "ss": 0
   },
   "comment": "",
@@ -31238,7 +31238,7 @@
    ],
    "n": 1,
    "oa": 0,
-   "pd": 0.03,
+   "pd": 0.02,
    "ss": 1
   },
   "comment": "15 pages",
@@ -31492,7 +31492,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.03,
+   "pd": 0.02,
    "ss": 1
   },
   "comment": "",
@@ -33018,7 +33018,7 @@
    ],
    "n": 3,
    "oa": 3,
-   "pd": 0.08,
+   "pd": 0.07,
    "ss": 2
   },
   "comment": "39 pages, 13 figures, 20 tables. Code and data: https://github.com/joyjeet-singh/rwm and https://github.com/joyjeet-singh/rwm-robot-level. Extends arXiv:2611.02699 with robot-level experiments",
@@ -33529,7 +33529,7 @@
    ],
    "n": 5,
    "oa": 5,
-   "pd": 0.13,
+   "pd": 0.12,
    "ss": 5
   },
   "comment": "10 pages, 10 figures, 9 tables",
@@ -34269,7 +34269,7 @@
    ],
    "n": 3,
    "oa": 3,
-   "pd": 0.08,
+   "pd": 0.07,
    "ss": 0
   },
   "comment": "For our supplementary video, see https://www.youtube.com/watch?v=h1kTaiRAQEI",
@@ -37624,7 +37624,7 @@
    ],
    "n": 3,
    "oa": 3,
-   "pd": 0.08,
+   "pd": 0.07,
    "ss": 3
   },
   "comment": "",
@@ -38940,7 +38940,7 @@
    ],
    "n": 3,
    "oa": 3,
-   "pd": 0.08,
+   "pd": 0.07,
    "ss": 0
   },
   "comment": "",
@@ -42467,7 +42467,7 @@
    ],
    "n": 19,
    "oa": 19,
-   "pd": 0.5,
+   "pd": 0.49,
    "ss": 11
   },
   "comment": "",
@@ -43750,7 +43750,7 @@
    ],
    "n": 9,
    "oa": 9,
-   "pd": 0.24,
+   "pd": 0.23,
    "ss": 9
   },
   "comment": "",
@@ -51705,7 +51705,7 @@
    ],
    "n": 6,
    "oa": 6,
-   "pd": 0.16,
+   "pd": 0.15,
    "ss": 5
   },
   "comment": "11 pages, 4 figures. Code-as-policy robot-use agent post-training",
@@ -52803,7 +52803,7 @@
    ],
    "n": 7,
    "oa": 7,
-   "pd": 0.19,
+   "pd": 0.18,
    "ss": 6
   },
   "comment": "",
@@ -54042,7 +54042,7 @@
    ],
    "n": 5,
    "oa": 5,
-   "pd": 0.14,
+   "pd": 0.13,
    "ss": 3
   },
   "comment": "",
@@ -57081,7 +57081,7 @@
    ],
    "n": 5,
    "oa": 5,
-   "pd": 0.14,
+   "pd": 0.13,
    "ss": 4
   },
   "comment": "8 pages, 9 figures, 2 tables. Project page: https://robodyna.github.io/robodyna/",
@@ -63302,7 +63302,7 @@
    ],
    "n": 5,
    "oa": 5,
-   "pd": 0.14,
+   "pd": 0.13,
    "ss": 2
   },
   "comment": "",
@@ -65379,7 +65379,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.06,
+   "pd": 0.05,
    "ss": 1
   },
   "comment": "Accepted at DATE 2027. 7 pages, 6 figures",
@@ -66864,7 +66864,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.06,
+   "pd": 0.05,
    "ss": 1
   },
   "comment": "",
@@ -67632,7 +67632,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.06,
+   "pd": 0.05,
    "ss": 2
   },
   "comment": "Manuscript prepared for the DAC 2027 Research Track (IEEE conference format)",
@@ -69485,7 +69485,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.06,
+   "pd": 0.05,
    "ss": 0
   },
   "comment": "",
@@ -69738,7 +69738,7 @@
    ],
    "n": 2,
    "oa": 1,
-   "pd": 0.06,
+   "pd": 0.05,
    "ss": 2
   },
   "comment": "",
@@ -73106,7 +73106,7 @@
    ],
    "n": 7,
    "oa": 7,
-   "pd": 0.2,
+   "pd": 0.19,
    "ss": 5
   },
   "comment": "",
@@ -74452,7 +74452,7 @@
    ],
    "n": 3,
    "oa": 3,
-   "pd": 0.09,
+   "pd": 0.08,
    "ss": 3
   },
   "comment": "Project page: https://embodiedcity.github.io/MAWAM/",
@@ -80176,7 +80176,7 @@
    ],
    "n": 5,
    "oa": 5,
-   "pd": 0.15,
+   "pd": 0.14,
    "ss": 3
   },
   "comment": "",
@@ -81858,7 +81858,7 @@
    ],
    "n": 7,
    "oa": 7,
-   "pd": 0.21,
+   "pd": 0.2,
    "ss": 5
   },
   "comment": "",
@@ -82416,7 +82416,7 @@
    ],
    "n": 4,
    "oa": 4,
-   "pd": 0.12,
+   "pd": 0.11,
    "ss": 4
   },
   "comment": "Project Page: https://puzhenyuan.github.io/EgoStudy-website",
@@ -86440,7 +86440,7 @@
    ],
    "n": 12,
    "oa": 12,
-   "pd": 0.36,
+   "pd": 0.35,
    "ss": 11
   },
   "comment": "Project Page: https://lab.einsia.ai/robo-universe/",
@@ -87256,7 +87256,7 @@
    ],
    "n": 15,
    "oa": 15,
-   "pd": 0.45,
+   "pd": 0.44,
    "ss": 12
   },
   "comment": "",
@@ -90204,7 +90204,7 @@
    ],
    "n": 10,
    "oa": 10,
-   "pd": 0.3,
+   "pd": 0.29,
    "ss": 4
   },
   "comment": "",
@@ -92480,7 +92480,7 @@
    ],
    "n": 11,
    "oa": 11,
-   "pd": 0.33,
+   "pd": 0.32,
    "ss": 10
   },
   "comment": "",
@@ -100577,7 +100577,7 @@
    ],
    "n": 7,
    "oa": 7,
-   "pd": 0.22,
+   "pd": 0.21,
    "ss": 7
   },
   "comment": "",
@@ -102204,7 +102204,7 @@
    ],
    "n": 11,
    "oa": 11,
-   "pd": 0.34,
+   "pd": 0.33,
    "ss": 8
   },
   "comment": "23 pages, 9 figures, 7 tables. Project page: https://vme0522.github.io/PyRUA-Dex/",
@@ -105693,7 +105693,7 @@
    ],
    "n": 5,
    "oa": 5,
-   "pd": 0.16,
+   "pd": 0.15,
    "ss": 5
   },
   "comment": "34 pages (8-page main paper, references, and 24-page supplementary material), 9 figures, 20 tables. Zirui Li and Yujie Yan contributed equally. Project page: https://lzrbit.github.io/FailPoint_X/ ; Code: https://github.com/yujieyan81/failpoint-x",
@@ -114778,7 +114778,7 @@
    ],
    "n": 3,
    "oa": 3,
-   "pd": 0.1,
+   "pd": 0.09,
    "ss": 2
   },
   "comment": "Project page: https://kaiknower.github.io/RoboEvo2/",
@@ -115693,7 +115693,7 @@
    ],
    "n": 25,
    "oa": 25,
-   "pd": 0.81,
+   "pd": 0.78,
    "ss": 25
   },
   "comment": "",
@@ -116716,7 +116716,7 @@
    ],
    "n": 4,
    "oa": 4,
-   "pd": 0.11,
+   "pd": 0.1,
    "ss": 2
   },
   "comment": "34 pages",
@@ -118441,7 +118441,7 @@
    ],
    "n": 3,
    "oa": 3,
-   "pd": 0.1,
+   "pd": 0.09,
    "ss": 1
   },
   "comment": "",
@@ -118980,7 +118980,7 @@
    ],
    "n": 14,
    "oa": 14,
-   "pd": 0.45,
+   "pd": 0.44,
    "ss": 11
   },
   "comment": "2024 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
@@ -122963,7 +122963,7 @@
    ],
    "n": 3,
    "oa": 2,
-   "pd": 0.1,
+   "pd": 0.09,
    "ss": 3
   },
   "comment": "",
@@ -123213,7 +123213,7 @@
    ],
    "n": 3,
    "oa": 2,
-   "pd": 0.1,
+   "pd": 0.09,
    "ss": 3
   },
   "comment": "",
@@ -125387,7 +125387,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.07,
+   "pd": 0.06,
    "ss": 0
   },
   "comment": "Preprint. 28 pages, 7 figures",
@@ -125935,7 +125935,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.07,
+   "pd": 0.06,
    "ss": 1
   },
   "comment": "",
@@ -127849,7 +127849,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.07,
+   "pd": 0.06,
    "ss": 1
   },
   "comment": "",
@@ -129615,7 +129615,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.07,
+   "pd": 0.06,
    "ss": 2
   },
   "comment": "Under Review For ICLR 2027",
@@ -129948,7 +129948,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.07,
+   "pd": 0.06,
    "ss": 1
   },
   "comment": "20 pages. Project page: https://gated-rsi.pages.dev",
@@ -132560,7 +132560,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.07,
+   "pd": 0.06,
    "ss": 2
   },
   "comment": "11 pages, 4 figures. Accepted at the Eighth International Conference on Distributed Artificial Intelligence (DAI '26), Hong Kong, China",
@@ -137387,7 +137387,7 @@
    ],
    "n": 7,
    "oa": 7,
-   "pd": 0.24,
+   "pd": 0.23,
    "ss": 2
   },
   "comment": "Project page: https://mundo-world-model.github.io/",
@@ -142070,7 +142070,7 @@
    ],
    "n": 16,
    "oa": 6,
-   "pd": 0.55,
+   "pd": 0.53,
    "ss": 16
   },
   "comment": "",
@@ -143872,7 +143872,7 @@
    ],
    "n": 4,
    "oa": 4,
-   "pd": 0.14,
+   "pd": 0.13,
    "ss": 2
   },
   "comment": "Project page: https://sadmanpinon.github.io/lememoire/",
@@ -145437,7 +145437,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.04,
+   "pd": 0.03,
    "ss": 0
   },
   "comment": "",
@@ -145689,7 +145689,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.04,
+   "pd": 0.03,
    "ss": 1
   },
   "comment": "51 pages, 12 figures",
@@ -145954,7 +145954,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.04,
+   "pd": 0.03,
    "ss": 1
   },
   "comment": "",
@@ -146261,7 +146261,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.04,
+   "pd": 0.03,
    "ss": 1
   },
   "comment": "",
@@ -146379,7 +146379,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.04,
+   "pd": 0.03,
    "ss": 1
   },
   "comment": "Website: https://kuanchengwang.github.io/RoboRAM/",
@@ -146691,7 +146691,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.04,
+   "pd": 0.03,
    "ss": 1
   },
   "comment": "",
@@ -147363,7 +147363,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.04,
+   "pd": 0.03,
    "ss": 1
   },
   "comment": "25 pages, 10 figures",
@@ -147885,7 +147885,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.04,
+   "pd": 0.03,
    "ss": 1
   },
   "comment": "",
@@ -148020,7 +148020,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.04,
+   "pd": 0.03,
    "ss": 1
   },
   "comment": "9 pages, 4 figures. Project website: https://dexmimicanything.github.io/",
@@ -148301,7 +148301,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.04,
+   "pd": 0.03,
    "ss": 1
   },
   "comment": "18 pages, 15 figures",
@@ -148543,7 +148543,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.04,
+   "pd": 0.03,
    "ss": 1
   },
   "comment": "21 pages, including supplementary material",
@@ -148670,7 +148670,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.04,
+   "pd": 0.03,
    "ss": 1
   },
   "comment": "19 pages, including supplementary material",
@@ -149086,7 +149086,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.04,
+   "pd": 0.03,
    "ss": 1
   },
   "comment": "",
@@ -149576,7 +149576,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.04,
+   "pd": 0.03,
    "ss": 1
   },
   "comment": "Code: https://github.com/Celveen/SE-JEPA",
@@ -149824,7 +149824,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.04,
+   "pd": 0.03,
    "ss": 1
   },
   "comment": "Project Page: https://orangerangeangenge.github.io/Demo2Skill/",
@@ -150569,7 +150569,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.04,
+   "pd": 0.03,
    "ss": 1
   },
   "comment": "28 pages, 16 figures, 30 tables",
@@ -151337,7 +151337,7 @@
    ],
    "n": 1,
    "oa": 0,
-   "pd": 0.04,
+   "pd": 0.03,
    "ss": 1
   },
   "comment": "18 pages, 10 figures; supplementary material (39 pages) appended",
@@ -151793,7 +151793,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.04,
+   "pd": 0.03,
    "ss": 0
   },
   "comment": "",
@@ -152356,7 +152356,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.04,
+   "pd": 0.03,
    "ss": 1
   },
   "comment": "",
@@ -153188,7 +153188,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.04,
+   "pd": 0.03,
    "ss": 1
   },
   "comment": "7 pages, 7 figures, 4 tables. Project page: https://reach-to-push.github.io",
@@ -153688,7 +153688,7 @@
    ],
    "n": 6,
    "oa": 6,
-   "pd": 0.22,
+   "pd": 0.21,
    "ss": 5
   },
   "comment": "",
@@ -156511,7 +156511,7 @@
    ],
    "n": 9,
    "oa": 7,
-   "pd": 0.33,
+   "pd": 0.32,
    "ss": 9
   },
   "comment": "",
@@ -162031,7 +162031,7 @@
    ],
    "n": 8,
    "oa": 5,
-   "pd": 0.3,
+   "pd": 0.29,
    "ss": 8
   },
   "comment": "",
@@ -163207,7 +163207,7 @@
    ],
    "n": 5,
    "oa": 5,
-   "pd": 0.19,
+   "pd": 0.18,
    "ss": 4
   },
   "comment": "project page: https://sanbens.github.io/dexify/",
@@ -165371,7 +165371,7 @@
    ],
    "n": 6,
    "oa": 6,
-   "pd": 0.22,
+   "pd": 0.21,
    "ss": 5
   },
   "comment": "Technical report. Project page: https://symbiosis-robotics.github.io/HUMANO/",
@@ -166966,7 +166966,7 @@
    ],
    "n": 3,
    "oa": 2,
-   "pd": 0.12,
+   "pd": 0.11,
    "ss": 3
   },
   "comment": "Project Website: simscale-agentic.github.io",
@@ -169354,7 +169354,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.08,
+   "pd": 0.07,
    "ss": 0
   },
   "comment": "",
@@ -170053,7 +170053,7 @@
    ],
    "n": 3,
    "oa": 3,
-   "pd": 0.12,
+   "pd": 0.11,
    "ss": 2
   },
   "comment": "21 pages, 5 figures",
@@ -170327,7 +170327,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.08,
+   "pd": 0.07,
    "ss": 1
   },
   "comment": "Project page: https://chenhongjin811.github.io/NavCWM/",
@@ -172262,7 +172262,7 @@
    ],
    "n": 8,
    "oa": 4,
-   "pd": 0.3,
+   "pd": 0.29,
    "ss": 8
   },
   "comment": "21 pages, 8 figures, 10 tables, accepted in IEEE Transactions on Cognitive and Developmental Systems",
@@ -173216,7 +173216,7 @@
    ],
    "n": 3,
    "oa": 3,
-   "pd": 0.12,
+   "pd": 0.11,
    "ss": 3
   },
   "comment": "",
@@ -174384,7 +174384,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.08,
+   "pd": 0.07,
    "ss": 2
   },
   "comment": "",
@@ -177147,7 +177147,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.08,
+   "pd": 0.07,
    "ss": 1
   },
   "comment": "Kairos3.2 Technical Report",
@@ -178604,7 +178604,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.08,
+   "pd": 0.07,
    "ss": 2
   },
   "comment": "28 pages, 12 figures, 8 tables (including supplementary material)",
@@ -178754,7 +178754,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.08,
+   "pd": 0.07,
    "ss": 2
   },
   "comment": "Project page at https://ldt29.github.io/DexIC/",
@@ -179699,7 +179699,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.08,
+   "pd": 0.07,
    "ss": 2
   },
   "comment": "",
@@ -180033,7 +180033,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.08,
+   "pd": 0.07,
    "ss": 1
   },
   "comment": "Accepted at NeurIPS 2026 Main Track (poster). 53 pages, 8 figures",
@@ -183883,7 +183883,7 @@
    ],
    "n": 3,
    "oa": 3,
-   "pd": 0.12,
+   "pd": 0.11,
    "ss": 2
   },
   "comment": "",
@@ -184302,7 +184302,7 @@
    ],
    "n": 7,
    "oa": 7,
-   "pd": 0.27,
+   "pd": 0.26,
    "ss": 6
   },
   "comment": "26 pages",
@@ -191275,7 +191275,7 @@
    ],
    "n": 11,
    "oa": 11,
-   "pd": 0.44,
+   "pd": 0.42,
    "ss": 7
   },
   "comment": "Technical Report",
@@ -193597,7 +193597,7 @@
    ],
    "n": 6,
    "oa": 3,
-   "pd": 0.24,
+   "pd": 0.23,
    "ss": 6
   },
   "comment": "",
@@ -208204,7 +208204,7 @@
    ],
    "n": 4,
    "oa": 2,
-   "pd": 0.16,
+   "pd": 0.15,
    "ss": 4
   },
   "comment": "23 pages, 9 figures, 14 tables. Project page: https://InSync-robotics.github.io",
@@ -212762,7 +212762,7 @@
    ],
    "n": 4,
    "oa": 4,
-   "pd": 0.17,
+   "pd": 0.16,
    "ss": 4
   },
   "comment": "10 pages. Code: https://github.com/Harbara-Ai/ManipISA",
@@ -220460,7 +220460,7 @@
    ],
    "n": 34,
    "oa": 33,
-   "pd": 1.48,
+   "pd": 1.42,
    "ss": 34
   },
   "comment": "",
@@ -221177,7 +221177,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.09,
+   "pd": 0.08,
    "ss": 1
   },
   "comment": "Project Page: https://sage-physicalai.github.io/sagevla-a2",
@@ -222479,7 +222479,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.09,
+   "pd": 0.08,
    "ss": 2
   },
   "comment": "",
@@ -222731,7 +222731,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.09,
+   "pd": 0.08,
    "ss": 2
   },
   "comment": "",
@@ -224826,7 +224826,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.09,
+   "pd": 0.08,
    "ss": 1
   },
   "comment": "",
@@ -226044,7 +226044,7 @@
    ],
    "n": 11,
    "oa": 11,
-   "pd": 0.48,
+   "pd": 0.46,
    "ss": 6
   },
   "comment": "3 pages, 1 figure, 1 table. Author version of the AAMAS 2026 Demonstration Track paper. Citation BibTeX included in source package",
@@ -227683,7 +227683,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.09,
+   "pd": 0.08,
    "ss": 2
   },
   "comment": "",
@@ -228906,7 +228906,7 @@
    ],
    "n": 5,
    "oa": 4,
-   "pd": 0.22,
+   "pd": 0.21,
    "ss": 5
   },
   "comment": "Roboscience Technical Report",
@@ -230759,7 +230759,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.09,
+   "pd": 0.08,
    "ss": 1
   },
   "comment": "8 pages, 5 figures",
@@ -231219,7 +231219,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.09,
+   "pd": 0.08,
    "ss": 2
   },
   "comment": "24 pages, 6 figures",
@@ -231864,7 +231864,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.05,
+   "pd": 0.04,
    "ss": 1
   },
   "comment": "16 pages, 9 figures",
@@ -231977,7 +231977,7 @@
    ],
    "n": 3,
    "oa": 3,
-   "pd": 0.14,
+   "pd": 0.13,
    "ss": 2
   },
   "comment": "",
@@ -232724,7 +232724,7 @@
    ],
    "n": 8,
    "oa": 8,
-   "pd": 0.36,
+   "pd": 0.35,
    "ss": 8
   },
   "comment": "",
@@ -233013,7 +233013,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.05,
+   "pd": 0.04,
    "ss": 1
   },
   "comment": "Project page: https://haodong2000.github.io/FAR/",
@@ -234034,7 +234034,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.02,
+   "pd": 0.01,
    "ss": 1
   },
   "comment": "55 pages. Project page: https://ragen-ai.github.io/lagen/",
@@ -236090,7 +236090,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.05,
+   "pd": 0.04,
    "ss": 0
   },
   "comment": "",
@@ -236555,7 +236555,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.05,
+   "pd": 0.04,
    "ss": 0
   },
   "comment": "11 pages, 10 figures",
@@ -237811,7 +237811,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.05,
+   "pd": 0.04,
    "ss": 1
   },
   "comment": "23 pages, 17 figures",
@@ -238325,7 +238325,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.05,
+   "pd": 0.04,
    "ss": 1
   },
   "comment": "",
@@ -239188,7 +239188,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.05,
+   "pd": 0.04,
    "ss": 1
   },
   "comment": "6 pages, 2 figures, 2 tables",
@@ -240523,7 +240523,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.05,
+   "pd": 0.04,
    "ss": 1
   },
   "comment": "Project page: https://rip4kobe.github.io/SteeringRSI/",
@@ -240661,7 +240661,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.05,
+   "pd": 0.04,
    "ss": 1
   },
   "comment": "6 pages, 3 figures",
@@ -240818,7 +240818,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.05,
+   "pd": 0.04,
    "ss": 1
   },
   "comment": "28 pages, includes supplementary material",
@@ -241592,7 +241592,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.05,
+   "pd": 0.04,
    "ss": 1
   },
   "comment": "",
@@ -242099,7 +242099,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.05,
+   "pd": 0.04,
    "ss": 1
   },
   "comment": "",
@@ -242371,7 +242371,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.05,
+   "pd": 0.04,
    "ss": 1
   },
   "comment": "26 pages, including supplementary material",
@@ -242643,7 +242643,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.05,
+   "pd": 0.04,
    "ss": 1
   },
   "comment": "",
@@ -242898,7 +242898,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.05,
+   "pd": 0.04,
    "ss": 1
   },
   "comment": "",
@@ -244062,7 +244062,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.1,
+   "pd": 0.09,
    "ss": 2
   },
   "comment": "13 pages, 4 figures, 6 tables, submitted at RSS 2027",
@@ -248116,7 +248116,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.1,
+   "pd": 0.09,
    "ss": 2
   },
   "comment": "",
@@ -253837,7 +253837,7 @@
    ],
    "n": 4,
    "oa": 4,
-   "pd": 0.2,
+   "pd": 0.19,
    "ss": 3
   },
   "comment": "",
@@ -257290,7 +257290,7 @@
    ],
    "n": 3,
    "oa": 3,
-   "pd": 0.15,
+   "pd": 0.14,
    "ss": 3
   },
   "comment": "",
@@ -257584,7 +257584,7 @@
    ],
    "n": 5,
    "oa": 3,
-   "pd": 0.25,
+   "pd": 0.24,
    "ss": 5
   },
   "comment": "",
@@ -258730,7 +258730,7 @@
    ],
    "n": 3,
    "oa": 3,
-   "pd": 0.14,
+   "pd": 0.13,
    "ss": 3
   },
   "comment": "Technical Report. Project Page: https://mengmouxu.github.io/Jam/",
@@ -259527,7 +259527,7 @@
    ],
    "n": 4,
    "oa": 4,
-   "pd": 0.2,
+   "pd": 0.19,
    "ss": 3
   },
   "comment": "",
@@ -261600,7 +261600,7 @@
    ],
    "n": 3,
    "oa": 3,
-   "pd": 0.16,
+   "pd": 0.15,
    "ss": 2
   },
   "comment": "Project page: https://humanoidworld.github.io/",
@@ -262099,7 +262099,7 @@
    ],
    "n": 5,
    "oa": 5,
-   "pd": 0.26,
+   "pd": 0.25,
    "ss": 2
   },
   "comment": "",
@@ -262214,7 +262214,7 @@
    ],
    "n": 2,
    "oa": 1,
-   "pd": 0.11,
+   "pd": 0.1,
    "ss": 2
   },
   "comment": "19 pages, 6 figures, 21 tables. Jinmyeong An and Solee Im contributed equally to this work",
@@ -262765,7 +262765,7 @@
    ],
    "n": 3,
    "oa": 3,
-   "pd": 0.16,
+   "pd": 0.15,
    "ss": 3
   },
   "comment": "Project page: https://contactforge.github.io",
@@ -264481,7 +264481,7 @@
    ],
    "n": 5,
    "oa": 5,
-   "pd": 0.26,
+   "pd": 0.25,
    "ss": 4
   },
   "comment": "",
@@ -264886,7 +264886,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.11,
+   "pd": 0.1,
    "ss": 2
   },
   "comment": "First two authors contributed equally. 9 pages, 7 figures, 2 tables. Project webpage: https://robo-commons.github.io",
@@ -267415,7 +267415,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.11,
+   "pd": 0.1,
    "ss": 2
   },
   "comment": "6 pages, 4 figures, 2 tables",
@@ -267799,7 +267799,7 @@
    ],
    "n": 4,
    "oa": 3,
-   "pd": 0.21,
+   "pd": 0.2,
    "ss": 4
   },
   "comment": "",
@@ -269385,7 +269385,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.11,
+   "pd": 0.1,
    "ss": 2
   },
   "comment": "",
@@ -271460,7 +271460,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.11,
+   "pd": 0.1,
    "ss": 2
   },
   "comment": "",
@@ -273330,7 +273330,7 @@
    ],
    "n": 4,
    "oa": 4,
-   "pd": 0.21,
+   "pd": 0.2,
    "ss": 2
   },
   "comment": "21 pages. Project page: https://robota-ai.github.io/robota-rsi/",
@@ -275382,7 +275382,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.06,
+   "pd": 0.05,
    "ss": 1
   },
   "comment": "",
@@ -275548,7 +275548,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.06,
+   "pd": 0.05,
    "ss": 1
   },
   "comment": "",
@@ -275921,7 +275921,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.06,
+   "pd": 0.05,
    "ss": 1
   },
   "comment": "NeurIPS 2026 workshop \"PTA: From Pretrained Representations to Acting Agents.\"",
@@ -276080,7 +276080,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.06,
+   "pd": 0.05,
    "ss": 1
   },
   "comment": "25 pages, 17 figures. Project page: https://bl9cksheep.github.io/touch-in-the-loop/",
@@ -276192,7 +276192,7 @@
    ],
    "n": 5,
    "oa": 5,
-   "pd": 0.28,
+   "pd": 0.26,
    "ss": 4
   },
   "comment": "",
@@ -276327,7 +276327,7 @@
    ],
    "n": 1,
    "oa": 0,
-   "pd": 0.06,
+   "pd": 0.05,
    "ss": 1
   },
   "comment": "Submitted to CVPR 2027, 18 pages, 12 figures, 8 tables",
@@ -276447,7 +276447,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.06,
+   "pd": 0.05,
    "ss": 1
   },
   "comment": "",
@@ -277224,7 +277224,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.09,
+   "pd": 0.08,
    "ss": 2
   },
   "comment": "",
@@ -277921,7 +277921,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.06,
+   "pd": 0.05,
    "ss": 1
   },
   "comment": "",
@@ -278544,7 +278544,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.06,
+   "pd": 0.05,
    "ss": 1
   },
   "comment": "",
@@ -280594,7 +280594,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.06,
+   "pd": 0.05,
    "ss": 1
   },
   "comment": "Project page: https://freeground.github.io",
@@ -281506,7 +281506,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.06,
+   "pd": 0.05,
    "ss": 1
   },
   "comment": "",
@@ -281764,7 +281764,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.06,
+   "pd": 0.05,
    "ss": 1
   },
   "comment": "Project page: https://twkang43.github.io/projects/bridge",
@@ -282202,7 +282202,7 @@
    ],
    "n": 6,
    "oa": 6,
-   "pd": 0.33,
+   "pd": 0.32,
    "ss": 5
   },
   "comment": "19 pages, 3 figures, 9 tables, including appendices. Project page: https://kaname-madoka18.github.io/mobilerua-page/ Code: https://github.com/kaname-madoka18/MobileRUA Dataset: https://huggingface.co/datasets/MobileRUA/MobileRUA-Dataset",
@@ -282347,7 +282347,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.06,
+   "pd": 0.05,
    "ss": 1
   },
   "comment": "10 pages, 6 figures. Project page: https://jingliangli.com/DaP/",
@@ -282503,7 +282503,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.06,
+   "pd": 0.05,
    "ss": 1
   },
   "comment": "18 pages, 5 figures, 10 tables",
@@ -282740,7 +282740,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.06,
+   "pd": 0.05,
    "ss": 1
   },
   "comment": "23 pages, 6 figures, 14 tables",
@@ -282864,7 +282864,7 @@
    ],
    "n": 3,
    "oa": 0,
-   "pd": 0.17,
+   "pd": 0.16,
    "ss": 3
   },
   "comment": "6 pages, 2 figures, 4 tables",
@@ -283115,7 +283115,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.06,
+   "pd": 0.05,
    "ss": 1
   },
   "comment": "26 pages, 14 figures, 17 tables",
@@ -283360,7 +283360,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.06,
+   "pd": 0.05,
    "ss": 1
   },
   "comment": "",
@@ -283615,7 +283615,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.06,
+   "pd": 0.05,
    "ss": 1
   },
   "comment": "",
@@ -284921,7 +284921,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.06,
+   "pd": 0.05,
    "ss": 1
   },
   "comment": "",
@@ -285059,7 +285059,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.06,
+   "pd": 0.05,
    "ss": 1
   },
   "comment": "",
@@ -286082,7 +286082,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.06,
+   "pd": 0.05,
    "ss": 1
   },
   "comment": "",
@@ -286866,7 +286866,7 @@
    ],
    "n": 8,
    "oa": 8,
-   "pd": 0.44,
+   "pd": 0.42,
    "ss": 7
   },
   "comment": "",
@@ -287266,7 +287266,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.06,
+   "pd": 0.05,
    "ss": 1
   },
   "comment": "Project page: https://kevin2000a.github.io/lend_me_your_hands/",
@@ -287390,7 +287390,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.06,
+   "pd": 0.05,
    "ss": 1
   },
   "comment": "Project Page: https://robolive-latent2target.github.io",
@@ -287532,7 +287532,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.06,
+   "pd": 0.05,
    "ss": 1
   },
   "comment": "21 pages, 16 figures. Code: https://github.com/Algoryx/agxcave",
@@ -288402,7 +288402,7 @@
    ],
    "n": 3,
    "oa": 3,
-   "pd": 0.18,
+   "pd": 0.17,
    "ss": 1
   },
   "comment": "",
@@ -289528,7 +289528,7 @@
    ],
    "n": 3,
    "oa": 3,
-   "pd": 0.18,
+   "pd": 0.17,
    "ss": 3
   },
   "comment": "Project Page: www.robot-daily-exam.com",
@@ -289851,7 +289851,7 @@
    ],
    "n": 6,
    "oa": 4,
-   "pd": 0.35,
+   "pd": 0.33,
    "ss": 6
   },
   "comment": "",
@@ -293084,7 +293084,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.12,
+   "pd": 0.11,
    "ss": 0
   },
   "comment": "7 pages, 7 figures. Project page: https://nangongyeee.github.io/Emelia/",
@@ -294940,7 +294940,7 @@
    ],
    "n": 4,
    "oa": 4,
-   "pd": 0.24,
+   "pd": 0.22,
    "ss": 4
   },
   "comment": "18 pages, 6 figures, 6 tables",
@@ -295068,7 +295068,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.12,
+   "pd": 0.11,
    "ss": 2
   },
   "comment": "",
@@ -296668,7 +296668,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.12,
+   "pd": 0.11,
    "ss": 2
   },
   "comment": "17 pages, 4 figures, 8 tables. Live leaderboard, trial videos, and 3D trajectory replays: https://phail.ai",
@@ -297195,7 +297195,7 @@
    ],
    "n": 3,
    "oa": 3,
-   "pd": 0.18,
+   "pd": 0.17,
    "ss": 3
   },
   "comment": "",
@@ -299134,7 +299134,7 @@
    ],
    "n": 3,
    "oa": 3,
-   "pd": 0.19,
+   "pd": 0.18,
    "ss": 3
   },
   "comment": "Project Page: https://robot-opensauce.github.io/",
@@ -300172,7 +300172,7 @@
    ],
    "n": 12,
    "oa": 11,
-   "pd": 0.75,
+   "pd": 0.71,
    "ss": 12
   },
   "comment": "21 pages, 11 figures, 7 tables. Project page: https://dagroup-pku.github.io/PyRUA-Lean/coder/",
@@ -307493,7 +307493,7 @@
    ],
    "n": 3,
    "oa": 3,
-   "pd": 0.19,
+   "pd": 0.18,
    "ss": 3
   },
   "comment": "35 pages, 23 figures, including supplementary material",
@@ -309927,7 +309927,7 @@
    ],
    "n": 5,
    "oa": 5,
-   "pd": 0.31,
+   "pd": 0.29,
    "ss": 5
   },
   "comment": "",
@@ -311424,7 +311424,7 @@
    ],
    "n": 3,
    "oa": 3,
-   "pd": 0.2,
+   "pd": 0.19,
    "ss": 2
   },
   "comment": "Project page: https://www.di.ens.fr/willow/research/plami/",
@@ -313973,7 +313973,7 @@
    ],
    "n": 3,
    "oa": 3,
-   "pd": 0.2,
+   "pd": 0.19,
    "ss": 2
   },
   "comment": "Project website: https://current-robotics.com/currentdojo",
@@ -314208,7 +314208,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.07,
+   "pd": 0.06,
    "ss": 1
   },
   "comment": "",
@@ -314607,7 +314607,7 @@
    ],
    "n": 1,
    "oa": 0,
-   "pd": 0.07,
+   "pd": 0.06,
    "ss": 1
   },
   "comment": "Accepted to CoRL 2026 Workshop on Learning Effective Abstractions for Planning (LEAP)",
@@ -315354,7 +315354,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.07,
+   "pd": 0.06,
    "ss": 1
   },
   "comment": "",
@@ -316576,7 +316576,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.07,
+   "pd": 0.06,
    "ss": 1
   },
   "comment": "11 pages, 3 figures, 7 tables",
@@ -316696,7 +316696,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.07,
+   "pd": 0.06,
    "ss": 1
   },
   "comment": "6 pages, 3 figures, 4 tables. Project page: https://renming-huang.github.io/EgoMINT/",
@@ -317259,7 +317259,7 @@
    ],
    "n": 2,
    "oa": 1,
-   "pd": 0.14,
+   "pd": 0.13,
    "ss": 2
   },
   "comment": "17 pages, 4 figures, 7 tables",
@@ -318954,7 +318954,7 @@
    ],
    "n": 4,
    "oa": 4,
-   "pd": 0.29,
+   "pd": 0.27,
    "ss": 2
   },
   "comment": "",
@@ -320615,7 +320615,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.14,
+   "pd": 0.13,
    "ss": 1
   },
   "comment": "",
@@ -322562,7 +322562,7 @@
    ],
    "n": 3,
    "oa": 3,
-   "pd": 0.23,
+   "pd": 0.21,
    "ss": 3
   },
   "comment": "9 pages, 6 figures",
@@ -322933,7 +322933,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.15,
+   "pd": 0.14,
    "ss": 2
   },
   "comment": "",
@@ -323232,7 +323232,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.08,
+   "pd": 0.07,
    "ss": 1
   },
   "comment": "Accepted to NeurIPS 2026. Project page: https://chenguolin.github.io/projects/regen",
@@ -324416,7 +324416,7 @@
    ],
    "n": 6,
    "oa": 6,
-   "pd": 0.46,
+   "pd": 0.43,
    "ss": 4
   },
   "comment": "26 pages, 12 figures, 8 tables. Code: https://github.com/Zihan-Zoe/PreplayWM ; Data: https://huggingface.co/datasets/Zihan-Zoe/PreplayWM-OOD",
@@ -324563,7 +324563,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.08,
+   "pd": 0.07,
    "ss": 1
   },
   "comment": "Accepted to AAAI 2027",
@@ -326387,7 +326387,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.08,
+   "pd": 0.07,
    "ss": 0
   },
   "comment": "Accepted at AAAI-27 (Main Technical Track). 8 pages. Code and data: https://github.com/SalmanAlfarisi5/uproot-aaai27",
@@ -326939,7 +326939,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.08,
+   "pd": 0.07,
    "ss": 1
   },
   "comment": "10 pages, 4 figures, 3 tables",
@@ -327051,7 +327051,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.08,
+   "pd": 0.07,
    "ss": 1
   },
   "comment": "Accepted at AAAI 2027. Includes appendix",
@@ -329324,7 +329324,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.08,
+   "pd": 0.07,
    "ss": 1
   },
   "comment": "",
@@ -329461,7 +329461,7 @@
    ],
    "n": 6,
    "oa": 5,
-   "pd": 0.46,
+   "pd": 0.43,
    "ss": 6
   },
   "comment": "34 pages, 14 figures, 12 tables",
@@ -329753,7 +329753,7 @@
    ],
    "n": 3,
    "oa": 2,
-   "pd": 0.23,
+   "pd": 0.21,
    "ss": 3
   },
   "comment": "Technical report. 31 pages, 9 figures, 14 tables",
@@ -329932,7 +329932,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.08,
+   "pd": 0.07,
    "ss": 1
   },
   "comment": "",
@@ -330189,7 +330189,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.08,
+   "pd": 0.07,
    "ss": 1
   },
   "comment": "",
@@ -330316,7 +330316,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.08,
+   "pd": 0.07,
    "ss": 0
   },
   "comment": "8 pages, 4 figures, 3 tables. Accepted at the 2027 IEEE International Conference on Artificial Intelligence and eXtended and Virtual Reality (AIxVR)",
@@ -331237,7 +331237,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.15,
+   "pd": 0.14,
    "ss": 2
   },
   "comment": "",
@@ -331404,7 +331404,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.08,
+   "pd": 0.07,
    "ss": 1
   },
   "comment": "",
@@ -332235,7 +332235,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.08,
+   "pd": 0.07,
    "ss": 1
   },
   "comment": "",
@@ -332615,7 +332615,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.15,
+   "pd": 0.14,
    "ss": 1
   },
   "comment": "21 pages, 12 figures, 20 tables. Code: https://github.com/rzh-98/planning-from-imitation",
@@ -333763,7 +333763,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.15,
+   "pd": 0.14,
    "ss": 2
   },
   "comment": "15 pages, 5 figures, 10 tables",
@@ -336258,7 +336258,7 @@
    ],
    "n": 4,
    "oa": 4,
-   "pd": 0.33,
+   "pd": 0.31,
    "ss": 4
   },
   "comment": "38 pages, 18 figures, 12 tables. Code, checkpoints, datasets, and project page: https://github.com/manyuan97/spar",
@@ -337389,7 +337389,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.08,
+   "pd": 0.07,
    "ss": 1
   },
   "comment": "10 pages, 5 figures, 4 tables",
@@ -337907,7 +337907,7 @@
    ],
    "n": 3,
    "oa": 3,
-   "pd": 0.25,
+   "pd": 0.23,
    "ss": 2
   },
   "comment": "Technical report, 25 pages",
@@ -347696,7 +347696,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.18,
+   "pd": 0.17,
    "ss": 2
   },
   "comment": "24 pages, 12 figures, including appendices",
@@ -348225,7 +348225,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.09,
+   "pd": 0.08,
    "ss": 1
   },
   "comment": "22 pages, 9 figures (including appendix). Project page: https://artificer-ai-lab.github.io/AMiND/",
@@ -348587,7 +348587,7 @@
    ],
    "n": 5,
    "oa": 5,
-   "pd": 0.45,
+   "pd": 0.42,
    "ss": 3
   },
   "comment": "51 pages, 14 figures",
@@ -348734,7 +348734,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.09,
+   "pd": 0.08,
    "ss": 1
   },
   "comment": "",
@@ -348869,7 +348869,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.09,
+   "pd": 0.08,
    "ss": 0
   },
   "comment": "15 pages, 2 figures",
@@ -349011,7 +349011,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.09,
+   "pd": 0.08,
    "ss": 1
   },
   "comment": "",
@@ -349225,7 +349225,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.09,
+   "pd": 0.08,
    "ss": 1
   },
   "comment": "https://sage-physicalai.github.io/dexmanip_survey.github.io/",
@@ -349719,7 +349719,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.09,
+   "pd": 0.08,
    "ss": 1
   },
   "comment": "",
@@ -349881,7 +349881,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.18,
+   "pd": 0.17,
    "ss": 2
   },
   "comment": "",
@@ -350771,7 +350771,7 @@
    ],
    "n": 7,
    "oa": 7,
-   "pd": 0.64,
+   "pd": 0.58,
    "ss": 7
   },
   "comment": "",
@@ -351068,7 +351068,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.09,
+   "pd": 0.08,
    "ss": 0
   },
   "comment": "",
@@ -351199,7 +351199,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.09,
+   "pd": 0.08,
    "ss": 1
   },
   "comment": "22 pages, 21 figures including the appendix. Jieao Shi, Yudi Lin, and Chongkai Gao contributed equally. Corresponding authors are Yoonchang Sung and Lin Shao. Project page: https://whiteeurya.github.io/SkillGEM/",
@@ -352152,7 +352152,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.09,
+   "pd": 0.08,
    "ss": 1
   },
   "comment": "",
@@ -353171,7 +353171,7 @@
    ],
    "n": 1,
    "oa": 0,
-   "pd": 0.09,
+   "pd": 0.08,
    "ss": 1
   },
   "comment": "22 pages, 11 figures, 12 tables. Project page: https://fffstrong.github.io/Web-VLA/",
@@ -355079,7 +355079,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.09,
+   "pd": 0.08,
    "ss": 0
   },
   "comment": "Project page and code: https://jin-cao-tma.github.io/narcissus/",
@@ -358376,7 +358376,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.09,
+   "pd": 0.08,
    "ss": 1
   },
   "comment": "9 pages (8 pages + 1 page of references), 10 figures, 1 algorithm",
@@ -358915,7 +358915,7 @@
    ],
    "n": 2,
    "oa": 1,
-   "pd": 0.18,
+   "pd": 0.17,
    "ss": 2
   },
   "comment": "Project page: https://legend717.github.io/astra-guide-vla-website/",
@@ -359785,7 +359785,7 @@
    ],
    "n": 4,
    "oa": 4,
-   "pd": 0.4,
+   "pd": 0.36,
    "ss": 0
   },
   "comment": "",
@@ -361034,7 +361034,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.1,
+   "pd": 0.09,
    "ss": 0
   },
   "comment": "",
@@ -363480,7 +363480,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.1,
+   "pd": 0.09,
    "ss": 1
   },
   "comment": "26 pages, 19 figures, 15 tables. Published in IEEE Access",
@@ -364613,7 +364613,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.1,
+   "pd": 0.09,
    "ss": 0
   },
   "comment": "",
@@ -365077,7 +365077,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.1,
+   "pd": 0.09,
    "ss": 0
   },
   "comment": "31 pages, 14 figures, 9 tables, including appendices",
@@ -365492,7 +365492,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.1,
+   "pd": 0.09,
    "ss": 0
   },
   "comment": "Accepted at AIPerf 2027. 9 pages",
@@ -366618,7 +366618,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.1,
+   "pd": 0.09,
    "ss": 0
   },
   "comment": "This publication has been accepted to ACM/SIGAPP SAC 2027",
@@ -367362,7 +367362,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.1,
+   "pd": 0.09,
    "ss": 0
   },
   "comment": "",
@@ -367646,7 +367646,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.2,
+   "pd": 0.18,
    "ss": 2
   },
   "comment": "6 pages, 8 figures",
@@ -368121,7 +368121,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.2,
+   "pd": 0.18,
    "ss": 2
   },
   "comment": "",
@@ -368942,7 +368942,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.1,
+   "pd": 0.09,
    "ss": 0
   },
   "comment": "23 pages, 9 figures, including supplementary material",
@@ -369082,7 +369082,7 @@
    ],
    "n": 3,
    "oa": 3,
-   "pd": 0.3,
+   "pd": 0.27,
    "ss": 2
   },
   "comment": "17 pages, 8 figures. Project page: https://jinnnn.dev/a2-jepa/",
@@ -369207,7 +369207,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.1,
+   "pd": 0.09,
    "ss": 0
   },
   "comment": "",
@@ -370786,7 +370786,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.1,
+   "pd": 0.09,
    "ss": 1
   },
   "comment": "35 pages, 12 figures, 12 tables. Project page: https://www.cardinal-agi.com/benchmark/arc-agi-3d",
@@ -371209,7 +371209,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.2,
+   "pd": 0.18,
    "ss": 2
   },
   "comment": "",
@@ -371878,7 +371878,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.2,
+   "pd": 0.18,
    "ss": 2
   },
   "comment": "14 pages, 3 figures, 8 tables",
@@ -372013,7 +372013,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.1,
+   "pd": 0.09,
    "ss": 1
   },
   "comment": "ICLR 2027",
@@ -372984,7 +372984,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.11,
+   "pd": 0.1,
    "ss": 1
   },
   "comment": "Work in progress. Code is available at: https://github.com/czg1225/PEAR-Go",
@@ -373489,7 +373489,7 @@
    ],
    "n": 2,
    "oa": 2,
-   "pd": 0.22,
+   "pd": 0.2,
    "ss": 1
   },
   "comment": "",
@@ -375147,7 +375147,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.11,
+   "pd": 0.1,
    "ss": 0
   },
   "comment": "",
@@ -376256,7 +376256,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.11,
+   "pd": 0.1,
    "ss": 0
   },
   "comment": "",
@@ -377269,7 +377269,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.11,
+   "pd": 0.1,
    "ss": 0
   },
   "comment": "",
@@ -378954,7 +378954,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.11,
+   "pd": 0.1,
    "ss": 1
   },
   "comment": "",
@@ -379412,7 +379412,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.11,
+   "pd": 0.1,
    "ss": 1
   },
   "comment": "",
@@ -381663,7 +381663,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.11,
+   "pd": 0.1,
    "ss": 0
   },
   "comment": "Accepted in ICLR 2027",
@@ -384837,7 +384837,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.11,
+   "pd": 0.1,
    "ss": 1
   },
   "comment": "Accepted by ICLR 2027",
@@ -385521,7 +385521,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.11,
+   "pd": 0.1,
    "ss": 0
   },
   "comment": "15 pages, 7 figures",
@@ -386522,7 +386522,7 @@
    ],
    "n": 1,
    "oa": 0,
-   "pd": 0.12,
+   "pd": 0.11,
    "ss": 1
   },
   "comment": "Published as a conference paper at ICLR 2027 (59 pages, 10 pages main text). Code available at https://github.com/RedForestLonvor/OpView",
@@ -389895,7 +389895,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.12,
+   "pd": 0.11,
    "ss": 0
   },
   "comment": "",
@@ -392676,7 +392676,7 @@
    ],
    "n": 1,
    "oa": 0,
-   "pd": 0.14,
+   "pd": 0.12,
    "ss": 1
   },
   "comment": "Accepted at ICLR 2027. 30 pages (10 pages main text), 4 figures, 21 tables",
@@ -394037,7 +394037,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.14,
+   "pd": 0.12,
    "ss": 1
   },
   "comment": "",
@@ -394529,7 +394529,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.14,
+   "pd": 0.12,
    "ss": 0
   },
   "comment": "",
@@ -396912,7 +396912,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.17,
+   "pd": 0.14,
    "ss": 1
   },
   "comment": "",
@@ -397009,7 +397009,7 @@
    ],
    "n": 1,
    "oa": 0,
-   "pd": 0.17,
+   "pd": 0.14,
    "ss": 1
   },
   "comment": "37 pages, 33 figures, 4 tables",
@@ -397308,7 +397308,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.17,
+   "pd": 0.14,
    "ss": 1
   },
   "comment": "8 pages. Published at ISARC 2026, Singapore",
@@ -397974,7 +397974,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.17,
+   "pd": 0.14,
    "ss": 1
   },
   "comment": "71 pages, 7 figures, 3 tables",
@@ -404919,7 +404919,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.2,
+   "pd": 0.17,
    "ss": 0
   },
   "comment": "20 pages, 7 figures, 9 tables",
@@ -405685,7 +405685,7 @@
    ],
    "n": 1,
    "oa": 0,
-   "pd": 0.2,
+   "pd": 0.17,
    "ss": 1
   },
   "comment": "",
@@ -406338,7 +406338,7 @@
    ],
    "n": 1,
    "oa": 0,
-   "pd": 0.2,
+   "pd": 0.17,
    "ss": 1
   },
   "comment": "Project page: https://simon-agentic-humanoid.github.io/",
@@ -407444,7 +407444,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.2,
+   "pd": 0.17,
    "ss": 1
   },
   "comment": "The Champion Solution to the 2026 BEHAVIOR Challenge",
@@ -407799,7 +407799,7 @@
    ],
    "n": 2,
    "oa": 0,
-   "pd": 0.4,
+   "pd": 0.33,
    "ss": 2
   },
   "comment": "Accepted for publication at the Conference on Human Factors in Computing Systems (CHI 2026)",
@@ -408798,7 +408798,7 @@
    ],
    "n": 8,
    "oa": 1,
-   "pd": 1.6,
+   "pd": 1.33,
    "ss": 8
   },
   "comment": "",
@@ -411568,7 +411568,7 @@
    ],
    "n": 4,
    "oa": 1,
-   "pd": 0.8,
+   "pd": 0.67,
    "ss": 4
   },
   "comment": "Technical report. 16 pages, 8 figures, 4 tables. Project page: https://xiyuanyang45.github.io/FlashRobo/ Code: https://github.com/xiyuanyang45/FlashRobo",
@@ -414031,7 +414031,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.2,
+   "pd": 0.17,
    "ss": 1
   },
   "comment": "13 pages, 7 figures, 1 table. Tianqi Zhu, Jiangtong Wang, and Cong Li contributed equally. Corresponding author: Jun Yang. Project page with videos: https://vsap-robot.github.io",
@@ -415943,7 +415943,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.2,
+   "pd": 0.17,
    "ss": 1
   },
   "comment": "20 pages, 2 figures, 8 tables. Work in progress. Code available at https://github.com/win521424/SPIRE",
@@ -416271,7 +416271,7 @@
    ],
    "n": 1,
    "oa": 0,
-   "pd": 0.25,
+   "pd": 0.2,
    "ss": 1
   },
   "comment": "",
@@ -416487,7 +416487,7 @@
    ],
    "n": 1,
    "oa": 1,
-   "pd": 0.25,
+   "pd": 0.2,
    "ss": 1
   },
   "comment": "Project page and leaderboard: https://xwzhang221.github.io/RUA-Arena/ Github Code: https://github.com/xwzhang221/RUA-Arena",
@@ -418157,7 +418157,7 @@
    ],
    "n": 5,
    "oa": 5,
-   "pd": 1.25,
+   "pd": 1.0,
    "ss": 0
   },
   "comment": "Preprint with 34 pages, 27 tables",
@@ -419410,7 +419410,7 @@
    ],
    "n": 1,
    "oa": 0,
-   "pd": 0.25,
+   "pd": 0.2,
    "ss": 1
   },
   "comment": "Litchi AI Team",
@@ -426421,7 +426421,8 @@
   ],
   "updated": "2026-12-23T19:36:26Z",
   "venue": "",
-  "version": "v1"
+  "version": "v1",
+  "zh_summary": "SwiftRTC 在不重新训练的情况下保留现有世界动作模型原有的实时分块更新，通过识别与动作无关的上下文、只对动作查询做注意力反向传播，并让下一步视频计算与当前动作更新并行，在 RTX PRO 6000 和 H800 上将经 CUDA 图优化的实时分块加速 1.71 到 2.40 倍；在 30 Hz 双臂 AgileX PiPER 上，同一 Phoenix-MWA 检查点的传送带抓取成功率为 86.7%，高于朴素异步的 53.3% 和推理时实时分块的 13.3%。"
  },
  "2612.39960": {
   "abstract": "Cloud LLMs send every prompt to a third party and charge per token, which is not acceptable for sensitive documents and is prohibitively expensive for large batch jobs. Work on quantization, memory management and edge inference has made local models viable, but this work is typically done in isolation with different hardware and test sets, so there is no real comparison of a local system against hosted models under the same set of requests. This paper sets out to close that gap on standard consumer hardware. We deployed a private, OpenAI-compatible MLX server on an Apple M4 Pro with 48 GB of unified memory, ran a pilot study with both a dense and a mixture-of-experts (MoE) model and then went on to evaluate three local and seven hosted configurations on the same 57 tasks (spanning mathematics, knowledge, instruction following, code, tool calling, refusals and retrieval from contexts of up to 32k tokens). The MoE model was 6x faster than the dense model at the same accuracy. The best local configuration got 55/56 of the graded tasks correct (the best hosted models got 56/56), and returned the first token in 0.19-0.35 s (all hosted models took 0.86-2.30 s). Hosted models were, however, 1.6-6.1x faster at generating text, and it took 70-89 s to answer a question on a 32k-token document locally compared to 2.0-3.7 s in the cloud. The results show that a single consumer machine can be a private assistant for short tasks at no cost per request, with the main limitation being long-context work.",
@@ -427476,7 +427477,8 @@
   ],
   "updated": "2026-12-24T02:42:39Z",
   "venue": "",
-  "version": "v1"
+  "version": "v1",
+  "zh_summary": "提出一种基于原型的牙齿排齐世界模型：由大语言模型策略智能体提出候选治疗意图，再用联合嵌入预测架构预测目标状态，并从牙齿动作原型库中分层检索历史动作，从而在不同治疗意图下推演治疗后的牙齿排列，并支持医生在推演过程中介入。"
  },
  "2612.40243": {
   "abstract": "Research on general-purpose robots often focuses on policies that generalize across tasks, environments, and embodiments. Meanwhile, general-purpose AI agents can increasingly solve unfamiliar problems, and open-source communities give them access to algorithms, models, and software across disciplines. Together, these advances offer another path toward general-purpose robotics. This paper introduces Open-Ended Capability Expansion (OCE), a paradigm in which general-purpose agents draw on the collective work of researchers and developers to expand what robots can do. The user grants access to a robot, identifies its model, and specifies a goal. The agent decides how to achieve it. It can operate the robot directly, acquire and adapt open-source technologies, develop new methods, or train specialized models. It can retain solutions as executable programs or procedures for subsequent tasks. While individual solutions may be highly specific, the ability to obtain them may generalize across tasks, robots, and domains. In simulation, the same agent obtained working solutions in 24 of 27 development sessions across three robots. It drew on prior knowledge and on resources ranging from trained walking policies to software from the building industry. The agent met new inspection requirements by revising or replacing programs that could no longer satisfy them. These results suggest that robot generality can arise from a general-purpose agent's ability to obtain solutions, without a separate general intelligence developed for robots.",
@@ -428283,7 +428285,8 @@
   ],
   "updated": "2026-12-24T05:23:16Z",
   "venue": "",
-  "version": "v1"
+  "version": "v1",
+  "zh_summary": "面向应急救援中的具身智能体互联网，提出受任务时间约束的感知-通信-计算-控制协同设计框架，联合优化周期时间、带宽、边缘信息枢纽发射功率、计算频率和控制估计误差协方差，以最小化有限时域线性二次调节器的平均代价；在资源约束仿真中，该方法比四个基准平均降低 24% 的平均 LQR 代价。"
  },
  "2612.40345": {
   "abstract": "Vision Transformers (ViTs) are increasingly used for processing touch. A standard ViT processes an image as a sequence of patch tokens; however, not every patch contains useful tactile information. This motivates our work: can we accelerate ViTs by pruning uninformative tokens? To this end, we propose Tactile Token Pruning (TTP) for tactile ViTs. By subtracting the no-contact reference from the current image and applying Otsu's method, TTP automatically determines which tokens to prune or retain before the first transformer block. This avoids manually chosen thresholds or retention rates. We evaluate our approach on four tactile downstream tasks and across multiple ViT model sizes. Experimental results show that up to 88% of the input tokens can be pruned while largely retaining task performance, substantially reducing computation and end-to-end inference latency. On an NVIDIA Jetson AGX Xavier, TTP achieves an inference speedup of $3.5\\times$ on the largest evaluated ViT backbone compared with a standard, unpruned ViT. We envision touch processing in future robotic systems becoming increasingly local and decentralized, with TTP providing a step toward more efficient on-device tactile computation. Code is available at: https://github.com/lasr-lab/tactile-token-pruning",
@@ -428356,7 +428359,7 @@
    "date": "2026-12-25",
    "line": "把模型压缩得更小、更省算力；已开源、有实测数据，适合做端侧 Demo 的起点。",
    "rank": 1,
-   "solve": "目标：把模型压缩得更小、更省算力；让机器人借助“手感”完成精细操作。（原文要点：To this end, we propose Tactile Token Pruning (TTP) for tactile ViTs.）",
+   "solve": "提出触觉 Token 剪枝 TTP：用当前触觉图像减去无接触参考图，再用 Otsu 方法在第一个 Transformer 块之前自动决定保留或剪掉哪些图像块，最多可剪掉 88% 的输入 token 并基本保持任务性能；在 NVIDIA Jetson AGX Xavier 上，最大评测 ViT 骨干的推理加速达到 3.5 倍。",
    "use": "可作为在车机或机器人芯片上跑模型的端侧 Demo 起点；可参考其压缩/加速方法，评估模型在车载或机器人芯片上的可行性。",
    "why": "已公开代码或项目页，可以直接上手复现；给出了延迟、速度或显存等可量化的数据；从设计上就面向实际部署。"
   },
@@ -428382,7 +428385,8 @@
   ],
   "updated": "2026-12-23T14:33:14Z",
   "venue": "",
-  "version": "v1"
+  "version": "v1",
+  "zh_summary": "提出触觉 Token 剪枝 TTP：用当前触觉图像减去无接触参考图，再用 Otsu 方法在第一个 Transformer 块之前自动决定保留或剪掉哪些图像块，最多可剪掉 88% 的输入 token 并基本保持任务性能；在 NVIDIA Jetson AGX Xavier 上，最大评测 ViT 骨干的推理加速达到 3.5 倍。"
  },
  "2612.40433": {
   "abstract": "A key challenge for first-order reinforcement learning on legged robots is computing accurate gradients through hard contact. Each update of the policy, or actor, relies on two gradients, one through a short window of differentiable simulation and one from a critic that estimates the return beyond it. Neither is reliable. At touchdown, both velocity and contact force jump, and when sliding starts or stops, friction can jump although velocity is continuous. Small changes in state or action shift these jumps in time and thus alter all later motion. Time-stepping simulators hide this shift, so the first gradient misses its effect. The second is unreliable because a critic fitted only to values can predict the return accurately yet misjudge how it changes with the state. Fitting the critic to gradients as well helps, but these gradients pass through the same contacts and carry the same error. We present DiffTau, which computes when every contact event occurs and how this time changes with the state. The resulting saltation matrices carry gradients across each event, so one backward pass supplies exact gradients for both actor and critic. On HalfCheetah, the gradients match finite differences to a median relative error below $10^{-7}$. With event times held fixed, or with only touchdown differentiated, 99% of them are off by more than 1%. After one million samples, DiffTau attains a return of 8114, against 7478 for SAC, 6283 for PPO, and 5504 for SHAC. It reaches the final return of PPO with 12 times fewer samples and in 35% of the time of a full PPO run. Fitting the critic to gradients as well contributes a factor of 4.2 to the saving in samples.",
@@ -429600,7 +429604,8 @@
   ],
   "updated": "2026-12-24T08:39:12Z",
   "venue": "",
-  "version": "v1"
+  "version": "v1",
+  "zh_summary": "重新审视基于物理的灵巧操作重定向，指出跨本体保持手-物空间关系、以及在机器人动力学下确定跟踪动作这两点可在强化学习之前处理；据此提出精简框架 LeanRetarget，依靠运动学和考虑执行器的动作参考，让强化学习只处理接触交互和反馈修正，在 DexRetargetBench 的 50 条手-物交互序列上达到 100% 成功率，跟踪精度和动作质量明显优于现有方法，并比强化学习基线快 10 倍。"
  },
  "2612.40587": {
   "abstract": "Vision-Language-Action (VLA) models acquire broad semantic and visuomotor priors from large-scale robot data, yet adapting them to novel manipulation tasks remains challenging when only a single demonstration is available. In particular, a generalist VLA may recognize task-relevant objects and reuse familiar motor skills while still failing to infer the precise three-dimensional configurations required for successful execution. We introduce a hierarchical framework for one-shot VLA adaptation that integrates EQUIKEY, an object-centric SE(3)-equivariant keypose predictor, with EQUIKEY-VLA, a pretrained keypose-conditioned VLA policy. Given a single demonstration of a novel task, EQUIKEY learns to infer a sparse sequence of task-relevant keyposes, which provide explicit geometric guidance to the frozen EQUIKEY-VLA. During execution, the predicted keypose sequence is temporally scheduled as high-level geometric targets, while EQUIKEY-VLA generates dense continuous actions conditioned on the latest observation. On 10 one-shot OOD tasks in RoboTwin 2.0, our method achieves average success rates of 77.1% and 76.9% under the Easy and Hard settings, improving the strongest VLA baseline by 42.5% and 44.6% and the strongest task-specific one-shot adaptation baseline by 26.5% and 33.6%, respectively. In real-world one-shot Task-OOD experiments, our method achieves a 73.3% success rate, substantially outperforming the strongest baseline at 18.3%. These results demonstrate that sparse SE(3)-equivariant keypose guidance provides an effective interface for combining geometric inductive biases with the semantic and visuomotor capabilities of pretrained VLA models.",
@@ -430434,7 +430439,7 @@
    "date": "2026-12-25",
    "line": "让模型能在本地设备（车机、手机、机器人芯片）上直接运行；有真实设备验证、面向部署，适合做端侧 Demo 的起点。",
    "rank": 2,
-   "solve": "目标：让模型能在本地设备（车机、手机、机器人芯片）上直接运行；把模型压缩得更小、更省算力。（原文要点：We present eTorch-QNN, an open and extendable low-bit deployment framework built on ExecuTorch and QNN.）",
+   "solve": "提出基于 ExecuTorch 和 QNN 的开源低比特部署框架 eTorch-QNN，可直接以压缩形式执行外部 GPTQ W4 和 GGUF FP8 权重；在高通 SA8797、静态上下文容量 4096 上，W4A16 的 Qwen3-1.7B 单进程解码达到 51.83–55.32 tokens/s、四进程达到 186.47–197.88 tokens/s，相对 Genie 最高提升 11.0%/30.4% 和 24.2%/28.6%。",
    "use": "可作为在车机或机器人芯片上跑模型的端侧 Demo 起点；可参考其压缩/加速方法，评估模型在车载或机器人芯片上的可行性。",
    "why": "在真实设备、机器人或车辆上做了实验（或有用户测试），不只停留在仿真；从设计上就面向实际部署；基于主流开源模型，便于复用。"
   },
@@ -430458,7 +430463,8 @@
   ],
   "updated": "2026-12-24T09:13:56Z",
   "venue": "",
-  "version": "v1"
+  "version": "v1",
+  "zh_summary": "提出基于 ExecuTorch 和 QNN 的开源低比特部署框架 eTorch-QNN，可直接以压缩形式执行外部 GPTQ W4 和 GGUF FP8 权重；在高通 SA8797、静态上下文容量 4096 上，W4A16 的 Qwen3-1.7B 单进程解码达到 51.83–55.32 tokens/s、四进程达到 186.47–197.88 tokens/s，相对 Genie 最高提升 11.0%/30.4% 和 24.2%/28.6%。"
  },
  "2612.40652": {
   "abstract": "World models enable closed-loop safety testing for autonomous driving, yet many video-oriented approaches do not explicitly model endogenous multi-agent interactions and persistent driving style heterogeneity, limiting authentic interaction diversity. We propose the Diverse Interactive World Model (DIWM), which uses a Paired Recursive Architecture to concurrently evolve factual and counterfactual traffic worlds from a shared prior state. Integrating a dual-pathway spatiotemporal interaction network and a compositional style modulation and control decomposition module, DIWM maps distinct style labels into heterogeneous control adjustments while preserving factual consistency. On the Waymo Open Motion Dataset, DIWM outperforms state-of-the-art baselines in factual accuracy, interaction propagation, and false-response suppression, while more than tripling physically valid style diversity. Across held-out real maneuvers, it achieves the lowest behavioral distribution discrepancy and follower trajectory error and uniquely satisfies physical jerk bounds, eliminating false-safe avoidance illusions. In closed-loop testing, style-diverse traffic uncovers 1.7 to 2.9 times more braking planner defects than homogeneous simulation, and coupled 4D rendering and video diffusion synthesize geometry-aligned counterfactual videos without trajectory drift. Thus, DIWM provides a physically compliant foundation for safety testing and controllable driving video generation.",
@@ -430693,7 +430699,8 @@
   ],
   "updated": "2026-12-24T09:28:19Z",
   "venue": "",
-  "version": "v1"
+  "version": "v1",
+  "zh_summary": "提出人形全身控制器 SteerWBC，用强化学习训练单个掩码 Transformer，跟踪骨盆、头部、双腕和双踝六个关键点中的任意子集，并用航向坐标系下的显式位姿误差抑制全局漂移；在 1,383 条未见过的移动操作测试动作上，腕部误差为 7.0–7.2 毫米，并在仿真和真实 Unitree G1 上直接回放其他本体的示范。"
  },
  "2612.40699": {
   "abstract": "Simulation is to physical AI what a coding environment is to software agents: the place where ideas are run, tested, and improved. Its value depends on whether what a robot learns in simulation still works on real hardware, and that depends on whether the simulator captures the physics and sensing each task relies on. We present LitchiCore, the engine and development harness behind the Litchi simulators, built on two ideas. First, physics is task-oriented: for each task, we identify the physical mechanisms it requires, reuse the solvers that already model them, and add only what is missing. Second, every model is grounded in a real-to-sim-to-real loop: human demonstrations and sensor recordings calibrate the scene, contact, and sensor models; policies trained in simulation are tested on hardware; and the gaps they expose guide the next round of modeling. LitchiHarness records each step, so every result can be traced and reproduced. As the solver library grew across 75 tasks, the share of tasks that needed a new solver fell from 68% to 24%, and policies trained in LitchiCore succeeded in 99 of 120 held-out hardware trials across six tasks. LitchiCore is an early foundation we are opening to the community, so the physics library can grow with every new task.",
@@ -430839,7 +430846,8 @@
   ],
   "updated": "2026-12-24T09:59:30Z",
   "venue": "",
-  "version": "v1"
+  "version": "v1",
+  "zh_summary": "提出面向任务的物理引擎 LitchiCore：按任务识别所需物理机制并复用已有求解器，只补充缺失部分，同时用真实到仿真再到真实的闭环校准场景、接触和传感器模型；求解器库扩展到 75 个任务后，需要新求解器的任务比例从 68% 降到 24%，仿真中训练的策略在六个任务的 120 次留出硬件试验中成功 99 次。"
  },
  "2612.40741": {
   "abstract": "Robotic manipulation is inherently partially observable: similar observations may require different actions depending on interaction history. Many existing vision-language-action (VLA) and world-action model (WAM) policies learn action generation primarily through action-denoising objectives (e.g., diffusion or flow matching), and memory-augmented extensions often inherit these objectives when fine-tuned end-to-end. However, policies trained with these objectives may fit the aggregate action distribution associated with similar observations without adequately resolving history-dependent action choices. This suggests a potential supervision mismatch: action denoising alone may provide an insufficient training signal for learning to extract, retain, and utilize decision relevant memory. We present R3M-WAM (Rethinking Recurrent and Real-Time Memory), a lightweight memory-adaptation framework that strengthens memory learning in pretrained VLA and WAM policies through non-denoising auxiliary supervision, instantiated in this work as latent-action prediction and future-feature prediction. Its fixed-size recurrent state aggregates interaction history through online updates at action-chunk boundaries. The auxiliary branches predict these targets from cur- rent observations and accumulated memory. Designed for plug-and-play integration with large-scale pretrained VLA and WAM policies, R3 M-WAM integrates memory learning into a single stage of downstream post-training or task-specific fine-tuning. Experiments in simulation and on real robots demonstrate strong performance in memory-dependent decision-making and robotic manipulation.",
@@ -430940,7 +430948,7 @@
    "date": "2026-12-25",
    "line": "让智能体记住过去的经验并持续改进；有真实设备验证、即插即用，可做具身 PoC 的基线。",
    "rank": 3,
-   "solve": "目标：让智能体记住过去的经验并持续改进；让机器人在行动前“预演”结果。（原文要点：We present R3M-WAM (Rethinking Recurrent and Real-Time Memory), a lightweight memory-adaptation framework that strengthens memory learning in pretrained VLA and WAM policies through non-denoising auxiliary supervision, instantiated in this work as latent-action prediction and future-feature …）",
+   "solve": "提出轻量记忆适配框架 R3M-WAM，用潜在动作预测和未来特征预测等非去噪辅助监督，加强预训练视觉-语言-动作模型和世界动作模型对决策相关记忆的学习；固定大小的循环状态在动作块边界在线更新以汇总交互历史，并可即插即用地接入下游后训练或任务微调，仿真和真实机器人实验显示其在依赖记忆的决策与操作上表现较强。",
    "use": "可作为“看懂指令→动手执行”的具身 PoC 基线；可作为机器人抓取/操作类 PoC 的起点。",
    "why": "在真实设备、机器人或车辆上做了实验（或有用户测试），不只停留在仿真；免训练或即插即用，接入成本低；从设计上就面向实际部署。"
   },
@@ -430964,7 +430972,8 @@
   ],
   "updated": "2026-12-24T10:44:41Z",
   "venue": "",
-  "version": "v1"
+  "version": "v1",
+  "zh_summary": "提出轻量记忆适配框架 R3M-WAM，用潜在动作预测和未来特征预测等非去噪辅助监督，加强预训练视觉-语言-动作模型和世界动作模型对决策相关记忆的学习；固定大小的循环状态在动作块边界在线更新以汇总交互历史，并可即插即用地接入下游后训练或任务微调，仿真和真实机器人实验显示其在依赖记忆的决策与操作上表现较强。"
  },
  "2612.40754": {
   "abstract": "Reasoning models answer better when they spend more compute at inference: a larger model, a longer chain of thought, or several samples combined by voting. Advice on how to split this compute comes from cost models built for large-batch serving, where reading the model weights is shared across many requests. Kinetics, a recent scaling law of this kind, notes that its conclusions may not hold for local use, where weight reads can dominate. We test this on Apple Silicon laptops. Across 11 configurations of Qwen3 and DeepSeek-R1-Distill (0.6B-14B parameters) on hard MATH problems, eight parallel samples cost 2.7-6.1x one sample rather than 8x. Yet for Qwen3, majority voting remains the weakest use of time: on the full MATH-500 and GPQA-Diamond, at equal wall-clock time, a larger model or longer reasoning answers more questions. To plan for a specific machine, we fit a three-term per-step cost model and transfer it with a two-minute hardware probe. Under rules fixed before data collection, the probe predicts decoding speed on three unseen Macs with 7.5-18.8% mean error, two to four times better than a bandwidth roofline. In a pre-registered test on held-out problems on an unseen 8 GB laptop, the planner's choices met every time limit on average, while choices from a Kinetics-style cost model overran the two main limits by 44-49%. Predicted times matched measured totals within 1.5%, partly because an over-prediction of decoding time (13-17%) offset the time for reading the prompt and forcing the answer, which the model omits.",
@@ -431171,7 +431180,8 @@
   ],
   "updated": "2026-12-24T10:55:09Z",
   "venue": "",
-  "version": "v1"
+  "version": "v1",
+  "zh_summary": "提出一款 28nm 触觉到控制处理器，支持视觉式和触觉阵列输入，用形态感知剪枝做 1kHz 接触监测，并以可重构的流式到稀疏数据流把片上缓冲降低 3.3 倍；原型在 0.9V/520MHz 下实现 4.6 毫秒、1.4 毫焦的触觉到控制反应，能效比旗舰 AI 微控制器高 62 倍。"
  },
  "2612.40758": {
   "abstract": "Learning long-horizon whole-body loco-manipulation requires diverse, temporally coherent demonstrations that are costly to collect through humanoid teleoperation. While internet data offer a scalable alternative, effective transfer requires both visual and motion alignment with target tasks. We propose Hi-H2H, a framework that introduces task-oriented human data as an intermediate training stage between policy pretraining and real-robot post-training. We build a wearable system to synchronously capture egocentric video, whole-body motion, and hand motion during task execution, without requiring a physical robot. We further investigate three motion-supervision interfaces: human-space poses, robot-space joint targets, and simulation-based controller tracking. Our results show that robot-space joint supervision improves motion prediction over human-space poses. Across two policy backbones and five long-horizon tasks, Hi-H2H achieves success rates of \\textbf{84\\%} with GR00T and 76\\% with FasterWAM, matching robot-only training while reducing real-robot demonstration time by up to 66.7\\%.",
@@ -431307,7 +431317,8 @@
   ],
   "updated": "2026-12-24T10:56:48Z",
   "venue": "",
-  "version": "v1"
+  "version": "v1",
+  "zh_summary": "提出 Hi-H2H，在策略预训练和真实机器人后训练之间加入面向任务的人类数据中间训练阶段，并用可穿戴系统在不依赖实体机器人的情况下同步采集第一视角视频、全身动作和手部动作；在两种策略骨干和五个长程任务上，GR00T 成功率为 84%、FasterWAM 为 76%，与只用机器人数据训练相当，同时把真实机器人示范时间最多减少 66.7%。"
  },
  "2612.40767": {
   "abstract": "Service robots are increasingly deployed in human-shared environments to provide orientation, information, and guidance. Their successful integration depends not only on technical performance, but also on human acceptance, particularly trust, perceived safety and security, and intention to use. This paper examines students' acceptance of autonomous mobile and humanoid service robots using a scenario-based online survey. A $2 \\times 3$ within-subject design combined two robot types with three application contexts: a university campus, a railway station, and a hospital. Across all scenarios, the robots performed comparable orientation and guidance tasks while navigating autonomously in shared environments. The analysis included 58 complete student responses. Mobile service robots received significantly higher ratings than humanoid robots for trust and perceived safety and security. Application context also affected both constructs, with campus scenarios rated more positively than railway-station scenarios. No significant effects of robot type or context were found for intention to use. Trust showed the strongest positive association with intention to use, indicating that perceived reliability and predictability are central to students' willingness to interact with service robots. The findings highlight the importance of robot embodiment, contextual appropriateness, and trust-oriented design for service robots in public and semi-public environments.",
@@ -432072,7 +432083,8 @@
   ],
   "updated": "2026-12-24T11:56:54Z",
   "venue": "",
-  "version": "v1"
+  "version": "v1",
+  "zh_summary": "提出注意力引导的多模态生理信号融合网络 AMPF-Net，融合脑电、心电、皮肤电和注视信号，端到端识别驾驶员认知负荷；其中全局-局部时空特征提取骨干建模多尺度时空变化，轮询交叉注意力融合模块在不同时间步选择并对齐跨模态互补特征，在 CL-Drive、CLARE 和 ADABase 上的多种模态组合中达到当前最优。"
  },
  "2612.40879": {
   "abstract": "World models for autonomous driving predict how traffic scenes evolve and are increasingly used for data generation, representation learning, simulation and planning. The requirements for these applications vary considerably. A simulated driving sequence may provide useful training data yet offer little insight into how surrounding traffic would respond to an alternative manoeuvre. In this Review, we examine driving world models in terms of their future-state representations, rollout mechanisms and roles in the driving system. The choice between sensor observations, structured scene states and latent states affects which prediction errors are observable and how readily they can be assessed. How these errors accumulate depends in part on the rollout mechanism, whereas their consequences depend on the intended application. We examine the evidence for action-conditioned prediction and recursive rollout, two capabilities that require separate evaluation. Existing benchmarks reveal discrepancies between visual fidelity, trajectory adherence and closed-loop performance. To assess how long predictions remain useful for a particular task, we propose reporting the credible rollout horizon. We also consider how computational constraints and prediction reliability affect the use of world models in real-time driving systems.",
@@ -432211,7 +432223,8 @@
   ],
   "updated": "2026-12-24T12:18:03Z",
   "venue": "",
-  "version": "v1"
+  "version": "v1",
+  "zh_summary": "这篇综述从未来状态表示、推演机制及其在驾驶系统中的作用，梳理自动驾驶世界模型在数据生成、表示学习、仿真和规划中的应用；指出视觉保真度、轨迹符合程度和闭环表现之间存在差异，建议分别评估动作条件预测和递归推演，并提出报告可信推演时长，以判断预测对具体任务还能保持多久有效。"
  },
  "2612.40881": {
   "abstract": "On-device language-model agents assume that greedy decoding is deterministic, so the same prompt on the same device should always return the same answer. We show that this assumption fails silently on mobile NPUs. On Qualcomm's Hexagon NPU, across three chip generations and three inference runtimes, identical requests return different answers with no reported error, while the NPUs of four other vendors, the CPUs and the GPUs repeat exactly under the same tests. The variation is most common in ordinary agent use, where long prompts run back to back and the chip warms up, but rarely shows up in a short test on a cool chip. On a Snapdragon 8 Elite, ten identical GSM8K passes scored anywhere from 13% to 63%, so a single pass would misrank two configurations 10 points apart in 37% of comparisons. The changed answers are not random, since the same few alternatives return across days and chips. Through controlled ablations we trace the variation in llama.cpp to a timing race at two hand-offs inside the NPU's matrix multiply. A one-line fix removes it on all three NPU generations and returns the model's own answer at 6-10% extra latency on typical prompts (up to 20% on long ones). For runtimes whose code cannot be changed, a risk model predicts from chip temperature when answers are likely to change, and NDGuard, a drop-in proxy, detects a change while it happens by sending one of the application's own prompts twice and then applies a remedy. With the fix, every one of a monitoring agent's 3,560 steps repeated exactly. We release the fixes, NDGuard and a 30-minute stress test for checking any device at https://github.com/Shub-amG-upta/ndguard.",
@@ -434258,7 +434271,7 @@
    "date": "2026-12-25",
    "line": "让机器人完成多步骤的长任务；已开源、有真实设备验证，可做抓取/操作 PoC 的起点。",
    "rank": 4,
-   "solve": "目标：让机器人完成多步骤的长任务；让腿足/人形机器人走得更稳。（原文要点：We introduce AWKN-Mark, the first diagnostic simulation benchmark for whole-body loco-manipulation on the EngineAI T800 Pro.）",
+   "solve": "提出面向 EngineAI T800 Pro 全身移动操作的诊断仿真基准 AWKN-Mark，包含 18 个任务、62 个计分阶段和 1,800 条遥操作示范，并在阶段完成时自动进入下一条指令；在 4,320 次仿真试验中，61 组整任务成功率相同的两两比较里有 48 组能由平均阶段得分区分进展，零样本真实到仿真评估在四个任务上都保持了 Awaken-HI 与 GR00T N1.7 的真实世界排序。",
    "use": "可作为机器人抓取/操作类 PoC 的起点；可作为人形/足式机器人运动控制方案的参考。",
    "why": "已公开代码或项目页，可以直接上手复现；在真实设备、机器人或车辆上做了实验（或有用户测试），不只停留在仿真；免训练或即插即用，接入成本低。"
   },
@@ -434285,7 +434298,8 @@
   ],
   "updated": "2026-12-24T16:24:52Z",
   "venue": "",
-  "version": "v1"
+  "version": "v1",
+  "zh_summary": "提出面向 EngineAI T800 Pro 全身移动操作的诊断仿真基准 AWKN-Mark，包含 18 个任务、62 个计分阶段和 1,800 条遥操作示范，并在阶段完成时自动进入下一条指令；在 4,320 次仿真试验中，61 组整任务成功率相同的两两比较里有 48 组能由平均阶段得分区分进展，零样本真实到仿真评估在四个任务上都保持了 Awaken-HI 与 GR00T N1.7 的真实世界排序。"
  },
  "2612.41243": {
   "abstract": "YanLing turns language requests and human demonstrations into whole-body humanoid skills. It represents each interaction through contacts between the robot and moving surfaces. These contacts guide dexterous retargeting, let a single demonstration support multiple approaches and layouts, and provide targets for object-conditioned control. Across 47 object types in GRAB, YanLing completes 84.5% of guided tabletop replays (153 of 181). On 400 layout requests, contact-aware search and trajectory refinement produce 325 motor demonstrations that pass independent free-base replay, 6.5 times the yield of direct command transfer. In 204 paired trials with a pedal bin displaced by 4 cm, the controller opens the lid beyond one radian in 98.0% of trials with object feedback and 21.6% without it. On a physical Unitree G1, we demonstrate coordinated reaching, grasping and stepping in refrigerator opening, can retrieval and paper disposal.",
@@ -435083,7 +435097,8 @@
   ],
   "updated": "2026-12-24T18:58:11Z",
   "venue": "",
-  "version": "v1"
+  "version": "v1",
+  "zh_summary": "提出通用机器人使用智能体 RUA-R1，从 Qwen3.8-27B 出发，仅用在线强化学习在 7 个仿真器、5 个物理引擎和 10 种机器人本体的 13,890 个场景上训练；在 LIBERO、LIBERO-PRO、RoboLab-120 和 RoboTwin 2.0 上平均成功率达到 80.0%，比 Qwen3.8-27B 高 60.1 个百分点，并能零样本迁移到四种单臂和双臂实体机器人平台。"
  },
  "2612.41448": {
   "abstract": "We introduce Motion World Models (MWMs), a framework for language-conditioned robot control that jointly predicts future RGB frames, dense pixel motion, and relative depth with RGB-only visual conditioning. MWMs adapt a pretrained image-text-to-video diffusion model into a Motion Dreamer. Given the current RGB observation and a language instruction, the Motion Dreamer predicts a video using view tiling to combine camera views and all three modalities in each frame. The predicted motion and geometry make future scene changes explicit, providing richer cues for robot control than RGB alone. Then a transformer Action Expert maps the Motion Dreamer's internal features to robot action chunks in one forward pass. Our joint training design makes effective use of the pretrained diffusion model, enabling adaptation with limited data and modest fine-tuning. Joint motion and depth prediction also improves the quality of predicted RGB frames. Across multiple robot learning benchmarks, MWMs achieve higher task success rates than strong baselines, including RGB-only world models. We release the code and models at https://lostxine.github.io/MWMs/.",
@@ -435282,7 +435297,7 @@
    "date": "2026-12-25",
    "line": "让机器人在行动前“预演”结果；已开源、有真实设备验证，可做具身 PoC 的基线。",
    "rank": 5,
-   "solve": "目标：让机器人在行动前“预演”结果；让机器人“看懂指令→动手执行”更可靠。（原文要点：We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, and Wan2.2-TI2V-5B with its frozen 5.7B UMT5-XXL text encoder.）",
+   "solve": "在规模相近的 Qwen3-VL-8B 与 Wan2.2-TI2V-5B 骨干上，为两者配上相同设计、独立训练的 6.38 亿参数流匹配动作专家，并用相同机器人示范和训练安排做对照；世界动作模型 W-WAM 在 LIBERO、RoboTwin 和 RoboCasa 共 114 个任务中赢了 62 个、平 20 个，四个真实任务的标准试验完成率为 78%，高于 Q-VLA 的 72%，优势来自视频监督。",
    "use": "可作为“看懂指令→动手执行”的具身 PoC 基线；可用于在仿真中先预演、再让机器人执行的方案验证。",
    "why": "已公开代码或项目页，可以直接上手复现；在真实设备、机器人或车辆上做了实验（或有用户测试），不只停留在仿真；基于主流开源模型，便于复用。"
   },
@@ -435307,7 +435322,8 @@
   ],
   "updated": "2026-12-24T18:59:52Z",
   "venue": "",
-  "version": "v1"
+  "version": "v1",
+  "zh_summary": "在规模相近的 Qwen3-VL-8B 与 Wan2.2-TI2V-5B 骨干上，为两者配上相同设计、独立训练的 6.38 亿参数流匹配动作专家，并用相同机器人示范和训练安排做对照；世界动作模型 W-WAM 在 LIBERO、RoboTwin 和 RoboCasa 共 114 个任务中赢了 62 个、平 20 个，四个真实任务的标准试验完成率为 78%，高于 Q-VLA 的 72%，优势来自视频监督。"
  },
  "2612.41457": {
   "abstract": "Scene graphs were introduced to describe the objects in an image and the relations between them. Researchers have since extended them to environments observed from many viewpoints, to scenes that change over time, and to states over which embodied agents plan and act. Multimodal foundation models are trained to answer questions about objects, their attributes, and their relations without explicit scene graphs, so it is not evident when an explicit scene graph is worth building. This survey examines that question for scene graphs extracted at test time to reason or act, and for those used in training. We study scene graphs of images, text, videos, 3D scenes, and 4D sequences, how they represent space and time, and how they support downstream tasks. For each task, we ask whether a scene graph keeps all the information that the task needs, which we call state sufficiency, and how far published experiments show it. For construction, foundation models supply the vocabulary and the commonsense knowledge, whereas associating entities across observations and updating their states remain open. For use, controlled comparisons show that scene graphs contribute to retrieval, question answering, generation, and simulated navigation, and in the few studies that test it, a model that reads the scene graph alone scores lower than one that reads the raw input. The object states that manipulation needs come mostly from annotation or simulators, and no system yet learns to predict how a scene graph that it estimates itself changes under its own actions. For evaluation, existing metrics measure agreement with sparse annotation, and no standard protocol tests consistency across views or the correctness of updates. We conclude that explicit scene graphs remain worth maintaining for content that has to be checked independently of a foundation model, queried over time, edited, or reused across tasks.",
